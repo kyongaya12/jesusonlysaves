@@ -6,12 +6,18 @@
         
         <!-- Left Side Logo: JESUS ONLY -->
         <router-link to="/" class="flex flex-col">
-          <span class="text-xl font-black tracking-tighter text-red-600 uppercase leading-none">
-            JESUS ONLY
-          </span>
-          <span class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] leading-tight">
-            Proclamation
-          </span>
+         <div class="flex flex-col items-center justify-center">
+  <!-- Top Line: Jesus Only -->
+  <span class="text-red-600 font-black text-2xl leading-none tracking-tighter">
+    JESUS ONLY
+  </span>
+  
+  <!-- Bottom Line: Proclamation (Centered) -->
+  <span class="text-slate-500 font-bold text-[10px] tracking-[0.3em] leading-none uppercase mt-1">
+    PROCLAMATION
+  </span>
+</div>
+
         </router-link>
 
         <!-- Right Side Menu -->

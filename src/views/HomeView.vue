@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useRouter } from 'vue-router'
+import SalvationSteps from './SalvationSteps.vue'
 
 const router = useRouter()
 const goToSupport = () => router.push('/support')
@@ -65,9 +66,9 @@ const photos = [
           </div>
         </div>
       </section>
-
+    <SalvationSteps />
       <!-- ROW 2: GALLERY -->
-      <section class="space-y-12">
+      <section class="space-y-12 pt-0">
         <div class="text-center space-y-2">
           <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery</h2>
         </div>
