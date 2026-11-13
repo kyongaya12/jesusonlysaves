@@ -20,12 +20,11 @@ const photos = [
 
 <template>
   <div class="min-h-screen bg-white text-slate-900 flex flex-col font-sans">
+  
+     <!-- HERO -->
     
-    
-
-    <!-- HERO -->
-    <header class="relative h-[400px] w-full bg-slate-900 overflow-hidden">
-      <img src="/src/assets/images/jesus1.jpg" class="w-full h-full object-cover opacity-30" />
+     <header class="relative h-[400px] md:h-[500px] w-full bg-slate-900 overflow-hidden">
+      <img src="/src/assets/images/jesus5.jpg" class="w-full h-full object-cover object-[center_40%] opacity-30" />
       <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-6">
         <h1 class="text-4xl md:text-7xl font-black text-white uppercase tracking-tighter italic">
           Manhattan Proclamation
@@ -33,6 +32,8 @@ const photos = [
         <div class="h-2 w-32 bg-red-600 my-6 mx-auto"></div>
         <p class="text-white font-bold uppercase tracking-[0.5em] text-sm md:text-xl">Jesus is the Only Way to Salvation</p>
       </div>
+
+      
     </header>
 
     <!-- MAIN CONTENT -->
@@ -41,21 +42,16 @@ const photos = [
 <main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full">
  
       <!-- ROW 1: BELIEFS -->
-      <section class="space-y-12">
+      <section class="space-y-12 mt-24">
+
+      
         <div class="text-center space-y-2">
           <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">What We Believe</h2>
           <div class="h-1 w-20 bg-red-600 mx-auto"></div>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div class="bg-slate-900 text-white p-12 rounded-[3rem] shadow-2xl relative">
-            <p class="text-2xl md:text-4xl leading-tight font-serif italic relative z-10">
-              "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
-            </p>
-            <p class="mt-8 font-black text-red-500 uppercase tracking-[0.4em] relative z-10">— JOHN 3:16</p>
-          </div>
-          
-          <div class="space-y-8">
+         <div class="space-y-8 text-center lg:text-left px-4 md:px-0">
             <h3 class="text-3xl font-black uppercase text-slate-800 italic">The Only Mediator</h3>
             <p class="text-xl text-slate-600 leading-relaxed">
               We believe that <strong class="text-slate-900 underline decoration-red-600 decoration-4">Jesus Christ</strong> is the only path to the salvation of the soul. 
@@ -66,6 +62,14 @@ const photos = [
               </p>
             </div>
           </div>
+
+          <div class="bg-slate-900 text-white p-10 md:p-16 rounded-none md:rounded-[3rem] shadow-2xl relative">
+            <p class="text-2xl md:text-4xl leading-tight font-serif italic relative z-10">
+              "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+            </p>
+            <p class="mt-8 font-black text-red-500 uppercase tracking-[0.4em] relative z-10">— JOHN 3:16</p>
+          </div>
+                   
         </div>
       </section>
     <SalvationSteps />
@@ -86,7 +90,7 @@ const photos = [
         <div class="bg-slate-50 p-10 rounded-[2.5rem] border border-slate-200 text-center">
           <div class="text-4xl mb-4">🕒</div>
           <h3 class="text-2xl font-black uppercase mb-4">Outreach</h3>
-          <p class="text-slate-900 font-black">Saturdays: 11AM – 2PM</p>
+          <p class="text-slate-900 font-black">Saturdays: 10AM – 1PM</p>
           <p class="text-slate-500 text-sm">Penn Station Area, NYC</p>
         </div>
         <div class="bg-slate-50 p-10 rounded-[2.5rem] border border-slate-200 text-center">
