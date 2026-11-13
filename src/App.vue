@@ -10,13 +10,13 @@
             JESUS ONLY
           </span>
           <span class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] leading-tight">
-            Proclamation NYC
+            Proclamation
           </span>
         </router-link>
 
         <!-- Right Side Menu -->
         <div class="flex items-center space-x-6">
-          <router-link to="/" class="nav-link">Home</router-link>
+         
           <router-link to="/about" class="nav-link">About</router-link>
           
           <!-- Support Button (Replaces Register) -->
