@@ -71,9 +71,9 @@ const photos = [
         <div class="text-center space-y-2">
           <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery</h2>
         </div>
-        <div class="grid grid-cols-2 md:grid-cols-2 gap-6">
-          <div v-for="(img, i) in photos" :key="i" class="aspect-square rounded-[2rem] overflow-hidden bg-slate-100 border-8 border-white shadow-xl">
-            <img :src="img" class="w-full h-full object-cover" />
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0 gap-y-4 md:gap-6">
+          <div v-for="(img, i) in photos" :key="i" class="w-full">
+            <img :src="img" class="w-full h-auto block" />
           </div>
         </div>
       </section>
