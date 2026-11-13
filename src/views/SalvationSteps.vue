@@ -1,9 +1,12 @@
 <!-- Save this as src/components/SalvationSteps.vue -->
+
 <template>
-  <section class="pb-12 px-6 bg-white">
+  <!-- 1. px-0 on mobile allows cards to touch the edges. pb-20 adds space at the bottom -->
+  <section class="pb-20 px-0 md:px-6 bg-white">
     <div class="max-w-7xl mx-auto">
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+      
+      <!-- Section Header: We keep px-6 here so the text doesn't touch the screen edge -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4 px-6 md:px-0">
         <div class="space-y-4">
           <h2 class="text-6xl md:text-8xl font-black uppercase tracking-tighter leading-none italic text-slate-900">
             The <span class="text-red-600">4</span> Steps
@@ -16,18 +19,19 @@
         </p>
       </div>
 
-      <!-- The 4 Steps Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- 2. The Grid: gap-12 on mobile creates the big vertical space you want between cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-8 px-0">
         
         <!-- STEP 1 -->
-        <div class="group relative bg-slate-900 rounded-[2.5rem] p-8 text-white overflow-hidden transition-all hover:-translate-y-2">
+        <!-- rounded-none on mobile makes it full-width flush; p-10 adds more internal space -->
+        <div class="group relative bg-slate-900 rounded-none md:rounded-[2.5rem] p-10 md:p-8 text-white overflow-hidden transition-all">
           <div class="relative z-10 flex flex-col h-full">
             <div class="bg-red-600 w-12 h-12 rounded-2xl flex items-center justify-center mb-6">
               <span class="text-2xl">🛡️</span>
             </div>
             <span class="text-xs font-black uppercase tracking-widest text-red-500 mb-2">Step 01</span>
             <h3 class="text-3xl font-black uppercase italic mb-4">The Origin</h3>
-            <p class="text-slate-400 leading-relaxed mb-8">
+            <p class="text-slate-400 leading-relaxed mb-8 text-lg">
               Heaven was created for you. Hell was for the devil. But through temptation, the enemy sought to steal humanity's destiny.
             </p>
           </div>
@@ -35,14 +39,14 @@
         </div>
 
         <!-- STEP 2 -->
-        <div class="group relative bg-slate-50 rounded-[2.5rem] p-8 border border-slate-200 overflow-hidden transition-all hover:-translate-y-2">
+        <div class="group relative bg-slate-50 rounded-none md:rounded-[2.5rem] p-10 md:p-8 border-y md:border border-slate-200 overflow-hidden transition-all">
           <div class="relative z-10 flex flex-col h-full">
             <div class="bg-slate-900 w-12 h-12 rounded-2xl flex items-center justify-center mb-6">
               <span class="text-2xl">⚖️</span>
             </div>
             <span class="text-xs font-black uppercase tracking-widest text-slate-400 mb-2">Step 02</span>
             <h3 class="text-3xl font-black uppercase italic mb-4 text-slate-900">The Fall</h3>
-            <p class="text-slate-600 leading-relaxed mb-8">
+            <p class="text-slate-600 leading-relaxed mb-8 text-lg">
               Sin cut us off from God. By following temptation, the path to Heaven was blocked, leaving us destined for separation.
             </p>
           </div>
@@ -50,31 +54,31 @@
         </div>
 
         <!-- STEP 3 -->
-        <div class="group relative bg-slate-50 rounded-[2.5rem] p-8 border border-slate-200 overflow-hidden transition-all hover:-translate-y-2">
+        <div class="group relative bg-slate-50 rounded-none md:rounded-[2.5rem] p-10 md:p-8 border-y md:border border-slate-200 overflow-hidden transition-all">
           <div class="relative z-10 flex flex-col h-full">
             <div class="bg-slate-900 w-12 h-12 rounded-2xl flex items-center justify-center mb-6">
               <span class="text-2xl">🔥</span>
             </div>
             <span class="text-xs font-black uppercase tracking-widest text-slate-400 mb-2">Step 03</span>
             <h3 class="text-3xl font-black uppercase italic mb-4 text-slate-900">The Choice</h3>
-            <div class="space-y-2 mb-8">
-              <p class="text-red-600 font-bold text-xs uppercase">● Eternal Flames</p>
-              <p class="text-blue-500 font-bold text-xs uppercase">● Eternal Happiness</p>
-              <p class="text-slate-500 text-sm italic mt-4">"Which way do you prefer?"</p>
+            <div class="space-y-4 mb-8">
+              <p class="text-red-600 font-bold text-sm uppercase">● Eternal Flames</p>
+              <p class="text-blue-500 font-bold text-sm uppercase">● Eternal Happiness</p>
+              <p class="text-slate-500 text-lg italic mt-4">"Which way do you prefer?"</p>
             </div>
           </div>
           <div class="absolute -bottom-10 -right-10 text-[12rem] font-black text-slate-200/50 leading-none pointer-events-none">3</div>
         </div>
 
         <!-- STEP 4 -->
-        <div class="group relative bg-red-600 rounded-[2.5rem] p-8 text-white overflow-hidden transition-all hover:-translate-y-2 shadow-xl shadow-red-200">
+        <div class="group relative bg-red-600 rounded-none md:rounded-[2.5rem] p-10 md:p-8 text-white overflow-hidden transition-all shadow-xl">
           <div class="relative z-10 flex flex-col h-full">
             <div class="bg-white w-12 h-12 rounded-2xl flex items-center justify-center mb-6 shadow-lg">
               <span class="text-2xl">✝️</span>
             </div>
             <span class="text-xs font-black uppercase tracking-widest text-red-200 mb-2">Step 04</span>
             <h3 class="text-3xl font-black uppercase italic mb-4">The Savior</h3>
-            <p class="text-white leading-relaxed mb-8">
+            <p class="text-white leading-relaxed mb-8 text-lg">
               Jesus died on the Cross instead of us. Through His sacrifice, you are forgiven and allowed to enter Heaven.
             </p>
           </div>
@@ -83,8 +87,8 @@
       </div>
 
       <!-- PRAYER SECTION -->
-      <div class="mt-20 bg-slate-900 rounded-[4rem] p-1 text-white overflow-hidden">
-        <div class="border border-white/10 rounded-[3.9rem] p-12 md:p-24 flex flex-col items-center text-center space-y-10">
+      <div class="mt-20 bg-slate-900 rounded-none md:rounded-[4rem] p-1 text-white overflow-hidden">
+        <div class="border-y md:border border-white/10 rounded-none md:rounded-[3.9rem] p-12 md:p-24 flex flex-col items-center text-center space-y-10">
           <div class="space-y-4">
             <h3 class="text-4xl md:text-6xl font-black uppercase tracking-tighter italic">Receive Him Now</h3>
             <p class="text-red-500 font-bold uppercase tracking-[0.4em] text-sm">Read this prayer out loud</p>

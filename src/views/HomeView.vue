@@ -36,8 +36,10 @@ const photos = [
     </header>
 
     <!-- MAIN CONTENT -->
-    <main class="max-w-7xl mx-auto py-20 px-6 space-y-32 flex-grow w-full">
-      
+  
+     <!-- px-0 on mobile, px-6 on desktop -->
+<main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full">
+ 
       <!-- ROW 1: BELIEFS -->
       <section class="space-y-12">
         <div class="text-center space-y-2">
