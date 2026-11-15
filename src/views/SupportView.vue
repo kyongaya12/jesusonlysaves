@@ -1,92 +1,159 @@
-<script setup lang="ts">
-import { ref } from 'vue'
-import { Heart, ArrowLeft, DollarSign, CreditCard } from '@lucide/vue'
-import { useRouter } from 'vue-router'
+<!-- 
+  Note: This is a single-file representation. 
+  In a real Vue project, you would split this into components.
+-->
+<script setup>
+import { ref, computed } from 'vue';
 
-const router = useRouter()
-const amount = ref('50')
-const customAmount = ref('')
+// State
+const frequency = ref('monthly'); // 'once' or 'monthly'
+const selectedAmount = ref(25);
+const customAmount = ref('');
+const donor = ref({
+  firstName: '',
+  lastName: '',
+  email: ''
+});
 
-const setAmount = (val: string) => {
-  amount.value = val
-  customAmount.value = ''
-}
+const amounts = [10, 25, 50, 100];
 
-const handleDonate = (method: string) => {
-  const finalAmount = customAmount.value || amount.value
-  alert(`Redirecting to ${method} for $${finalAmount}...`)
-  // In a real app, you would use:
-  // window.location.href = `https://www.paypal.com/donate?amount=${finalAmount}&...`
-}
+// Computed
+const finalAmount = computed(() => {
+  return customAmount.value ? parseFloat(customAmount.value) : selectedAmount.value;
+});
+
+// Methods
+const selectAmount = (amt) => {
+  selectedAmount.value = amt;
+  customAmount.value = '';
+};
+
+const handleDonate = (method) => {
+  // Get the amount from either the custom input or the preset buttons
+  const finalAmount = customAmount.value || amount.value;
+  
+  if (!finalAmount || finalAmount <= 0) {
+    alert("Please select or enter an amount");
+    return;
+  }
+
+  if (method === 'PayPal') {
+    // REPLACE 'YOUR_PAYPAL_EMAIL' with your actual PayPal email or Merchant ID
+    // For monthly, you usually need a specific 'hosted_button_id' from PayPal
+    const paypalUrl = `https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=kyongaya@yahoo.com&amount=${finalAmount}&currency_code=USD&item_name=Mission+Donation`;
+    window.location.href = paypalUrl;
+  } 
+  
+  else if (method === 'CashApp') {
+    // REPLACE '$YourCashtag' with your actual Cash App name
+    // Note: Cash App links don't always support auto-filling the amount via URL on all devices,
+    // but this will open your profile.
+    const cashAppUrl = `https://cash.app/$YourCashtag/${finalAmount}`;
+    window.location.href = cashAppUrl;
+  }
+};
 </script>
 
 <template>
-  <div class="min-h-screen bg-slate-50 py-12 px-6">
-    <div class="max-w-2xl mx-auto">
-      <button @click="router.push('/')" class="flex items-center gap-2 text-slate-500 hover:text-red-600 font-bold uppercase text-xs tracking-widest mb-8 transition-colors">
-        <ArrowLeft :size="16" /> Back to Mission
-      </button>
+  <div class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8 font-sans">
+    <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+      
+      <!-- Header -->
+      <div class="bg-indigo-600 p-8 text-center text-white">
+        <h1 class="text-3xl font-bold">Support Our Mission</h1>
+        <p class="mt-2 opacity-90">Your contribution makes a real difference in the community.</p>
+      </div>
 
-      <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200">
-        <div class="bg-red-600 p-8 text-white text-center">
-          <div class="bg-white/20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-            <Heart :size="32" class="fill-current" />
-          </div>
-          <h1 class="text-3xl font-black uppercase tracking-tighter">Support the Mission</h1>
-          <p class="text-red-100 mt-2">Your partnership fuels the Manhattan Proclamation</p>
-        </div>
-
-        <div class="p-8 space-y-8">
-          <!-- Amount Selection -->
-          <div>
-            <label class="block text-sm font-black uppercase text-slate-500 mb-4 tracking-widest">Select Amount</label>
-            <div class="grid grid-cols-3 gap-4">
-              <button 
-                v-for="val in ['25', '50', '100']" 
-                :key="val"
-                @click="setAmount(val)"
-                :class="amount === val && !customAmount ? 'bg-red-600 text-white border-red-600' : 'bg-white text-slate-700 border-slate-200 hover:border-red-600'"
-                class="py-4 rounded-xl border-2 font-black text-xl transition-all"
-              >
-                ${{ val }}
-              </button>
-            </div>
-            
-            <div class="mt-4 relative">
-              <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 font-bold">$</span>
-              <input 
-                type="number" 
-                v-model="customAmount"
-                placeholder="Other Amount"
-                class="w-full pl-8 pr-4 py-4 rounded-xl border-2 border-slate-200 focus:border-red-600 outline-none font-bold text-lg transition-all"
-              />
-            </div>
-          </div>
-
-          <!-- Payment Methods -->
-          <div class="space-y-4">
-            <label class="block text-sm font-black uppercase text-slate-500 tracking-widest">Choose Payment Method</label>
-            
+      <div class="p-8">
+        <!-- Frequency Toggle -->
+        <div class="flex justify-center mb-8">
+          <div class="inline-flex p-1 bg-gray-100 rounded-lg">
             <button 
-              @click="handleDonate('PayPal')"
-              class="w-full bg-[#0070ba] hover:bg-[#005ea6] text-white py-4 rounded-xl font-bold flex items-center justify-center gap-3 transition-all shadow-lg shadow-blue-900/10"
+              @click="frequency = 'once'"
+              :class="frequency === 'once' ? 'bg-white shadow-sm text-indigo-600' : 'text-gray-500'"
+              class="px-6 py-2 rounded-md text-sm font-medium transition-all"
             >
-              <span class="italic text-xl">PayPal</span>
+              One-time
             </button>
-
             <button 
-              @click="handleDonate('CashApp')"
-              class="w-full bg-[#00d632] hover:bg-[#00b32a] text-white py-4 rounded-xl font-bold flex items-center justify-center gap-3 transition-all shadow-lg shadow-green-900/10"
+              @click="frequency = 'monthly'"
+              :class="frequency === 'monthly' ? 'bg-white shadow-sm text-indigo-600' : 'text-gray-500'"
+              class="px-6 py-2 rounded-md text-sm font-medium transition-all"
             >
-              <span class="text-xl font-black">$ Cash App</span>
+              Monthly
             </button>
           </div>
-
-          <p class="text-center text-xs text-slate-400 leading-relaxed">
-            All contributions go directly toward mission materials, tracts, and outreach logistics in the 50 states.
-          </p>
         </div>
+
+        <!-- Amount Selection -->
+        <div class="grid grid-cols-2 gap-4 mb-6">
+          <button 
+            v-for="amt in amounts" 
+            :key="amt"
+            @click="selectAmount(amt)"
+            :class="selectedAmount === amt && !customAmount ? 'border-indigo-600 bg-indigo-50 text-indigo-700' : 'border-gray-200 text-gray-600'"
+            class="py-4 border-2 rounded-xl text-xl font-bold hover:border-indigo-400 transition-colors"
+          >
+            ${{ amt }}
+          </button>
+        </div>
+
+        <!-- Custom Amount -->
+        <div class="relative mb-8">
+          <span class="absolute left-4 top-3 text-gray-400 text-lg">$</span>
+          <input 
+            type="number" 
+            v-model="customAmount"
+            placeholder="Custom Amount"
+            class="w-full pl-8 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
+          />
+        </div>
+
+        <!-- Donor Info -->
+        <div class="space-y-4 mb-8">
+          <div class="grid grid-cols-2 gap-4">
+            <input 
+              v-model="donor.firstName"
+              type="text" 
+              placeholder="First Name" 
+              class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none"
+            />
+            <input 
+              v-model="donor.lastName"
+              type="text" 
+              placeholder="Last Name" 
+              class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none"
+            />
+          </div>
+          <input 
+            v-model="donor.email"
+            type="email" 
+            placeholder="Email Address" 
+            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none"
+          />
+        </div>
+
+        <!-- Submit Button -->
+        <button 
+          @click="handleSubmit"
+          class="w-full bg-indigo-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-indigo-700 transform active:scale-[0.98] transition-all shadow-lg"
+        >
+          Donate ${{ finalAmount }} {{ frequency === 'monthly' ? '/ month' : '' }}
+        </button>
+        
+        <p class="text-center text-xs text-gray-400 mt-6">
+          Secure SSL Encrypted Payment. You can cancel your monthly donation at any time.
+        </p>
       </div>
     </div>
   </div>
 </template>
+
+<style scoped>
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+</style>

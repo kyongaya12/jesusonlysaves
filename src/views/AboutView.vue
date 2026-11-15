@@ -1,85 +1,145 @@
 <template>
-  <div class="about-page">
-    <!-- HEADER SECTION -->
-    <section class="bg-slate-900 py-20 text-center text-white">
-      <div class="container mx-auto px-4">
-        <h1 class="text-4xl md:text-6xl font-black uppercase tracking-tighter mb-4">
-          Our <span class="text-red-600">Mission</span>
+  <div class="bg-slate-50 min-h-screen font-sans">
+    <!-- Header Section -->
+    <div class="bg-blue-900 text-white py-28 px-6 relative overflow-hidden">
+      <div class="max-w-4xl mx-auto text-center relative z-10">
+        <!-- New Mission-Focused Title -->
+        <h2 class="text-blue-400 font-bold uppercase tracking-[0.2em] mb-4 text-sm md:text-base">
+          To the Ends of the Earth
+        </h2>
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-8 tracking-tight">
+          A Life for the Gospel
         </h1>
-        <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto font-medium uppercase tracking-widest">
-          Proclaiming Jesus Christ in the Heart of Manhattan
+        <p class="text-xl md:text-2xl opacity-90 font-light leading-relaxed max-w-3xl mx-auto">
+          From a childhood in South Korea to the mission fields of Asian countries and the streets of New York City, reaching all nations with the Gospel.
         </p>
       </div>
-    </section>
+      <!-- Decorative background element -->
+      <div class="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-blue-800 rounded-full opacity-20 blur-3xl"></div>
+    </div>
 
-    <!-- CORE MESSAGE SECTION -->
-    <section class="py-16 container mx-auto px-4">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div>
-          <h2 class="text-3xl font-black uppercase tracking-tight mb-6 border-l-4 border-red-600 pl-4">
-            The Proclamation
-          </h2>
-          <p class="text-slate-700 leading-relaxed mb-6 text-lg">
-            Every Saturday, from <strong>11:00 AM to 2:00 PM</strong>, our team gathers in front of 
-            <strong>Penn Station, Manhattan</strong>. We stand with flags and placards to share the 
-            good news of the Gospel with thousands of people passing through the city.
-          </p>
-          <div class="bg-slate-50 p-6 rounded-lg border border-slate-200 italic text-slate-600">
-            "Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved."
-            <br>
-            <span class="font-bold not-italic text-red-600">— Acts 4:12</span>
+    <div class="max-w-6xl mx-auto px-6 -mt-12 pb-20">
+      <!-- Main Bio Card -->
+      <div class="bg-white rounded-3xl shadow-xl overflow-hidden mb-16 border border-gray-100">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+          <!-- Image Side -->
+          <div class="bg-gray-100 h-[450px] lg:h-auto flex items-center justify-center relative group">
+            <div class="text-center p-12">
+        <img src="/src/assets/images/pastor-and-his-wife.jpg" class="object-cover" /> 
+              <Users class="w-24 h-24 text-gray-300 mx-auto mb-4" />
+              <p class="text-gray-500 font-medium italic">Rev. Paul Kim & Rev. Dr. Kim</p>
+            </div>
+            <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur text-blue-900 px-5 py-2 rounded-xl text-sm font-bold shadow-md border border-blue-100">
+              Jesus Only Proclamation
+            </div>
+          </div>
+
+          <!-- Text Side -->
+          <div class="p-8 md:p-14 space-y-6">
+            <div class="flex items-center gap-2 text-blue-600 font-bold text-sm uppercase tracking-widest">
+              <Globe class="w-4 h-4" /> Multi-National Outreach
+            </div>
+            <h2 class="text-4xl font-bold text-blue-900">Rev. Paul Kim</h2>
+            <p class="text-gray-700 text-lg leading-relaxed">
+              Rev. Paul Kim is a man driven by a single passion: <strong>Jesus Only.</strong> With a ministry spanning five decades, his journey is a testament to God's faithfulness—overcoming persecution and arrest in China to bring the light of the Gospel to the most crowded corners of the world.
+            </p>
+            <p class="text-gray-700 text-lg leading-relaxed">
+              Alongside his wife, an ordained Reverend with a <strong>Ph.D. in Psychology</strong>, they lead a multi-faceted ministry that balances bold public proclamation with deep spiritual care and academic training at their Bible College.
+            </p>
+            
+            <!-- Bottom Banner/Circle Buttons -->
+            <div class="pt-8 flex flex-wrap items-center gap-6 border-t border-gray-100">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white shadow-lg">
+                  <Flag class="w-6 h-6" />
+                </div>
+                <span class="text-sm font-bold text-gray-800 uppercase tracking-tight">Jesus Only<br/>Proclamation</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                  <Globe class="w-6 h-6" />
+                </div>
+                <span class="text-sm font-bold text-gray-800 uppercase tracking-tight">All Nations<br/>Outreach</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                  <Heart class="w-6 h-6" />
+                </div>
+                <span class="text-sm font-bold text-gray-800 uppercase tracking-tight">Homeless<br/>Ministry</span>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="bg-slate-200 aspect-video rounded-xl flex items-center justify-center text-slate-400 font-bold uppercase tracking-widest">
-          [Photo of Penn Station Team]
-        </div>
       </div>
-    </section>
 
-    <!-- LEADERSHIP SECTION -->
-    <section class="bg-slate-50 py-16">
-      <div class="container mx-auto px-4 text-center">
-        <h2 class="text-3xl font-black uppercase tracking-tight mb-12">Leadership</h2>
-        <div class="max-w-md mx-auto bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
-          <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-6 overflow-hidden">
-             <!-- You can add an image here later -->
-             <div class="w-full h-full flex items-center justify-center text-slate-400">Pastor</div>
+      <!-- Timeline Section -->
+      <div class="mb-20">
+        <h3 class="text-2xl font-bold text-center text-blue-900 mb-12 uppercase tracking-widest">The Journey of Faith</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div v-for="(item, index) in timeline" :key="index" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-all">
+            <div class="text-blue-600 font-black text-xl mb-2">{{ item.year }}</div>
+            <h4 class="font-bold text-gray-900 mb-3">{{ item.title }}</h4>
+            <p class="text-gray-600 text-sm leading-relaxed">{{ item.description }}</p>
           </div>
-          <h3 class="text-2xl font-bold text-slate-900">Rev. Paul HeeBok Kim</h3>
-          <p class="text-red-600 font-bold uppercase tracking-widest text-sm mb-4">Lead Missionary</p>
-          <p class="text-slate-600 italic">
-            Leading a multi-national team of volunteers to proclaim that Jesus is the only way to salvation.
-          </p>
         </div>
       </div>
-    </section>
 
-    <!-- CALL TO ACTION -->
-    <section class="py-20 text-center">
-      <div class="container mx-auto px-4">
-        <h2 class="text-3xl font-black uppercase mb-6">Join The Team</h2>
-        <p class="text-slate-600 mb-8 max-w-xl mx-auto">
-          Whether you are a preacher, a musician, or simply want to hold a flag and pray, 
-          there is a place for you in Manhattan.
-        </p>
-        <router-link to="/support" class="inline-block bg-red-600 text-white px-10 py-4 rounded-full font-black uppercase tracking-widest hover:bg-red-700 transition shadow-lg">
-          Support the Mission
-        </router-link>
+      <!-- Impact Pillars -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div v-for="(pillar, index) in pillars" :key="index" class="bg-white p-8 rounded-3xl shadow-sm border border-gray-50 flex gap-6">
+          <div class="bg-blue-50 w-16 h-16 rounded-2xl flex items-center justify-center flex-shrink-0">
+            <component :is="pillar.icon" class="w-8 h-8 text-blue-600" />
+          </div>
+          <div>
+            <h4 class="text-xl font-bold text-gray-900 mb-2">{{ pillar.title }}</h4>
+            <p class="text-gray-600 leading-relaxed">{{ pillar.description }}</p>
+          </div>
+        </div>
       </div>
-    </section>
+    </div>
   </div>
 </template>
 
 <script setup>
-// No special logic needed
-</script>
+import { 
+  MapPin, BookOpen, Users, Flag, Heart, 
+  ShieldAlert, Coffee, Globe, Award 
+} from 'lucide-vue-next';
 
-<style scoped>
-.about-page {
-  animation: fadeIn 0.5s ease-in-out;
-}
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-</style>
+const timeline = [
+  {
+    year: "Age 5-19",
+    title: "The Early Call",
+    description: "From childhood Sunday school in South Korea to becoming a bold evangelist by age 19.",
+  },
+  {
+    year: "Missionary",
+    title: "Asian Countries",
+    description: "Served as a missionary across Asia, standing firm even when arrested in China for the Gospel.",
+  },
+  {
+    year: "NYC",
+    title: "Reaching All Nations",
+    description: "Moved to Queens 20 years ago, expanding the ministry to embrace people of all nationalities.",
+  },
+  {
+    year: "Today",
+    title: "50-State Tour",
+    description: "Proclaiming Jesus across the USA and serving the homeless in the heart of Manhattan.",
+  }
+];
+
+const pillars = [
+  {
+    title: "Homeless Outreach",
+    description: "Bringing food, prayer, and the love of Jesus to those living on the streets of New York City.",
+    icon: Coffee
+  },
+  {
+    title: "Bible College",
+    description: "16 years of training disciples and ministers to carry the fire of the Gospel to the world.",
+    icon: BookOpen
+  }
+];
+</script>
+a few seconds ago
