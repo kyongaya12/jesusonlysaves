@@ -24,13 +24,30 @@ const photos = [
      <!-- HERO -->
     
    <header class="relative h-[380px] md:h-[550px] w-full bg-slate-900 overflow-hidden">
-  <img src="/src/assets/images/jesus-proclamation.png" class="w-full h-full object-cover object-[center_35%] opacity-40" />
+  
+  <!-- Mobile Image (Shown on small screens) -->
+  <img 
+    src="/src/assets/images/jesus-proclamation-mobile.png" 
+    alt="Manhattan Proclamation Mobile" 
+    class="block md:hidden w-full h-full object-cover object-center opacity-40" 
+  />
+
+  <!-- Desktop Image (Shown on medium screens and up) -->
+  <img 
+    src="/src/assets/images/jesus-proclamation.png" 
+    alt="Manhattan Proclamation Desktop" 
+    class="hidden md:block w-full h-full object-cover object-[center_75%] opacity-40" 
+  />
+
+  <!-- Overlay Content -->
   <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-6 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-slate-950/40">
     <h1 class="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter italic">
       Manhattan Proclamation
     </h1>
     <div class="h-2 w-28 bg-red-600 my-4 mx-auto"></div>
-    <p class="text-white font-bold uppercase tracking-[0.4em] text-xs sm:text-base md:text-lg">Jesus is the Only Way to Salvation</p>
+    <p class="text-white font-bold uppercase tracking-[0.4em] text-xs sm:text-base md:text-lg">
+      Jesus is the Only Way to Salvation
+    </p>
   </div>
 </header>
 
@@ -71,34 +88,70 @@ const photos = [
         </div>
       </section>
 
+
+      <!-- Stand Against Religious Pluralism / WCC -->
+<div class="my-10 bg-slate-900 text-white p-6 sm:p-8 rounded-2xl border border-slate-800 shadow-lg">
+  <div class="max-w-3xl mx-auto space-y-4 text-center sm:text-left">
+    <div class="inline-block bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+      Our Stand on Truth
+    </div>
+    <h3 class="text-xl sm:text-2xl font-black tracking-tight text-white">
+      Uncompromising Biblical Faith
+    </h3>
+    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+      We want to make it unequivocally clear that <strong>Jesus Only Proclamation</strong> is completely independent of and not affiliated with the World Council of Churches (WCC), the World Evangelical Alliance (WEA), or any ecumenical organizations that compromise biblical truth, promote religious pluralism, or teach that paths other than Jesus Christ can lead to salvation.
+    </p>
+    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+      We stand strictly upon the unchanging Word of God: salvation is found in no one else, for there is no other name under heaven given among men by which we must be saved (Acts 4:12).
+    </p>
+  </div>
+</div>
+
       <!-- NEW SECTION: LEADERSHIP & SPIRITUAL TERRITORY -->
-      <section class="bg-slate-50 rounded-[3rem] p-12 md:p-20 border border-slate-200">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div class="space-y-8 ">
-            <div class="inline-block bg-red-600 text-white px-4 py-1 rounded-lg text-xs font-black uppercase tracking-widest">
-              Mission Leadership
-            </div>
-            <h2 class="text-4xl md:text-5xl font-black uppercase tracking-tighter italic leading-none">
-              Led by Korean <br/>
-              <span class="text-red-600">Rev. Paul Kim</span>
-            </h2>
-            <p class="text-xl text-slate-600 leading-relaxed">
-              This proclamation mission is a global effort. We stand together with believers from <strong class="text-slate-900">all nations</strong> who confess Jesus Christ as Lord.
-            </p>
-          </div>
-          
-          <div class="bg-white p-10 rounded-[2rem] shadow-xl border border-slate-100 space-y-6">
-            <div class="text-3xl">🕊️</div>
-            <h3 class="text-2xl font-black uppercase italic">Join the Spiritual Territory</h3>
-            <p class="text-slate-600 leading-relaxed">
-              We invite you to join our team in this spiritual journey. Together, we pray and act so that <strong class="text-red-600">God's blessing</strong> flows through New York City and across the entire United States.
-            </p>
-            <button class="w-full bg-slate-900 text-white font-black py-4 rounded-xl uppercase tracking-widest hover:bg-red-600 transition-colors">
-              Connect with the Team
-            </button>
-          </div>
+      <section class="relative my-12 bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-200">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+        
+        <!-- Column 1: Rev. Paul Kim's Picture Box -->
+        <div class="relative rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-slate-100 aspect-[4/5] max-w-sm mx-auto w-full">
+          <img 
+            src="/src/assets/images/leader.PNG" 
+            alt="Rev. Paul Kim" 
+            class="w-full h-full object-cover object-center"
+          />
         </div>
-      </section>
+
+        <!-- Column 2: Leadership Info -->
+        <div class="space-y-4 text-left lg:col-span-1">
+          <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full inline-block shadow-sm">
+            Mission Leadership
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tight italic leading-tight">
+            Led by Korean <br/>
+            <span class="text-red-600">Rev. Paul Kim</span>
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            This proclamation mission is a global effort. We stand together with believers from <strong>all nations</strong> who confess Jesus Christ as Lord.
+          </p>
+        </div>
+
+        <!-- Column 3: Join the Spiritual Territory Card -->
+        <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-4 lg:col-span-1">
+          <div class="flex items-center space-x-3">
+            <span class="text-2xl">🕊️</span>
+            <h3 class="font-extrabold text-slate-900 text-lg tracking-wide uppercase">
+              Join the Spiritual Territory
+            </h3>
+          </div>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            We invite you to join our team in this spiritual journey. Together, we pray and act so that <span class="text-red-600 font-semibold">God's blessing</span> flows through New York City and across the entire United States.
+          </p>
+          <button class="w-full py-3 px-6 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm uppercase tracking-wider rounded-xl transition shadow-md cursor-pointer">
+            Connect With The Team
+          </button>
+        </div>
+
+      </div>
+    </section>
    
 <!-- ROW 2: Activities-->
       <section class="space-y-12 mt-24">
