@@ -11,11 +11,11 @@ const handlePrayerAction = () => {
 </script>
 
 <template>
-  <div class="min-h-screen bg-slate-50 text-slate-800 py-10 px-4 sm:px-6 lg:px-8">
+  <div class="min-h-screen bg-white text-slate-800 py-0 sm:py-10 px-0 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto space-y-12">
       
       <!-- Top Large Landscape Hero Image -->
-      <div class="relative w-full h-72 sm:h-96 rounded-3xl overflow-hidden shadow-lg border border-slate-200">
+      <div class="relative w-full h-72 sm:h-96 sm:rounded-3xl overflow-hidden shadow-none sm:shadow-lg border-0">
         <img 
           src="/src/assets/images/jesus-with-cross.png" 
           alt="Why Jesus Only Landscape Hero" 
@@ -34,7 +34,7 @@ const handlePrayerAction = () => {
       </div>
 
       <!-- Header Section -->
-      <header class="text-center bg-white shadow-sm rounded-2xl p-8 border border-slate-100">
+      <header class="text-center bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <span class="inline-block bg-red-100 text-red-700 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
           The Absolute Truth
         </span>
@@ -50,7 +50,7 @@ const handlePrayerAction = () => {
       </header>
 
       <!-- Section 1: Why Did Jesus Have to Come? -->
-      <section class="bg-white shadow-sm rounded-2xl p-6 sm:p-8 border border-slate-100">
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">1</span>
           Why Did Jesus Have to Come?
@@ -86,7 +86,7 @@ const handlePrayerAction = () => {
       </section>
 
       <!-- Section 2: Jesus Is the Son of God -->
-      <section class="bg-white shadow-sm rounded-2xl p-6 sm:p-8 border border-slate-100">
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">2</span>
           Jesus Is the Son of God, Not Just a Prophet
@@ -111,7 +111,7 @@ const handlePrayerAction = () => {
       </section>
 
       <!-- Section 3: The Supreme Sacrifice -->
-      <section class="bg-white shadow-sm rounded-2xl p-6 sm:p-8 border border-slate-100">
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">3</span>
           The Supreme Sacrifice on the Cross (Divine Blood)
@@ -135,7 +135,7 @@ const handlePrayerAction = () => {
       </section>
 
       <!-- Section 4: Resurrection & Holy Spirit -->
-      <section class="bg-white shadow-sm rounded-2xl p-6 sm:p-8 border border-slate-100">
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">4</span>
           His Victorious Resurrection & The Gift of the Holy Spirit
@@ -151,7 +151,7 @@ const handlePrayerAction = () => {
       </section>
 
       <!-- Section 5: Eternal Choice (Heaven, Hell, and Judgment) -->
-      <section class="bg-white shadow-sm rounded-2xl p-6 sm:p-8 border border-slate-100 space-y-8">
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-8">
         <div class="flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">5</span>
           <h2 class="text-2xl font-bold text-slate-900">Your Eternal Choice: Heaven, Hell, and the Judgment</h2>
@@ -261,32 +261,10 @@ const handlePrayerAction = () => {
         <SalvationSteps />
       </section>
 
-      <!-- Acceptance Prayer Section -->
-      <section class="bg-gradient-to-br from-red-900 to-slate-900 text-white rounded-2xl p-8 shadow-xl">
-        <div class="text-center max-w-2xl mx-auto space-y-4">
-          <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-            An Invitation to Receive Him Today
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-bold">Acceptance Prayer</h2>
-          <p class="text-slate-200 text-sm">
-            If the Holy Spirit is speaking to your heart right now, do not wait. Open your heart and surrender your life to the true Savior in faith:
-          </p>
-
-          <div class="bg-white/10 p-6 rounded-xl text-left text-sm sm:text-base leading-relaxed backdrop-blur-sm border border-white/20 italic">
-            "Lord Jesus, I confess that I am a sinner in need of saving. I believe with all my heart that You are not just a prophet, but the eternal Son of God. I believe You came to earth, virgin-born by the Holy Spirit, died on the cross for my sins, and rose victoriously from the dead. Right now, I turn away from my sin and put my complete trust in You alone. Please forgive me, cleanse me with Your divine blood, and make me new. Come into my heart as my Lord and Savior. Fill me with Your Holy Spirit to guide and empower me every day. Thank You for saving my soul and giving me eternal life. In Jesus’ mighty name, Amen."
-          </div>
-
-          <button 
-            @click="handlePrayerAction"
-            class="mt-4 px-8 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-xl transition shadow-lg transform active:scale-95"
-          >
-            {{ buttonText }}
-          </button>
-        </div>
-      </section>
+     
 
       <!-- BRIDGE SECTION: Your New Walk in Christ -->
-      <section class="bg-white shadow-sm rounded-2xl p-6 sm:p-8 border border-slate-100 space-y-6">
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-6">
         <div class="text-center max-w-2xl mx-auto space-y-3">
           <span class="inline-block bg-slate-100 text-slate-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
             Growing in Your Faith
@@ -331,10 +309,10 @@ const handlePrayerAction = () => {
       </section>
 
       <!-- Section 6: The Holy Spirit Banner & Teaching -->
-      <section class="bg-white shadow-sm rounded-2xl p-6 sm:p-8 border border-slate-100 space-y-6">
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-6">
         
         <!-- Large Holy Spirit / Divine Light Banner Image -->
-        <div class="relative w-full h-64 sm:h-80 rounded-2xl overflow-hidden shadow-md">
+        <div class="relative w-full h-64 sm:h-80 sm:rounded-2xl overflow-hidden shadow-none sm:shadow-md">
           <img 
             src="/src/assets/images/baptism-of-holy-sprit.png" 
             alt="Holy Spirit Divine Light" 
@@ -386,6 +364,87 @@ const handlePrayerAction = () => {
             </p>
           </div>
         </div>
+      </section>
+
+      <!-- Section 7: Spiritual Growth & Kingdom Work (Added to Complete Content) -->
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-8">
+        
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+            Spiritual Growth & Kingdom Work
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight uppercase italic">
+            Walking in the Spirit Until the End
+          </h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base">
+            Salvation is just the beginning. As we grow in the Spirit, we are called to be active participants in God's harvest until He returns.
+          </p>
+        </div>
+
+        <!-- Growth Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-black text-sm mb-4">
+                🔥
+              </div>
+              <h3 class="font-bold text-slate-900 text-base mb-2">Engaged in Kingdom Work</h3>
+              <p class="text-slate-600 text-xs leading-relaxed">
+                Actively participating in soul-winning, loving our neighbors, and being a vital pillar in the body of Christ.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-semibold text-amber-700">
+              Matthew 28:19-20
+            </div>
+          </div>
+
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-black text-sm mb-4">
+                🪔
+              </div>
+              <h3 class="font-bold text-slate-900 text-base mb-2">The Oil That Never Burns Out</h3>
+              <p class="text-slate-600 text-xs leading-relaxed">
+                Like the wise virgins waiting for the Bridegroom with extra oil, we must stay filled with the Holy Spirit and remain watchful.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-semibold text-amber-700">
+              Matthew 25:1-13
+            </div>
+          </div>
+
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-black text-sm mb-4">
+                👑
+              </div>
+              <h3 class="font-bold text-slate-900 text-base mb-2">Finishing Well</h3>
+              <p class="text-slate-600 text-xs leading-relaxed">
+                Staying faithful to the end so we can hear our Master say: "Well done, good and faithful servant."
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-semibold text-amber-700">
+              Matthew 25:21
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Final Callout Banner with Closing Sentence -->
+        <section class="bg-gradient-to-br from-amber-900 to-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl text-center space-y-4">
+          <span class="bg-amber-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            The Bridegroom is Coming
+          </span>
+          <h3 class="text-xl sm:text-2xl font-bold">Keep Your Lamp Burning Bright</h3>
+          <p class="text-slate-200 text-sm max-w-2xl mx-auto leading-relaxed">
+            "Let your light shine before others, that they may see your good deeds and glorify your Father in heaven." Keep walking in obedience, fueled by His daily grace, until the glorious day of His return!
+          </p>
+          <div class="pt-4 border-t border-white/10 text-xs sm:text-sm italic font-medium text-amber-200">
+            "May our lamps never grow dim, our faith never waver, and our lives forever glorify the King until we finally hear Him say, 'Welcome home, My faithful child.'"
+          </div>
+        </section>
+
       </section>
 
     </div>
