@@ -1,22 +1,36 @@
-
 <template>
   <section class="bg-white py-20 px-6 border-t border-gray-100">
     <div class="max-w-5xl mx-auto">
-      <!-- Spiritual Foundation Header -->
-      <div class="text-center mb-16">
-        <div class="inline-block bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold mb-4 uppercase tracking-widest">
-          The Biblical Mandate
+      
+       <!-- Top Image Section (Full Width) -->
+   
+
+       <!-- Hero Banner with Background Image and Text Positioned at Right Side Top Corner -->
+      <div class="mb-16">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl h-96 md:h-[450px] w-full flex items-start justify-end p-8 md:p-12">
+        <!-- Background Image -->
+        <img 
+           src="/src/assets/images/reclaiming-territory.png" 
+          alt="Reclaiming the Territory Background" 
+          class="absolute inset-0 w-full h-full object-cover"
+        />
+        <!-- Dark Gradient Overlay for optimal text readability -->
+        <div class="absolute inset-0 bg-gradient-to-l from-black/85 via-black/60 to-black/30"></div>
+
+        <!-- Right Side Top Corner Text Content -->
+        <div class="relative z-10 max-w-lg text-white text-right">
+          <h2 class="text-3xl md:text-4xl font-black mb-4 tracking-tight leading-tight">
+            Reclaiming the Territory
+          </h2>
+          <blockquote class="text-base md:text-lg italic text-gray-200 leading-relaxed font-serif border-r-4 border-blue-500 pr-4">
+            "Every place that the sole of your foot will tread upon I have given to you, as I said to Moses."
+            <span class="block mt-3 not-italic font-bold text-blue-400 text-sm font-sans">— JOSHUA 1:3</span>
+          </blockquote>
         </div>
-        <h2 class="text-3xl md:text-5xl font-black text-blue-900 mb-6">
-          Reclaiming the Territory
-        </h2>
-        <div class="max-w-2xl mx-auto">
-          <p class="text-xl text-gray-600 italic leading-relaxed">
-            "Every place that the sole of your foot will tread upon I have given to you, as I said to Moses." 
-            <span class="block mt-2 font-bold text-blue-900">— Joshua 1:3</span>
-          </p>
-        </div>
-      </div>
+      </div></div>
+
+      
+     
 
       <!-- Persuasive Details Grid -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
@@ -53,8 +67,21 @@
         </div>
       </div>
 
+       <div class="mb-16 mt-16">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl h-96 md:h-[450px] w-full flex items-start justify-end p-8 md:p-12">
+        <!-- Background Image -->
+        <img 
+           src="/src/assets/images/50-states-tour-proclamation-jesus.png" 
+          alt="Reclaiming the Territory Background" 
+          class="absolute inset-0 w-full h-full object-cover"
+        />
+       
+
+       
+      </div></div>
+
       <!-- Persuasive Quote Box -->
-      <div class="mt-16 bg-slate-900 rounded-[2rem] p-8 md:p-12 text-white relative overflow-hidden shadow-2xl">
+      <div class="bg-slate-900 rounded-[2rem] p-8 md:p-12 text-white relative overflow-hidden shadow-2xl">
         <div class="relative z-10">
           <h4 class="text-blue-400 font-bold uppercase tracking-widest mb-4">Our Conviction</h4>
           <p class="text-2xl md:text-3xl font-medium leading-tight mb-8">
@@ -68,6 +95,7 @@
         <!-- Decorative Icon in background -->
         <MapPin class="absolute -right-10 -bottom-10 w-64 h-64 text-white/5 rotate-12" />
       </div>
+
     </div>
   </section>
 </template>
@@ -77,7 +105,6 @@ import { ShieldCheck, Flame, MapPin } from 'lucide-vue-next';
 </script>
 
 <style scoped>
-/* Optional: Add smooth transition for hover effects */
 section {
   animation: fadeIn 0.8s ease-out;
 }
