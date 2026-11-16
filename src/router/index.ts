@@ -5,6 +5,7 @@ import HomeView from '../views/HomeView.vue'
 import AboutView from '../views/AboutView.vue'
 import SupportView from '../views/SupportView.vue'
 import TourMissionView from '../views/TourMissionView.vue'
+import WhyJesusOnlyView from '../views/WhyJesusOnlyView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -13,6 +14,11 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: HomeView
+    },
+     {
+      path: '/jesus',
+      name: 'jesus',
+      component: WhyJesusOnlyView
     },
     {
       path: '/about',
@@ -25,6 +31,7 @@ const router = createRouter({
       component: TourMissionView
 
     },
+  
     {
       path: '/support',
       name: 'support',

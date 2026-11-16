@@ -18,11 +18,11 @@
 
         <!-- Desktop Menu (Hidden on mobile, shows on large screens) -->
         <div class="hidden lg:flex items-center space-x-6">
-          <router-link to="/about" class="nav-link">About</router-link>
-          <router-link to="/homeless" class="nav-link">Homeless</router-link>
+          <router-link to="/jesus" class="nav-link">Why Jesus Only</router-link>
           <router-link to="/tour" class="nav-link">Proclamation Tour</router-link>
+          <router-link to="/homeless" class="nav-link">Homeless Outreach</router-link>
           <router-link to="/college" class="nav-link">Bible College</router-link>
-          
+          <router-link to="/about" class="nav-link">About</router-link>
           <router-link to="/support" class="bg-red-600 text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-red-700 transition shadow-md">
             Support
           </router-link>
@@ -52,10 +52,11 @@
       >
         <div v-if="isMenuOpen" class="lg:hidden bg-white border-t border-gray-100 shadow-xl">
           <div class="flex flex-col p-4 space-y-4">
-            <router-link @click="isMenuOpen = false" to="/about" class="nav-link text-base">About</router-link>
-            <router-link @click="isMenuOpen = false" to="/homeless" class="nav-link text-base">Homeless</router-link>
-            <router-link @click="isMenuOpen = false" to="/tour" class="nav-link text-base">Proclamation Tour</router-link>
+            <router-link @click="isMenuOpen = false" to="/jesus" class="nav-link text-base">Why Jesus Only</router-link>
+             <router-link @click="isMenuOpen = false" to="/tour" class="nav-link text-base">Proclamation Tour</router-link>
+            <router-link @click="isMenuOpen = false" to="/homeless" class="nav-link text-base">Homeless Outreach</router-link>
             <router-link @click="isMenuOpen = false" to="/college" class="nav-link text-base">Bible College</router-link>
+             <router-link @click="isMenuOpen = false" to="/about" class="nav-link text-base">About</router-link>
             <router-link @click="isMenuOpen = false" to="/support" class="bg-red-600 text-white px-6 py-3 rounded-xl text-center font-bold uppercase tracking-widest">
               Support
             </router-link>
