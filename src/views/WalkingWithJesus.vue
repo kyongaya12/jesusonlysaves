@@ -28,36 +28,42 @@
   </div>
 </div>
 
-<!-- The 2-Column Grid for the Cards -->
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-    <!-- Card 1 (Left Column) -->
-    <div class="p-6 bg-slate-50 rounded-2xl flex items-start gap-4">
-        <!-- Icon on the Left -->
-        <div class="flex-shrink-0">
-           <img src='/src/assets/images/bible-open-icon.png'/>
-        </div>
-        <!-- Text on the Right -->
-        <div class="space-y-2">
-            <h3 class="text-xl font-bold text-slate-900">Read God's Word Daily</h3>
-            <p class="text-base text-slate-700">Immerse yourself in the Holy Bible. If you are looking for where to start, the Gospel of John in the New Testament is especially easy to read and understand, revealing the deep love and heart of Jesus.</p>
-        </div>
+<!-- Spiritual Growth Cards Section -->
+<div class="grid grid-cols-1 mt-16 md:grid-cols-2 gap-6 w-full">
+  
+  <!-- Card 1: Read God's Word Daily -->
+  <div class="bg-white p-6 md:p-8 rounded-2xl  shadow-sm border border-slate-100 flex items-start gap-4 md:gap-6">
+    <img 
+      src="@/assets/images/bible-open-icon.png" 
+      alt="Bible Icon" 
+      class="w-[100px] h-[100px] object-contain flex-shrink-0" 
+    />
+    <div class="space-y-2">
+      <h3 class="text-xl md:text-2xl font-bold text-slate-900">Read God's Word Daily</h3>
+      <p class="text-base md:text-lg text-slate-800 leading-relaxed">
+        Immerse yourself in the Holy Bible. If you are looking for where to start, the Gospel of John in the New Testament is especially easy to read and understand, revealing the deep love and heart of Jesus.
+      </p>
     </div>
+  </div>
 
-    <!-- Card 2 (Right Column) -->
-    <div class="p-6 bg-slate-50 rounded-2xl flex items-start gap-4">
-        <!-- Icon on the Left -->
-        <div class="flex-shrink-0">
-           <img src='/src/assets/images/lift-up-hand-pray-icon.png'/>
-        </div>
-        <!-- Text on the Right -->
-        <div class="space-y-2">
-            <h3 class="text-xl font-bold text-slate-900">Pray to the Father in Jesus' Name</h3>
-            <p class="text-base text-slate-700">TTalk to God the Father openly and honestly about everything. When you finish your prayers, always pray and close in Jesus' name, because He is our mediator and the only way to the Father.</p>
-        </div>
+  <!-- Card 2: Pray to the Father in Jesus' Name -->
+  <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-4 md:gap-6">
+    <img 
+      src="@/assets/images/lift-up-hand-pray-icon.png" 
+      alt="Prayer Icon" 
+      class="w-[100px] h-[100px] object-contain flex-shrink-0" 
+    />
+    <div class="space-y-2">
+      <h3 class="text-xl md:text-2xl font-bold text-slate-900">Pray to the Father in Jesus' Name</h3>
+      <p class="text-base md:text-lg text-slate-800 leading-relaxed">
+        Talk to God the Father openly and honestly about everything. When you finish your prayers, always pray and close in Jesus' name, because He is our mediator and the only way to the Father.
+      </p>
     </div>
+  </div>
 
 </div>
+
 
        
       </section>
@@ -106,7 +112,7 @@
       <section class="bg-white shadow-none rounded-none md:rounded-3xl p-6 sm:p-8 border-0 space-y-10">
         
         <!-- Large Holy Spirit / Divine Light Banner Image -->
-        <div class="relative w-full h-64 sm:h-80 sm:rounded-2xl overflow-hidden shadow-none sm:shadow-md">
+      <div class="relative w-full h-80 sm:h-96 sm:rounded-2xl overflow-hidden shadow-none sm:shadow-md">
           <img 
             src="/src/assets/images/baptism-of-holy-sprit.png" 
             alt="Holy Spirit Divine Light" 
@@ -224,24 +230,44 @@
 
         </div>
 </section>
-        <!-- Final Callout Banner with Closing Sentence -->
-        <section class="bg-gradient-to-br from-amber-900 to-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl text-center space-y-4">
-          <span class="bg-amber-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-            The Bridegroom is Coming
-          </span>
-          <h3 class="text-xl sm:text-2xl font-bold">Keep Your Lamp Burning Bright</h3>
-          <p class="text-slate-200 text-sm max-w-2xl mx-auto leading-relaxed">
-            "Let your light shine before others, that they may see your good deeds and glorify your Father in heaven." Keep walking in obedience, fueled by His daily grace, until the glorious day of His return!
-          </p>
-          <div class="pt-4 border-t border-white/10 text-xs sm:text-sm italic font-medium text-amber-200">
+        
+<section>
+        <!-- 1. FULL WIDTH HERO BANNER (Place this right at the top of template) -->
+<div class="relative w-full py-20 md:py-32 px-6 md:px-12 overflow-hidden rounded-none md:rounded-3xl bg-cover bg-[center_top] text-center shadow-md" :style="{backgroundImage: `url(${tenbride})` }">
+  
+  <!-- Darker overlay so white text stands out clearly over the photo -->
+  <div class="absolute inset-0 bg-slate-900/75 backdrop-blur-[2px]"></div>
+
+  <!-- Content (relative z-10 keeps it above the background overlay) -->
+  <div class="relative z-10 max-w-4xl mx-auto space-y-6">
+    
+    <!-- Small Tag -->
+    <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 text-white text-sm md:text-base font-semibold tracking-wider uppercase border border-white/20">
+      The Bridegroom is Coming
+    </span>
+
+    <!-- Main Title (White text) -->
+    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white drop-shadow-md">
+      Keep Your Lamp Burning Bright
+    </h1>
+
+    <!-- Subtitle / Paragraph (Light text) -->
+    <p class="text-lg md:text-2xl text-slate-200 leading-relaxed max-w-3xl mx-auto drop-shadow">
+     "Let your light shine before others, that they may see your good deeds and glorify your Father in heaven." Keep walking in obedience, fueled by His daily grace, until the glorious day of His return!
+    </p>
+      <div class="pt-4 border-t border-white/20 text-sm sm:text-base italic font-medium text-white">
             "May our lamps never grow dim, our faith never waver, and our lives forever glorify the King until we finally hear Him say, 'Welcome home, My faithful child.'"
           </div>
-        </section>
+  </div>
+</div>
+</section>
+
 </div>
 </template>
 
 <script setup>
 import walkingJesusImg from '@/assets/images/walking-with-jesus.png'
+import tenbride from '@/assets/images/10-bride-in-bible.png'
 </script>
 <style scoped>
 </style>
