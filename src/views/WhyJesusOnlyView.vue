@@ -12,7 +12,7 @@ const handlePrayerAction = () => {
 
 <template>
   <div class="min-h-screen bg-white text-slate-800 py-0 sm:py-10 px-0 sm:px-6 lg:px-8">
-    <div class="max-w-4xl mx-auto space-y-12">
+    <div class="max-w-7xl mx-auto space-y-12">
       
       <!-- Top Large Landscape Hero Image -->
       <div class="relative w-full h-72 sm:h-96 sm:rounded-3xl overflow-hidden shadow-none sm:shadow-lg border-0">
@@ -261,11 +261,12 @@ const handlePrayerAction = () => {
         <SalvationSteps />
       </section>
 
-     
+      <img src="/src/assets/images/walking-with-jesus.png" />
 
       <!-- BRIDGE SECTION: Your New Walk in Christ -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-6">
         <div class="text-center max-w-2xl mx-auto space-y-3">
+       
           <span class="inline-block bg-slate-100 text-slate-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
             Growing in Your Faith
           </span>

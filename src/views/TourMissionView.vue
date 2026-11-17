@@ -1,5 +1,5 @@
 <template>
-  <section class="bg-white py-20 px-6 border-t border-gray-100">
+  <section class="bg-white py-10 px-6 border-t border-gray-100">
     <div class="max-w-5xl mx-auto">
       
        <!-- Top Image Section (Full Width) -->
@@ -7,7 +7,7 @@
 
        <!-- Hero Banner with Background Image and Text Positioned at Right Side Top Corner -->
       <div class="mb-16">
-      <div class="relative rounded-3xl overflow-hidden shadow-2xl h-96 md:h-[450px] w-full flex items-start justify-end p-8 md:p-12">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl h-96 md:h-[50px] w-full flex items-start justify-end p-8 md:p-12">
         <!-- Background Image -->
         <img 
            src="/src/assets/images/reclaiming-territory.png" 

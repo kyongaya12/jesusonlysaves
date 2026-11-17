@@ -1,115 +1,59 @@
-ent (Vue)
+n Steps Vue Template Component
 <template>
-  <div class="min-h-screen bg-slate-50 py-12 px-4 sm:px-6 lg:px-8 font-sans">
-    <div class="max-w-7xl mx-auto space-y-12">
+  <div class="min-h-screen bg-slate-50 py-16 px-4 sm:px-6 lg:px-8 font-sans">
+    <div class="max-w-7xl mx-auto space-y-16">
       
+      <!-- Salvation Steps Image -->
+      <div class="flex justify-center">
+        <img src="/src/assets/images/salvation-steps.png" alt="salvation steps" class="max-w-full h-auto rounded-2xl shadow-lg" />
+      </div>
+
       <!-- Section Header -->
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <span class="inline-block bg-red-100 text-red-700 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
+        <span class="inline-block bg-blue-100 text-blue-800 text-sm font-bold uppercase tracking-wider px-4 py-1.5 rounded-full mb-2">
           The Path to Eternal Life
         </span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight uppercase italic">
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight uppercase italic leading-tight">
           Steps to Receive Salvation
         </h2>
-        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+        <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
           Follow these biblical steps to surrender your life to Jesus Christ and receive eternal life.
         </p>
       </div>
-
-      <!-- 4 Visual Cards Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        
-        <!-- Step 1 -->
-        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-black text-sm mb-4">
-              01
-            </div>
-            <h3 class="font-bold text-slate-900 text-base mb-2">Acknowledge Your Sin</h3>
-            <p class="text-slate-600 text-xs leading-relaxed">
-              Realize that all have sinned and fallen short of God's holy standard.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] font-semibold text-red-600">
-            Romans 3:23
-          </div>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-black text-sm mb-4">
-              02
-            </div>
-            <h3 class="font-bold text-slate-900 text-base mb-2">Believe in Jesus Only</h3>
-            <p class="text-slate-600 text-xs leading-relaxed">
-              Trust that Jesus is the Son of God who died and rose for your sins.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] font-semibold text-red-600">
-            John 3:16
-          </div>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-black text-sm mb-4">
-              03
-            </div>
-            <h3 class="font-bold text-slate-900 text-base mb-2">Repent & Turn Away</h3>
-            <p class="text-slate-600 text-xs leading-relaxed">
-              Confess your sins to God and turn away from your old life of disobedience.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] font-semibold text-red-600">
-            Acts 3:19
-          </div>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-black text-sm mb-4">
-              04
-            </div>
-            <h3 class="font-bold text-slate-900 text-base mb-2">Receive Him in Faith</h3>
-            <p class="text-slate-600 text-xs leading-relaxed">
-              Invite Jesus into your heart as your personal Lord and Savior today.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] font-semibold text-red-600">
-            Romans 10:9
-          </div>
-        </div>
-
-      </div>
-
+       
       <!-- Acceptance Prayer Section -->
-      <section class="bg-gradient-to-br from-red-900 to-slate-900 text-white sm:rounded-2xl p-6 sm:p-8 shadow-xl">
-        <div class="text-center max-w-2xl mx-auto space-y-4">
-          <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+      <section class="bg-gradient-to-br from-blue-950 via-indigo-950 to-slate-950 text-white sm:rounded-3xl p-8 sm:p-12 shadow-2xl border border-blue-900/40">
+        <div class="text-center max-w-3xl mx-auto space-y-6">
+          
+          <span class="inline-block bg-blue-600 text-white text-sm font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-md">
             An Invitation to Receive Him Today
           </span>
-          <h2 class="text-2xl sm:text-3xl font-bold">Acceptance Prayer</h2>
-          <p class="text-slate-200 text-sm">
+
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
+            Acceptance Prayer
+          </h2>
+
+          <p class="text-slate-100 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto font-medium">
             If the Holy Spirit is speaking to your heart right now, do not wait. Open your heart and surrender your life to the true Savior in faith:
           </p>
 
-          <div class="bg-white/10 p-6 rounded-xl text-left text-sm sm:text-base leading-relaxed backdrop-blur-sm border border-white/20 italic">
+          <div class="bg-white/10 p-8 rounded-2xl text-left text-base sm:text-lg leading-relaxed backdrop-blur-md border border-white/20 italic text-white shadow-inner">
             "Lord Father, I am a sinner. I believe that Jesus Christ paid the price for my sins on the cross. I will open the doors of my heart and receive Jesus as my Savior and Lord. From now on, I will live my life putting my trust in Jesus. In the name of Jesus. Amen"
           </div>
 
-          <button 
-            @click="handlePrayerAction"
-            :disabled="confirmed"
-            :class="[
-              'mt-4 px-8 py-3 font-bold rounded-xl transition shadow-lg transform active:scale-95',
-              confirmed ? 'bg-emerald-600 text-white cursor-default' : 'bg-red-600 hover:bg-red-700 text-white cursor-pointer'
-            ]"
-          >
-            {{ buttonText }}
-          </button>
+          <div class="pt-4">
+            <button 
+              @click="handlePrayerAction"
+              :disabled="confirmed"
+              :class="[
+                'px-10 py-4 text-base sm:text-lg font-bold rounded-xl transition-all shadow-xl transform active:scale-95 cursor-pointer',
+                confirmed ? 'bg-emerald-600 text-white cursor-default shadow-emerald-900/50' : 'bg-blue-600 hover:bg-blue-500 text-white shadow-blue-900/50 hover:shadow-blue-600/40'
+              ]"
+            >
+              {{ buttonText }}
+            </button>
+          </div>
+
         </div>
       </section>
 
