@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import SalvationSteps from './SalvationSteps.vue'
+import WalkingWithJesus from './WalkingWithJesus.vue'
 
 const buttonText = ref('I Have Prayed This Prayer')
 
@@ -261,195 +262,12 @@ const handlePrayerAction = () => {
         <SalvationSteps />
       </section>
 
-      <img src="/src/assets/images/walking-with-jesus.png" />
-
-      <!-- BRIDGE SECTION: Your New Walk in Christ -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-6">
-        <div class="text-center max-w-2xl mx-auto space-y-3">
-       
-          <span class="inline-block bg-slate-100 text-slate-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-            Growing in Your Faith
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-            Your New Walk With Jesus
-          </h2>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Now that you have accepted Jesus as your Lord and Savior, a wonderful new spiritual journey begins. Here is how to grow strong in your faith:
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
-          <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-3">
-            <div class="w-10 h-10 bg-slate-900 text-white rounded-xl flex items-center justify-center font-bold text-sm">📖</div>
-            <h3 class="font-bold text-slate-900 text-base">Read God's Word Daily</h3>
-            <p class="text-slate-700 text-sm leading-relaxed">
-              Immerse yourself in the Holy Bible. If you are looking for where to start, the <strong>Gospel of John</strong> in the New Testament is especially easy to read and understand, revealing the deep love and heart of Jesus.
-            </p>
-          </div>
-
-          <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-3">
-            <div class="w-10 h-10 bg-slate-900 text-white rounded-xl flex items-center justify-center font-bold text-sm">🙏</div>
-            <h3 class="font-bold text-slate-900 text-base">Pray to the Father in Jesus' Name</h3>
-            <p class="text-slate-700 text-sm leading-relaxed">
-              Talk to God the Father openly and honestly about everything. When you finish your prayers, always pray and close in <strong>Jesus' name</strong>, because He is our mediator and the only way to the Father.
-            </p>
-          </div>
-        </div>
-
-        <div class="bg-red-50 p-6 sm:p-8 rounded-2xl border border-red-100 space-y-4">
-          <h3 class="font-bold text-red-900 text-lg flex items-center gap-2">
-            <span>🔥</span> Why You Need the Baptism of the Holy Spirit
-          </h3>
-          <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
-            As you walk this spiritual path, you will face many temptations and trials from the world and sin. In our own human strength, overcoming temptation is impossible. That is why receiving the <strong>baptism of the Holy Spirit</strong> is not just a suggestion—it is a vital command from Jesus.
-          </p>
-          <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
-            When you walk with the Holy Spirit, He leads you directly into the truth and gives you the supernatural power and guidance you need to walk victoriously with Jesus every single day.
-          </p>
-        </div>
+     
+      <section>
+      <WalkingWithJesus />
       </section>
-
-      <!-- Section 6: The Holy Spirit Banner & Teaching -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-6">
-        
-        <!-- Large Holy Spirit / Divine Light Banner Image -->
-        <div class="relative w-full h-64 sm:h-80 sm:rounded-2xl overflow-hidden shadow-none sm:shadow-md">
-          <img 
-            src="/src/assets/images/baptism-of-holy-sprit.png" 
-            alt="Holy Spirit Divine Light" 
-            class="w-full h-full object-cover"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/30 to-transparent flex items-end p-6 sm:p-8">
-            <div class="text-white">
-              <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-                The Promise of the Father
-              </span>
-              <h2 class="text-2xl sm:text-3xl font-extrabold mt-2 tracking-tight">
-                The Holy Spirit: Our Comforter & Guide
-              </h2>
-            </div>
-          </div>
-        </div>
-
-        <div class="space-y-4 text-slate-700 leading-relaxed text-sm sm:text-base pt-2">
-          <p>
-            After Jesus died on the cross and rose victoriously from the dead, He stayed with His disciples for forty days. Before ascending back to the right hand of the Father, Jesus gave them a strict and vital command: <strong>do not leave Jerusalem, but wait for the Promise of the Father</strong> (Acts 1:4-5)—the baptism of the Holy Spirit.
-          </p>
-          <p>
-            The disciples obeyed and stayed together in prayer. Then, the Day of Pentecost arrived, and the Holy Spirit came down with power!
-          </p>
-
-          <!-- Key Roles Grid -->
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
-            <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-              <h3 class="font-bold text-slate-900 mb-1 text-sm">🕊️ The Comforter & Counselor</h3>
-              <p class="text-xs text-slate-600">The Holy Spirit walks with us daily, comforting our hearts, giving divine counsel, and interceding for us.</p>
-            </div>
-            <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-              <h3 class="font-bold text-slate-900 mb-1 text-sm">📖 Leading to All Truth</h3>
-              <p class="text-xs text-slate-600">He opens our spiritual eyes to understand God's Word and keeps us walking securely on the narrow path of truth.</p>
-            </div>
-            <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-              <h3 class="font-bold text-slate-900 mb-1 text-sm">🔥 Power Over Sin</h3>
-              <p class="text-xs text-slate-600">He is the supernatural strength inside every believer helping us overcome temptation and walk away from sin.</p>
-            </div>
-          </div>
-
-          <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-3">
-            <h3 class="font-bold text-red-900 text-base">Not Just Saying "Lord, Lord"—Following His Way</h3>
-            <p class="text-slate-700 text-sm">
-              Jesus made it clear that simply calling Him "Lord, Lord" with our lips is not enough to enter the kingdom of heaven (Matthew 7:21). We must truly follow His way, obey His commands, and turn away from sin. 
-            </p>
-            <p class="text-slate-700 text-sm">
-              In our own human strength, overcoming sin is impossible. But with the Holy Spirit walking with us and living inside us, we are given the grace and power to conquer temptation and live holy lives that honor God.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 7: Spiritual Growth & Kingdom Work (Added to Complete Content) -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-8">
-        
-        <div class="text-center max-w-2xl mx-auto">
-          <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
-            Spiritual Growth & Kingdom Work
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight uppercase italic">
-            Walking in the Spirit Until the End
-          </h2>
-          <p class="text-slate-600 mt-2 text-sm sm:text-base">
-            Salvation is just the beginning. As we grow in the Spirit, we are called to be active participants in God's harvest until He returns.
-          </p>
-        </div>
-
-        <!-- Growth Cards Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          
-          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
-            <div>
-              <div class="w-10 h-10 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-black text-sm mb-4">
-                🔥
-              </div>
-              <h3 class="font-bold text-slate-900 text-base mb-2">Engaged in Kingdom Work</h3>
-              <p class="text-slate-600 text-xs leading-relaxed">
-                Actively participating in soul-winning, loving our neighbors, and being a vital pillar in the body of Christ.
-              </p>
-            </div>
-            <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-semibold text-amber-700">
-              Matthew 28:19-20
-            </div>
-          </div>
-
-          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
-            <div>
-              <div class="w-10 h-10 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-black text-sm mb-4">
-                🪔
-              </div>
-              <h3 class="font-bold text-slate-900 text-base mb-2">The Oil That Never Burns Out</h3>
-              <p class="text-slate-600 text-xs leading-relaxed">
-                Like the wise virgins waiting for the Bridegroom with extra oil, we must stay filled with the Holy Spirit and remain watchful.
-              </p>
-            </div>
-            <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-semibold text-amber-700">
-              Matthew 25:1-13
-            </div>
-          </div>
-
-          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
-            <div>
-              <div class="w-10 h-10 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center font-black text-sm mb-4">
-                👑
-              </div>
-              <h3 class="font-bold text-slate-900 text-base mb-2">Finishing Well</h3>
-              <p class="text-slate-600 text-xs leading-relaxed">
-                Staying faithful to the end so we can hear our Master say: "Well done, good and faithful servant."
-              </p>
-            </div>
-            <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-semibold text-amber-700">
-              Matthew 25:21
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Final Callout Banner with Closing Sentence -->
-        <section class="bg-gradient-to-br from-amber-900 to-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl text-center space-y-4">
-          <span class="bg-amber-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-            The Bridegroom is Coming
-          </span>
-          <h3 class="text-xl sm:text-2xl font-bold">Keep Your Lamp Burning Bright</h3>
-          <p class="text-slate-200 text-sm max-w-2xl mx-auto leading-relaxed">
-            "Let your light shine before others, that they may see your good deeds and glorify your Father in heaven." Keep walking in obedience, fueled by His daily grace, until the glorious day of His return!
-          </p>
-          <div class="pt-4 border-t border-white/10 text-xs sm:text-sm italic font-medium text-amber-200">
-            "May our lamps never grow dim, our faith never waver, and our lives forever glorify the King until we finally hear Him say, 'Welcome home, My faithful child.'"
-          </div>
-        </section>
-
-      </section>
-
-    </div>
-  </div>
+      </div>
+      </div>
 </template>
 
 <style scoped>
