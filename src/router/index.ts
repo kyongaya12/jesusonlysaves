@@ -1,11 +1,15 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
-// Import everything at the top (Standard Way)
+// Import core views
 import HomeView from '../views/HomeView.vue'
 import AboutView from '../views/AboutView.vue'
 import SupportView from '../views/SupportView.vue'
 import TourMissionView from '../views/TourMissionView.vue'
 import WhyJesusOnlyView from '../views/WhyJesusOnlyView.vue'
+
+// Placeholder views or create corresponding files in src/views/ if needed
+// (You can replace these with your actual view components later)
+const PlaceholderView = { template: '<div class="p-8 text-center text-slate-600">Page under construction</div>' }
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -15,30 +19,119 @@ const router = createRouter({
       name: 'home',
       component: HomeView
     },
-     {
+    {
       path: '/jesus',
       name: 'jesus',
       component: WhyJesusOnlyView
     },
+    {
+      path: '/tour',
+      name: 'tour',
+      component: TourMissionView
+    },
+    // Evangelism Routes
+    {
+      path: '/evangelism/new-york',
+      name: 'evangelism-new-york',
+      component: PlaceholderView
+    },
+    {
+      path: '/evangelism/usa',
+      name: 'evangelism-usa',
+      component: TourMissionView
+    },
+    {
+      path: '/evangelism/south-korea',
+      name: 'evangelism-south-korea',
+      component: PlaceholderView
+    },
+    {
+      path: '/evangelism/toronto',
+      name: 'evangelism-toronto',
+      component: PlaceholderView
+    },
+    // Ministries Routes
+    {
+      path: '/homeless',
+      name: 'homeless',
+      component: PlaceholderView
+    },
+    {
+      path: '/ministries/english',
+      name: 'ministries-english',
+      component: PlaceholderView
+    },
+    {
+      path: '/ministries/korean',
+      name: 'ministries-korean',
+      component: PlaceholderView
+    },
+    {
+      path: '/ministries/indonesian',
+      name: 'ministries-indonesian',
+      component: PlaceholderView
+    },
+    {
+      path: '/ministries/bangladeshi',
+      name: 'ministries-bangladeshi',
+      component: PlaceholderView
+    },
+    {
+      path: '/ministries/india',
+      name: 'ministries-india',
+      component: PlaceholderView
+    },
+    {
+      path: '/ministries/dominican',
+      name: 'ministries-dominican',
+      component: PlaceholderView
+    },
+    // Seminary Routes
+    {
+      path: '/college',
+      name: 'college',
+      component: PlaceholderView
+    },
+    {
+      path: '/seminary/word',
+      name: 'seminary-word',
+      component: PlaceholderView
+    },
+    {
+      path: '/seminary/prayer',
+      name: 'seminary-prayer',
+      component: PlaceholderView
+    },
+    {
+      path: '/seminary/evangelism',
+      name: 'seminary-evangelism',
+      component: PlaceholderView
+    },
+    {
+      path: '/seminary/leadership',
+      name: 'seminary-leadership',
+      component: PlaceholderView
+    },
+    // General Routes
     {
       path: '/about',
       name: 'about',
       component: AboutView
     },
     {
-      path: '/tour',
-      name: 'tour',
-      component: TourMissionView
-
-    },
-  
-    {
       path: '/support',
       name: 'support',
       component: SupportView
     }
-  ]
-
+  ],
+  scrollBehavior(to, from, savedPosition) {
+    // Scroll to top on route change
+    if (savedPosition) {
+      return savedPosition
+    } else {
+      return { top: 0 }
+    }
+  }
 })
 
 export default router

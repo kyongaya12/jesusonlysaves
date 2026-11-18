@@ -70,10 +70,10 @@
             <div v-show="activeDropdown === 'seminary'" class="absolute left-0 top-full pt-1 w-52 z-50">
               <div class="bg-white rounded-lg shadow-xl border border-gray-100 py-2">
                 <router-link to="/college" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Bible College</router-link>
-                <router-link to="/seminary/word" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">1. Word</router-link>
-                <router-link to="/seminary/prayer" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">2. Prayer</router-link>
-                <router-link to="/seminary/evangelism" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">3. Evangelism</router-link>
-                <router-link to="/seminary/leadership" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">4. Leadership</router-link>
+                <router-link to="/seminary/word" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Word</router-link>
+                <router-link to="/seminary/prayer" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Prayer</router-link>
+                <router-link to="/seminary/evangelism" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Evangelism</router-link>
+                <router-link to="/seminary/leadership" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Leadership</router-link>
               </div>
             </div>
           </div>
