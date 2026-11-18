@@ -1,10 +1,8 @@
 <template>
   <section class="bg-white py-10 px-6">
+ 
     <div class="max-w-6xl mx-auto space-y-16">
-      
-      
-
-      <!-- Second Image Banner -->
+      <!-- Image Banner -->
       <div>
         <div class="relative rounded-3xl overflow-hidden shadow-2xl h-96 md:h-[550px] w-full">
           <img 
@@ -29,7 +27,7 @@
         <!-- Main Story Content -->
         <div class="space-y-6 text-slate-300 text-base md:text-lg leading-relaxed">
             <p>
-                When I was praying, the Lord Jesus told me to visit the entire United States over three times. Our team already finished visiting all 50 states and even Canada! Now, we are on our second time visiting.
+                When I was praying, the Lord Jesus told me to visit the entire United States over three times. Our team already finished visiting all 50 states and even Toronto,Canada! Now, we are on our second time visiting.
             </p>
 
             <p>

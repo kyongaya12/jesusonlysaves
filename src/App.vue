@@ -33,7 +33,7 @@
                 <router-link to="/evangelism/new-york" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">New York</router-link>
                 <router-link to="/evangelism/usa" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">USA (50 States)</router-link>
                 <router-link to="/evangelism/south-korea" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">South Korea</router-link>
-                <router-link to="/evangelism/toronto" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Toronto</router-link>
+                <router-link to="/evangelism/toronto" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Toronto, Canada</router-link>
               </div>
             </div>
           </div>
@@ -58,10 +58,10 @@
               </div>
             </div>
           </div>
-
+    <router-link to="/seminary" class="nav-link">seminary</router-link>
           <!-- Seminary Dropdown -->
-          <div class="relative py-2 menu-container">
-            <button @click.stop="toggleDropdown('seminary')" class="nav-link flex items-center focus:outline-none py-1">
+         <div class="relative py-2 menu-container">
+          <!--   <button @click.stop="toggleDropdown('seminary')" class="nav-link flex items-center focus:outline-none py-1">
               Seminary
               <svg class="w-3 h-3 ml-1 transform transition-transform duration-200" :class="activeDropdown === 'seminary' ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
@@ -75,7 +75,7 @@
                 <router-link to="/seminary/evangelism" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Evangelism</router-link>
                 <router-link to="/seminary/leadership" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Leadership</router-link>
               </div>
-            </div>
+            </div>-->
           </div>
 
           <router-link to="/about" class="nav-link">About</router-link>
