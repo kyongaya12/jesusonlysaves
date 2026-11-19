@@ -1,3 +1,33 @@
+<script setup lang="ts">
+// 1. All your imports go first
+import { reactive, ref } from 'vue'
+import Footer from './components/footer.vue' // Adjust path if needed
+
+// 2. Your variables and functions go after the imports
+const isMenuOpen = ref(false)
+const activeDropdown = ref(null)
+
+const toggleDropdown = (menu) => {
+  activeDropdown.value = activeDropdown.value === menu ? null : menu
+}
+
+
+const closeAllDropdowns = () => {
+  activeDropdown.value = null
+  isMenuOpen.value = false
+}
+
+
+const mobileSubmenus = reactive({
+  evangelism: false,
+       ministries: false,
+       seminary: false
+})
+
+
+</script>
+
+
 <template>
   <div id="app" class="min-h-screen bg-white flex flex-col" @click="handleClickOutside">
     <!-- HEADER -->
@@ -23,7 +53,7 @@
           <!-- Evangelism Dropdown -->
           <div class="relative py-2 menu-container">
             <button @click.stop="toggleDropdown('evangelism')" class="nav-link flex items-center focus:outline-none py-1">
-              Evangelism
+              Proclamation Tour
               <svg class="w-3 h-3 ml-1 transform transition-transform duration-200" :class="activeDropdown === 'evangelism' ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
               </svg>
@@ -165,44 +195,18 @@
       </transition>
     </nav>
 
+    
     <!-- MAIN CONTENT -->
     <main class="flex-grow">
       <router-view />
     </main>
+
+    <!-- FOOTER-->
+    <Footer/>
   </div>
+  
 </template>
 
-<script setup>
-import { reactive, ref } from 'vue'
-
-const isMenuOpen = ref(false)
-const activeDropdown = ref(null)
-
-const toggleDropdown = (menu) => {
-  activeDropdown.value = activeDropdown.value === menu ? null : menu
-}
-
-const closeAllDropdowns = () => {
-  activeDropdown.value = null
-  isMenuOpen.value = false
-}
-
-const handleClickOutside = (event) => {
-  if (!event.target.closest('.menu-container')) {
-    activeDropdown.value = null
-  }
-}
-
-const mobileSubmenus = reactive({
-  evangelism: false,
-       ministries: false,
-       seminary: false
-})
-
-const toggleMobileSubmenu = (menu) => {
-  mobileSubmenus[menu] = !mobileSubmenus[menu]
-}
-</script>
 
 <style>
 body {

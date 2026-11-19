@@ -12,44 +12,58 @@ const handlePrayerAction = () => {
 </script>
 
 <template>
+
+<section class="relative w-full h-[600px] overflow-hidden bg-[#2D1B14]">
+  <!-- Background Image (Pushed to the right) -->
+  <div 
+    class="absolute inset-0 bg-cover bg-right-top bg-no-repeat" 
+    style="  background-image: url('/src/assets/images/jesus-with-cross.png'); 
+    background-position:20% 10%; 
+    background-size: cover;
+  "
+  ></div>
+
+  <!-- Gradient Overlay (Dark Brown Fade) -->
+  <div class="absolute inset-0 bg-gradient-to-r from-[#2D1B14] via-[#2D1B14] to-[#2D1B14]/20"></div>
+
+  <!-- Content -->
+  <div class="relative max-w-7xl mx-auto px-6 h-full flex items-center">
+    <div class="max-w-2xl text-white space-y-6 pt-10">
+      
+      <!-- Heading -->
+      <div class="space-y-2">
+        <h2 class="text-amber-500 font-bold uppercase tracking-widest text-sm">The Absolute Truth</h2>
+        <h1 class="text-4xl md:text-5xl font-black leading-tight">Why Jesus Only? The Only Way to Salvation</h1>
+      </div>
+
+      <!-- Body Text -->
+      <p class="text-lg md:text-xl text-stone-200 leading-relaxed italic">
+        "Hallelujah! Let me ask you a question today—one that carries the weight of eternity: Who is Jesus to you, and how can your soul be saved?"
+      </p>
+
+      <!-- Core Truth Box -->
+      <div class="bg-black/20 backdrop-blur-sm p-6 rounded-lg border-l-4 border-amber-600">
+        <h3 class="font-bold text-amber-500 uppercase text-xs tracking-widest mb-1">Core Truth</h3>
+        <p class="text-stone-100 leading-relaxed">
+          Jesus is not just a prophet—He is the eternal Son of God, and He is the only way to eternal life. No religion, no philosophy, and no other name under heaven can save a human soul.
+        </p>
+      </div>
+
+      <!-- Button -->
+      <button class="bg-amber-700 hover:bg-amber-800 text-white px-8 py-3 rounded-full font-bold uppercase tracking-widest transition shadow-lg">
+        Learn More
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+
   <div class="min-h-screen bg-white text-slate-800 py-0 sm:py-10 px-0 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto space-y-12">
       
-      <!-- Top Large Landscape Hero Image -->
-      <div class="relative w-full h-72 sm:h-96 sm:rounded-3xl overflow-hidden shadow-none sm:shadow-lg border-0">
-        <img 
-          src="/src/assets/images/jesus-with-cross.png" 
-          alt="Why Jesus Only Landscape Hero" 
-          class="w-full h-full object-cover"
-        />
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/30 to-transparent flex items-end p-6 sm:p-10">
-          <div class="text-white">
-            <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-              The Way, The Truth, The Life
-            </span>
-            <h2 class="text-2xl sm:text-4xl font-extrabold mt-2 tracking-tight">
-              The Absolute Truth of Salvation
-            </h2>
-          </div>
-        </div>
-      </div>
-
-      <!-- Header Section -->
-      <header class="text-center bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
-        <span class="inline-block bg-red-100 text-red-700 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
-          The Absolute Truth
-        </span>
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
-          Why Jesus Only? The Only Way to Salvation
-        </h1>
-        <p class="text-lg text-slate-600 italic max-w-2xl mx-auto">
-          "Hallelujah! Let me ask you a question today—one that carries the weight of eternity: Who is Jesus to you, and how can your soul be saved?"
-        </p>
-        <div class="mt-6 p-4 bg-red-50 border-l-4 border-red-600 text-red-900 text-left rounded-r-lg max-w-2xl mx-auto text-sm">
-          <strong>Core Truth:</strong> Jesus is not just a prophet—He is the eternal Son of God, and He is the only way to eternal life. No religion, no philosophy, and no other name under heaven can save a human soul.
-        </div>
-      </header>
-
+     
       <!-- Section 1: Why Did Jesus Have to Come? -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">

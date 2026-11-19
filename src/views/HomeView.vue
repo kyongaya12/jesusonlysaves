@@ -54,12 +54,9 @@ const photos = [
     <!-- MAIN CONTENT -->
   
      <!-- px-0 on mobile, px-6 on desktop -->
-<main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full">
- 
+<main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full"> 
       <!-- ROW 1: BELIEFS -->
-      <section class="space-y-12 mt-24">
-
-      
+      <section class="space-y-12 mt-24">     
         <div class="text-center space-y-2">
           <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">What We Believe</h2>
           <div class="h-1 w-20 bg-red-600 mx-auto"></div>
@@ -89,23 +86,6 @@ const photos = [
       </section>
 
 
-      <!-- Stand Against Religious Pluralism / WCC -->
-<div class="my-10 bg-slate-900 text-white p-6 sm:p-8 rounded-2xl border border-slate-800 shadow-lg">
-  <div class="max-w-3xl mx-auto space-y-4 text-center sm:text-left">
-    <div class="inline-block bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-      Our Stand on Truth
-    </div>
-    <h3 class="text-xl sm:text-2xl font-black tracking-tight text-white">
-      Uncompromising Biblical Faith
-    </h3>
-    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-      We want to make it unequivocally clear that <strong>Jesus Only Proclamation</strong> is completely independent of and not affiliated with the World Council of Churches (WCC), the World Evangelical Alliance (WEA), or any ecumenical organizations that compromise biblical truth, promote religious pluralism, or teach that paths other than Jesus Christ can lead to salvation.
-    </p>
-    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-      We stand strictly upon the unchanging Word of God: salvation is found in no one else, for there is no other name under heaven given among men by which we must be saved (Acts 4:12).
-    </p>
-  </div>
-</div>
 
       <!-- NEW SECTION: LEADERSHIP & SPIRITUAL TERRITORY -->
       <section class="relative my-12 bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-200">
@@ -152,7 +132,7 @@ const photos = [
 
       </div>
     </section>
-   
+
 <!-- ROW 2: Activities-->
       <section class="space-y-12 mt-24">
   <!-- Section Header -->
@@ -169,8 +149,7 @@ const photos = [
     </div>
 
     <!-- 4 Cards Grid with Clickable Links -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-      
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">      
       <!-- Card 1: NYC Proclamation (Links to Home / NYC page) -->
       <a href="#home" onclick="alert('Navigating to Home / NYC Proclamation Page'); return false;" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
         <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
@@ -238,21 +217,43 @@ const photos = [
       </a>
 
     </div>
-
-    <!-- Invitation Banner at Bottom -->
-    <div class="mt-12 bg-slate-900 text-white rounded-3xl p-8 sm:p-10 text-center flex flex-col sm:flex-row items-center justify-between gap-6 shadow-lg">
-      <div class="text-left space-y-1">
-        <h4 class="text-xl font-bold uppercase tracking-wide">Join Our International Team</h4>
-        <p class="text-slate-400 text-sm">Volunteers from different nations united by faith in Jesus only.</p>
-      </div>
-      <a href="#join" onclick="alert('Navigating to Why Jesus Only / Join Page'); return false;" class="px-8 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-xl transition shadow-md whitespace-nowrap">
-        Get Involved Today
-      </a>
-    </div>
-
+ 
 </section>
+</main>
+
+<!-- 1. Outer Container: Full width, black background -->
+<div class="w-full bg-slate-900 py-26 px-6 mt-16">
+  
+  <!-- 2. Inner Wrapper: Constrained width, centered in the page -->
+  <div class="max-w-4xl mx-auto">
+    
+    <!-- 3. Text Block: Left-aligned content -->
+    <div class="text-left space-y-6">
+      <div class="inline-block bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+        Our Stand on Truth
+      </div>
+      
+      <h3 class="text-2xl font-black text-white">
+        Uncompromising Biblical Faith
+      </h3>
+      
+      <div class="text-slate-300 text-1xl leading-relaxed space-y-6">
+        <p>
+          We want to make it unequivocally clear that <strong>Jesus Only Proclamation</strong> is completely independent of and not affiliated with the World Council of Churches (WCC), the World Evangelical Alliance (WEA), or any ecumenical organizations that compromise biblical truth, promote religious pluralism, or teach that paths other than Jesus Christ can lead to salvation.
+        </p>
+        <p>
+          We stand strictly upon the unchanging Word of God: salvation is found in no one else, for there is no other name under heaven given among men by which we must be saved (Acts 4:12).
+        </p>
+      </div>
+    </div>
+    
+  </div>
+</div>
 
 
+
+<main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full">
+ 
       <!-- ROW 2: GALLERY -->
       <section class="space-y-12 pt-12 mb-24">
         <div class="text-center space-y-2">
@@ -267,32 +268,11 @@ const photos = [
 
      
  
-
-
     </main>
 
-    <!-- FOOTER -->
-    <footer class="bg-slate-900 text-white pt-20 pb-10 px-6 mt-auto">
-      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 border-b border-white/10 pb-16">
-        <div class="space-y-6 ">
-          <div class="font-black text-2xl italic uppercase">Proclamation <span class="text-red-600">NYC</span></div>
-          <p class="text-slate-400 text-sm">Jesus is the only way to salvation.</p>
-        </div>
-        <div class="space-y-4 text-sm text-slate-300">
-          <p>📍 Penn Station Area, Manhattan, NY</p>
-          <p>✉️ mission@proclamationnyc.org</p>
-          <p>📞 (Contact Team Leader)</p>
-        </div>
-        <div class="flex gap-6 text-slate-400 font-bold uppercase text-xs tracking-widest">
-          <span class="hover:text-white cursor-pointer">Instagram</span>
-          <span class="hover:text-white cursor-pointer">Facebook</span>
-        </div>
-      </div>
-      <div class="max-w-7xl mx-auto pt-10 flex justify-between text-slate-500 text-[10px] uppercase tracking-[0.3em]">
-        <p>© 2026 Manhattan Proclamation Missionary Team</p>
-        <p>Jesus is Lord</p>
-      </div>
-    </footer>
+    
+
+   
 
   </div>
 </template>
