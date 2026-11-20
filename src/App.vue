@@ -3,6 +3,7 @@
     <Header />
     <main>
       <router-view />
+      <canada-map />
     </main>
     <Footer />
   </div>
@@ -11,4 +12,5 @@
 <script setup>
 import Header from './components/Header.vue';
 import Footer from './components/footer.vue';
+
 </script>

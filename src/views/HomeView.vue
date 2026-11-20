@@ -85,54 +85,62 @@ const photos = [
         </div>
       </section>
 
+ <!-- Join Section -->
+  <section class="py-12 px-6 bg-slate-50">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-block text-4xl mb-4">🕊️</div>
+      <h2 class="text-3xl font-black text-slate-900 uppercase mb-4">Join the Spiritual Territory</h2>
+      <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+        We invite you to join our team in this spiritual journey. Together, we pray and act so that God's blessing flows through New York City and across the entire United States.
+      </p>
+    </div>
+  </section>
 
+     
 
-      <!-- NEW SECTION: LEADERSHIP & SPIRITUAL TERRITORY -->
-      <section class="relative my-12 bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-200">
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
-        
-        <!-- Column 1: Rev. Paul Kim's Picture Box -->
-        <div class="relative rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-slate-100 aspect-[4/5] max-w-sm mx-auto w-full">
-          <img 
-            src="/src/assets/images/leader.PNG" 
-            alt="Rev. Paul Kim" 
-            class="w-full h-full object-cover object-center"
-          />
-        </div>
+  <section class="my-12 bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-200">
+    <!-- Centered Header Section -->
+    <div class="text-center mb-10">
+      <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full inline-block shadow-sm mb-4">
+        Mission Leadership
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tight italic leading-tight">
+        Led by <br/>
+        <span class="text-red-600">Rev. Paul Kim (HeeBok Kim)</span>
+      </h2>
+    </div>
 
-        <!-- Column 2: Leadership Info -->
-        <div class="space-y-4 text-left lg:col-span-1">
-          <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full inline-block shadow-sm">
-            Mission Leadership
-          </span>
-          <h2 class="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tight italic leading-tight">
-            Led by Korean <br/>
-            <span class="text-red-600">Rev. Paul Kim</span>
-          </h2>
-          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
-            This proclamation mission is a global effort. We stand together with believers from <strong>all nations</strong> who confess Jesus Christ as Lord.
-          </p>
-        </div>
-
-        <!-- Column 3: Join the Spiritual Territory Card -->
-        <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-4 lg:col-span-1">
-          <div class="flex items-center space-x-3">
-            <span class="text-2xl">🕊️</span>
-            <h3 class="font-extrabold text-slate-900 text-lg tracking-wide uppercase">
-              Join the Spiritual Territory
-            </h3>
-          </div>
-          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-            We invite you to join our team in this spiritual journey. Together, we pray and act so that <span class="text-red-600 font-semibold">God's blessing</span> flows through New York City and across the entire United States.
-          </p>
-          <button class="w-full py-3 px-6 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm uppercase tracking-wider rounded-xl transition shadow-md cursor-pointer">
-            Connect With The Team
-          </button>
-        </div>
-
+    <!-- Content Section (Image + Text) -->
+    <div class="flow-root">
+      <!-- Image with Float Left -->
+      <div class="float-left mr-8 mb-4 w-full sm:w-72 lg:w-80 rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-slate-100">
+        <img 
+          src="/src/assets/images/leader.png" 
+          alt="Rev. Paul Kim" 
+          class="w-full h-auto object-cover"
+        />
       </div>
-    </section>
 
+      <!-- Text Content -->
+      <div class="text-slate-700 text-base sm:text-lg leading-relaxed space-y-4">
+        <p>
+          This proclamation mission is a global effort. We stand together with believers from <strong>all nations</strong> who confess Jesus Christ as Lord.
+        </p>
+        
+        <p>
+          The heart of this ministry is rooted in a lifetime of obedience. Rev. Paul Kim began his journey in street evangelism at the age of 19. Today, he celebrates over 50 years of faithful service to the Lord. His calling began in his home country of South Korea, where he first dedicated his life to the Gospel. Before moving to the United States, his passion for the lost led him to conduct extensive street evangelism across various Asian countries, planting seeds of faith in diverse cultures and challenging environments.
+        </p>
+        
+        <p>
+          Upon moving to the United States, he continued his work with unwavering consistency. For his first decade here, he faithfully served in Elmhurst, bringing the Gospel to the streets. However, his mission took a transformative turn during a time of deep prayer, when he received a clear calling from Jesus to take this proclamation to the heart of Manhattan. Since that moment, and throughout his more than 20 years in the United States, Rev. Kim has remained steadfast in his commitment to public witness.
+        </p>
+        
+        <p>
+          His burden for the lost extends far beyond New York. This mission has expanded into a national effort across all 50 states and has reached across borders, including a dedicated mission to Toronto, Canada, where he brought the message of hope immediately following the wildfires that devastated the region this year.
+        </p>
+      </div>
+    </div>
+  </section>
 <!-- ROW 2: Activities-->
       <section class="space-y-12 mt-24">
   <!-- Section Header -->

@@ -65,9 +65,9 @@
     <h2 class="text-3xl font-bold text-center mb-10">Our Ministry in Action</h2>
     
     <!-- Grid Container: 2 columns, gap for spacing -->
-    <div class="grid grid-cols-2 gap-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-16">
       <!-- Loop through the array of image paths -->
-          <div v-for="(image, index) in galleryImages" :key="index" class="h-[450px] overflow-hidden rounded-xl shadow-lg">
+          <div v-for="(image, index) in galleryImages" :key="index" class="h-[300px] md:h-[450px] overflow-hidden rounded-xl shadow-lg">
         <img 
           :src="image" 
           :alt="'Ministry photo ' + (index + 1)" 
