@@ -40,10 +40,10 @@ const handleClickOutside = (event) => {
         <router-link to="/" class="flex flex-col">
           <div class="flex flex-col items-center justify-center">
             <span class="text-red-600 font-black text-2xl leading-none tracking-tighter">
-              JESUS ONLY
+            JESUS ONLY SAVES
             </span>
             <span class="text-slate-500 font-bold text-[10px] tracking-[0.3em] leading-none uppercase mt-1">
-              PROCLAMATION
+             Proclamation Missionary Team
             </span>
           </div>
         </router-link>

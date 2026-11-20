@@ -17,7 +17,7 @@ const handlePrayerAction = () => {
   <!-- Background Image (Pushed to the right) -->
   <div 
     class="absolute inset-0 bg-cover bg-right-top bg-no-repeat" 
-    style="  background-image: url('/src/assets/images/jesus-with-cross.png'); 
+    style="  background-image: url('/src/assets/images/jesus-with-cross1.png'); 
     background-position:20% 10%; 
     background-size: cover;
   "
