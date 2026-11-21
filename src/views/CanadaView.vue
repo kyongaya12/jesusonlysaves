@@ -1,16 +1,17 @@
 <template>
 
 <section class="bg-white py-10 px-6">
-  <div class="max-w-6xl mx-auto">
-    
-    <!-- Reclaiming the Territory (Full Image) -->
-    <div class="rounded-3xl overflow-hidden shadow-2xl h-[400px] md:h-[650px] w-full">
-      <img 
-        src="/src/assets/images/canada-visit-proclamation-of-Jesus.png" 
-        alt="Reclaiming the Territory" 
-        class="w-full h-full object-contain md:object-cover"
-      />
-    </div>
+  <!-- Removed py-4 to eliminate top/bottom padding -->
+<div class="max-w-6xl mx-auto">
+  <!-- Changed height to h-auto for mobile, kept 650px for desktop -->
+  <div class="h-auto md:h-[650px] w-full">
+    <img 
+      src="/src/assets/images/canada-visit-proclamation-of-Jesus.png" 
+      alt="Reclaiming the Territory" 
+      class="w-full h-full object-cover"
+    />
+  </div>
+
 
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 py-12">
     <!-- Video Card 1 -->

@@ -123,21 +123,9 @@ const photos = [
 
       <!-- Text Content -->
       <div class="text-slate-700 text-base sm:text-lg leading-relaxed space-y-4">
-        <p>
-          This proclamation mission is a global effort. We stand together with believers from <strong>all nations</strong> who confess Jesus Christ as Lord.
-        </p>
-        
-        <p>
-          The heart of this ministry is rooted in a lifetime of obedience. Rev. Paul Kim began his journey in street evangelism at the age of 19. Today, he celebrates over 50 years of faithful service to the Lord. His calling began in his home country of South Korea, where he first dedicated his life to the Gospel. Before moving to the United States, his passion for the lost led him to conduct extensive street evangelism across various Asian countries, planting seeds of faith in diverse cultures and challenging environments.
-        </p>
-        
-        <p>
-          Upon moving to the United States, he continued his work with unwavering consistency. For his first decade here, he faithfully served in Elmhurst, bringing the Gospel to the streets. However, his mission took a transformative turn during a time of deep prayer, when he received a clear calling from Jesus to take this proclamation to the heart of Manhattan. Since that moment, and throughout his more than 20 years in the United States, Rev. Kim has remained steadfast in his commitment to public witness.
-        </p>
-        
-        <p>
-          His burden for the lost extends far beyond New York. This mission has expanded into a national effort across all 50 states and has reached across borders, including a dedicated mission to Toronto, Canada, where he brought the message of hope immediately following the wildfires that devastated the region this year.
-        </p>
+       <p>This global mission unites believers in confessing Jesus Christ as Lord. At its heart is the lifelong ministry of Rev. Paul Kim, who has dedicated over 50 years to street evangelism.</p> 
+
+<p>Beginning his journey at 19 in South Korea, Rev. Kim spent years planting seeds of faith across Asia before moving to the United States. After a decade of faithful service in Elmhurst, he received a clear calling to bring the Gospel to the heart of Manhattan. For over 20 years, he has remained steadfast in this public witness. Today, his burden for the lost has expanded into a national effort spanning all 50 states.</p>
       </div>
     </div>
   </section>
