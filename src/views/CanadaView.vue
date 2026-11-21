@@ -12,7 +12,21 @@
       />
     </div>
 
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 py-12">
+    <!-- Video Card 1 -->
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="aspect-video">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/45n3GJR-ZTQ?si=smpDbYbQ0xJq9RCg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>      
+    </div>
+
+   </div>
+
+
   </div>
+
+
+  
 </section>
 </template>
 

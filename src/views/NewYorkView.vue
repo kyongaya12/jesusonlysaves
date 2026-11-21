@@ -64,17 +64,59 @@
     </section>
     <h2 class="text-3xl font-bold text-center mb-10">Our Ministry in Action</h2>
     
-    <!-- Grid Container: 2 columns, gap for spacing -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-16">
-      <!-- Loop through the array of image paths -->
-          <div v-for="(image, index) in galleryImages" :key="index" class="h-[300px] md:h-[450px] overflow-hidden rounded-xl shadow-lg">
-        <img 
-          :src="image" 
-          :alt="'Ministry photo ' + (index + 1)" 
-          class="w-full h-full object-cover"
-        />
+   <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <!-- Video Card 1 -->
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="aspect-video">
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/6gvDjgtK9c4?si=bvPWjIliRWnqAOgA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
+     
     </div>
+
+    <!-- Video Card 2 -->
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="aspect-video">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/koZanx-xamQ?si=QPtqSxeyX0ZWq5Yb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     
+    </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <!-- Video Card 1 -->
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="aspect-video">
+     <iframe width="560" height="315" src="https://www.youtube.com/embed/XMttGtHY340?si=vkLGk8AncAPJoNG4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     
+    </div>
+
+    <!-- Video Card 2 -->
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="aspect-video">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/2meRyA2nPYs?si=AyWJbYhRGda43ypu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     
+    </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 py-8">
+    <!-- Video Card 1 -->
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="aspect-video">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9PqaDkqKMFQ?si=lZHQ_zmRxFRsNnmb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     
+    </div>
+
+    <!-- Video Card 2 -->
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="aspect-video">
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/2A7a6WqZfuY?si=6CFsqBEmkKPtKSRI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     
+    </div>
+    </div>
+
   </section>
 
 
