@@ -10,7 +10,7 @@ import SeminaryView from '../views/SeminaryView.vue'
 import NewYorkView from '../views/NewYorkView.vue'
 import CanadaView from '../views/CanadaView.vue'
 import KoreaView from '../views/KoreaView.vue'
-
+import HomelessView from '../views/HomelessView.vue'
 
 // Placeholder views or create corresponding files in src/views/ if needed
 // (You can replace these with your actual view components later)
@@ -59,7 +59,7 @@ const router = createRouter({
     {
       path: '/homeless',
       name: 'homeless',
-      component: PlaceholderView
+      component: HomelessView
     },
     {
       path: '/ministries/english',

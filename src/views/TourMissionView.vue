@@ -5,66 +5,72 @@ MissionPage.vue
       
        <!-- Reclaiming the Territory (Full Image) -->
     
-      <img 
+        <img 
+          src="/src/assets/images/door-post-cover-with-Jesus-blood.png" 
+          alt="Mission Journey" 
+          class="w-full h-full object-cover"
+        />
+     
+
+      <main class="max-w-5xl mx-auto px-6 py-12">
+    <article class="space-y-8">
+      <section>
+        <h2 class="text-4xl font-extrabold text-stone-900 mb-6">The Vision: A Nation Covered in the Blood of Jesus</h2>
+        <p class="text-lg leading-relaxed mb-4">
+          Rev. Paul’s calling has always extended far beyond the Korean community; he carries a divine mandate to reach people of all nations. He has faithfully obeyed this calling, reaching out to diverse groups across the city. A true blessing in this journey is his wife, his steadfast partner in ministry since the day they were married. Together, they have remained dedicated to street evangelism and preaching the Gospel.
+        </p>
+        <p class="text-lg leading-relaxed">
+          Now based in New York, their passion for Jesus continues to drive them, expanding their outreach from the streets of Manhattan to a vision that spans the entire nation.
+        </p>
+      </section>
+
+      <section class="bg-red-50 p-8 rounded-xl border-l-4 border-red-600">
+        <h3 class="text-2xl font-bold text-red-900 mb-4">A Foundation of Faith</h3>
+        <p class="text-lg leading-relaxed italic mb-4">
+          Guided by the Holy Spirit, Rev. Paul was led to reflect on the Passover account in Exodus 12:23: "When the Lord goes through the land... he will see the blood on the top and sides of the doorframe and will pass over that doorway, and he will not permit the destroyer to enter your houses and strike you down."
+        </p>
+        <p class="text-lg leading-relaxed">
+          Inspired by this, he received a powerful vision: to symbolically "paint" the blood of Jesus across all 50 states and into Canada, declaring the protection and lordship of Christ over the land.
+        </p>
+      </section>
+
+      <section>
+        <h3 class="text-2xl font-bold text-stone-900 mb-4">Our Mission & Volunteers</h3>
+        <p class="text-lg leading-relaxed mb-4">
+          This mission is powered by a dedicated team of volunteers from many different nations. There are no mandates or requirements to join; those who participate do so out of a deep, personal commitment to the faith. These volunteers self-fund their own travel and hospitality, driven not by the desire for a regular tour, but by a profound love for America and an understanding of its spiritual significance.
+        </p>
+        <p class="text-lg leading-relaxed font-semibold text-stone-900">
+          We believe that America’s relationship with Jesus is vital for the world. If America fails, the world will suffer; therefore, it is of the utmost importance that this nation be covered with the blood of Jesus to be sanctified and protected.
+        </p>
+      </section>
+
+      <section class="bg-stone-100 p-8 rounded-xl">
+        <h3 class="text-2xl font-bold text-stone-900 mb-4">Join the Journey</h3>
+        <p class="text-lg leading-relaxed mb-6">
+          In obedience to a call to traverse the United States three times, Rev. Paul formed this evangelism team. Together, we have successfully completed our first full journey across all 50 states, including a mission to Toronto, Canada. We are currently in the midst of our second journey, continuing to stand on the promise that this land belongs to Him.
+        </p>
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-stone-200">
+          <p class="text-lg font-bold text-red-800">
+            If you feel called to participate in this proclamation of Jesus across the 50 states, you are warmly invited to join.
+          </p>
+        </div>
+
+            </section>
+    </article>
+  </main>
+   
+  <img 
         src="/src/assets/images/Jesus-visit-all-usa1.png" 
         alt="Reclaiming the Territory" 
         class="w-full h-full object-contain md:object-cover"
       />
-
-    
-   <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-      
-      <!-- Column 1: Image -->
-      <div class="w-full h-full min-h-[400px] bg-gray-200 rounded-2xl overflow-hidden flex items-center justify-center">
-        <!-- Replace this placeholder with your actual image -->
-        <img 
-          src="/src/assets/images/with-holy-sprit.png" 
-          alt="Mission Journey" 
-          class="w-full h-full object-cover"
-        />
-      </div>
-
-      <!-- Column 2: Write-up -->
-      <div class="space-y-6">
-             
-        <main class="space-y-6 text-lg text-gray-700">
-             <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight">
-            Inviting the Holy Spirit’s Leading Across the 50 States
-          </h1>
-          <p>
-            As we embark on our second journey across all 50 states, our hearts are fixed on one singular purpose: to follow the leading of the Holy Spirit. Having completed our first mission, we know that this task is far greater than our own strength.
-          </p>
-          
-          <p>
-            We humbly invite the Holy Spirit to go before us, to open doors, to soften hearts, and to guide our every step. We are not merely traveling across the land; we are walking in obedience to a divine mandate, standing on the promise that this nation belongs to the Lord.
-          </p>
-
-          <div class="bg-blue-50 p-6 rounded-xl">
-            <h2 class="text-xl font-bold text-blue-900 mb-3">Our Mission</h2>
-            <p class="text-gray-800">
-              Our mission is clear: we go to proclaim that Jesus Christ is the only way to salvation—the only name under heaven by which souls are saved—and that there is no other god. As we travel, we seek the Holy Spirit’s power to cleanse the territory, breaking down spiritual strongholds and reclaiming this land for the glory of God.
-            </p>
-          </div>
-
-          <footer class="pt-2">
-            <p class="font-semibold text-gray-900 italic">
-              We ask for your prayers as we seek His wisdom, His presence, and His authority in every state we enter.
-            </p>
-          </footer>
-        </main>
-      </div>
-
-    </div>
-  </div>
-
  <!-- 3. Blessing Scripture Section -->
       <div class="bg-blue-50 border-y border-blue-100 py-12 px-8 text-center rounded-3xl">
         <h3 class="text-2xl font-bold text-blue-900 mb-6">Declaring God's Blessing</h3>
         <blockquote class="max-w-2xl mx-auto text-xl md:text-2xl italic text-blue-800 leading-relaxed font-serif">
-          "The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you; the Lord turn his face toward you and give you peace."
+        If my people, who are called by my name, will humble themselves and pray and seek my face and turn from their wicked ways, then I will hear from heaven, and I will forgive their sin and will heal their land.
         </blockquote>
-        <p class="mt-4 font-bold text-blue-600">— NUMBERS 6:24-26</p>
+        <p class="mt-4 font-bold text-blue-600">—  2 Chronicles 7:14:</p>
         <p class="text-blue-700 mt-2 text-sm uppercase tracking-widest font-semibold">Our Prayer for Every Territory</p>
       </div>
 

@@ -81,12 +81,12 @@ const handleClickOutside = (event) => {
             <div v-show="activeDropdown === 'ministries'" class="absolute left-0 top-full pt-1 w-52 z-50">
               <div class="bg-white rounded-lg shadow-xl border border-gray-100 py-2">
                 <router-link to="/homeless" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Homeless Outreach</router-link>
-                <router-link to="/ministries/english" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">English</router-link>
-                <router-link to="/ministries/korean" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Korean</router-link>
+                <router-link to="/ministries/MulitNation" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Multi National</router-link>
+                 <!--  <router-link to="/ministries/korean" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Korean</router-link>
                 <router-link to="/ministries/indonesian" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Indonesian</router-link>
                 <router-link to="/ministries/bangladeshi" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Bangladeshi</router-link>
                 <router-link to="/ministries/india" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">India</router-link>
-                <router-link to="/ministries/dominican" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Dominican Rep.</router-link>
+                <router-link to="/ministries/dominican" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Dominican Rep.</router-link> -->
               </div>
             </div>
           </div>
@@ -164,12 +164,12 @@ const handleClickOutside = (event) => {
               </button>
               <div v-if="mobileSubmenus.ministries" class="pl-4 space-y-2 mt-2 bg-gray-50 py-2 rounded">
                 <router-link @click="isMenuOpen = false" to="/homeless" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Homeless Outreach</router-link>
-                <router-link @click="isMenuOpen = false" to="/ministries/english" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">English</router-link>
+               <!--<router-link @click="isMenuOpen = false" to="/ministries/english" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">English</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/korean" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Korean</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/indonesian" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Indonesian</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/bangladeshi" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Bangladeshi</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/india" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">India</router-link>
-                <router-link @click="isMenuOpen = false" to="/ministries/dominican" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Dominican Rep.</router-link>
+                <router-link @click="isMenuOpen = false" to="/ministries/dominican" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Dominican Rep.</router-link>-->
               </div>
             </div>
 

@@ -8,7 +8,7 @@
         </div>
         <div class="space-y-4 text-sm text-slate-300">
           <p>📍 Manhattan, NY</p>
-          <p>✉️ mission@jesusonlysavior.com</p>
+          <p>✉️ mission@jesusonlysaves.com</p>
           <p>📞 Rev. Paul Kim (HeeBok Kim)</p>
         </div>
         <div class="flex gap-6 text-slate-400 font-bold uppercase text-xs tracking-widest">
