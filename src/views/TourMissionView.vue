@@ -148,7 +148,7 @@ MissionPage.vue
 
           <div class="space-y-6 text-slate-300 text-base md:text-lg leading-relaxed">
             <p>
-            When the Lord Jesus called him to visit the entire United States three times, he answered in faith. Since then, he has created an evangelism team, and together, we have successfully completed our first full journey across all 50 states, including a mission to Toronto, Canada. We are currently in the midst of our second journey across the 50 states, continuing to stand on the promise that this land belongs to Him.
+            When the Lord Jesus called him to visit the entire United States three times, he answered in faith. Since then, he has created an evangelism team, and together, we have successfully completed our first full journey across all 50 states. We are currently in the midst of our second journey across the 50 states, continuing to stand on the promise that this land belongs to Him.
             </p>
 
             <div class="bg-slate-900/50 p-8 rounded-xl border border-slate-700 shadow-sm">
