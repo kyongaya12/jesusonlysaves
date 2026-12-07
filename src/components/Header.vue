@@ -152,7 +152,7 @@ const handleClickOutside = (event) => {
                 <router-link @click="isMenuOpen = false" to="/evangelism/new-york" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">New York</router-link>
                 <router-link @click="isMenuOpen = false" to="/evangelism/usa" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">USA (50 States)</router-link>
                 <router-link @click="isMenuOpen = false" to="/evangelism/south-korea" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">South Korea</router-link>
-                <router-link @click="isMenuOpen = false" to="/evangelism/toronto" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Toronto</router-link>
+                <router-link @click="isMenuOpen = false" to="/evangelism/toronto" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Toronto, Canada</router-link>
               </div>
             </div>
 
@@ -164,8 +164,8 @@ const handleClickOutside = (event) => {
               </button>
               <div v-if="mobileSubmenus.ministries" class="pl-4 space-y-2 mt-2 bg-gray-50 py-2 rounded">
                 <router-link @click="isMenuOpen = false" to="/homeless" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Homeless Outreach</router-link>
-               <!--<router-link @click="isMenuOpen = false" to="/ministries/english" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">English</router-link>
-                <router-link @click="isMenuOpen = false" to="/ministries/korean" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Korean</router-link>
+               <router-link @click="isMenuOpen = false" to="/ministries/MulitNation" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Mulit Nation</router-link>
+                <!--<router-link @click="isMenuOpen = false" to="/ministries/korean" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Korean</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/indonesian" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Indonesian</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/bangladeshi" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Bangladeshi</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/india" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">India</router-link>
@@ -174,20 +174,20 @@ const handleClickOutside = (event) => {
             </div>
 
             <!-- Mobile Seminary Accordion -->
-            <div class="border-b border-gray-100 pb-2">
-              <button @click="toggleMobileSubmenu('seminary')" class="w-full flex justify-between items-center nav-link text-base focus:outline-none">
+            <!--  <div class="border-b border-gray-100 pb-2">
+            <button @click="toggleMobileSubmenu('seminary')" class="w-full flex justify-between items-center nav-link text-base focus:outline-none">
                 Seminary
                 <span class="text-lg font-bold" v-text="mobileSubmenus.seminary ? '-' : '+'"></span>
               </button>
-              <div v-if="mobileSubmenus.seminary" class="pl-4 space-y-2 mt-2 bg-gray-50 py-2 rounded">
+               <div v-if="mobileSubmenus.seminary" class="pl-4 space-y-2 mt-2 bg-gray-50 py-2 rounded">
                 <router-link @click="isMenuOpen = false" to="/college" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Bible College</router-link>
                 <router-link @click="isMenuOpen = false" to="/seminary/word" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Word</router-link>
                 <router-link @click="isMenuOpen = false" to="/seminary/prayer" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Prayer</router-link>
                 <router-link @click="isMenuOpen = false" to="/seminary/evangelism" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Evangelism</router-link>
                 <router-link @click="isMenuOpen = false" to="/seminary/leadership" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Leadership</router-link>
-              </div>
-            </div>
-
+              </div> 
+            </div>-->
+            <router-link to="/seminary" class="nav-link">seminary</router-link>
             <router-link @click="isMenuOpen = false" to="/about" class="nav-link text-base">About</router-link>
             <router-link @click="isMenuOpen = false" to="/support" class="bg-red-600 text-white px-6 py-3 rounded-xl text-center font-bold uppercase tracking-widest">
               Support
