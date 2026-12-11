@@ -96,8 +96,7 @@ const photos = [
     </div>
   </section>
 
-     
-
+ 
   <section class="my-12 bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-200">
     <!-- Centered Header Section -->
     <div class="text-center mb-10">
@@ -106,7 +105,7 @@ const photos = [
       </span>
       <h2 class="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tight italic leading-tight">
         Led by <br/>
-        <span class="text-red-600">Rev. Paul Kim (HeeBok Kim)</span>
+        <span class="text-black-600">Rev. Paul Kim (HeeBok Kim)</span>
       </h2>
     </div>
 
@@ -129,6 +128,126 @@ const photos = [
       </div>
     </div>
   </section>
+
+</main>
+
+      
+  
+
+
+  <main>   
+ <div class="bg-white font-sans antialiased text-slate-900">
+    <div class="max-w-7xl mx-auto px-6 py-12 md:py-4">
+      
+      <!-- Main Title Section -->
+      <header class="mb-16 border-b border-slate-100 pb-12">
+        <h1 class="text-4xl md:text-6xl font-black tracking-tighter text-black-600 uppercase mb-4">
+          The Blood Covenant
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 font-light">
+          Reclaiming the Gateways of America and New York City
+        </p>
+      </header>
+
+      <!-- TWO COLUMN ARTICLE START -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+        
+        <!-- LEFT COLUMN -->
+        <div class="space-y-8">
+          <section>
+            <p class="text-xl leading-relaxed text-slate-700 first-letter:text-7xl first-letter:font-bold first-letter:text-red-600 first-letter:mr-3 first-letter:float-left">
+              At <span class="font-bold text-red-600">JesusOnlySaves</span>, we believe we are living in a moment of profound spiritual urgency. Our nation stands at a crossroads, and the spiritual climate of our cities and states is being contested. We believe that America’s relationship with Jesus is vital for the entire world.
+            </p>
+            <p class="text-lg leading-relaxed text-slate-700 mt-6">
+              If the light of the Gospel dims in America, the world will suffer; therefore, it is of the utmost importance that this nation be covered with the blood of Jesus to be sanctified and protected.
+            </p>
+          </section>
+
+          <!-- IMAGE SPACE #1 (e.g., 50 States Map or Spiritual Mapping Visual) -->
+          <div class="group relative overflow-hidden rounded-[2rem] bg-slate-100 aspect-video flex items-center justify-center border-2 border-dashed border-slate-300">
+            <div class="text-center p-6">
+              <svg class="mx-auto h-12 w-12 text-slate-400 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <p class="text-slate-500 font-medium">Image Space: 50 States Mission</p>
+              <p class="text-slate-400 text-xs mt-1">Suggested: Prophetic Map or Team in Prayer</p>
+            </div>
+            <!-- Replace <img> src here -->
+            <img src="/src/assets/images/street-evanglism-ny1.jpg" class="absolute inset-0 w-full h-full object-cover" alt="50 States Mission" />
+          </div>
+
+          <section class="space-y-6">
+            <h2 class="text-3xl font-extrabold text-blue-900">The 50-State Mandate</h2>
+            <p class="text-lg leading-relaxed text-slate-700">
+              Our mission is a prophetic assignment to physically enter all 50 states to engage in <strong>Spiritual Mapping</strong>. By physically entering each state, we are declaring that the <strong>Divine Blood of Jesus</strong> is the boundary line that the destroyer cannot cross. We are binding the influence of territorial spirits and reclaiming the atmosphere for the Kingdom of Heaven.
+            </p>
+          </section>
+          
+          <section class="bg-red-50 border-l-4 border-red-600 p-6 rounded-r-xl">
+             <h3 class="text-red-900 font-bold mb-2">A Global Mandate</h3>
+             <p class="text-red-800 leading-relaxed">
+               America holds a unique responsibility in the global spread of the Gospel. If we allow the enemy to occupy our territories, the global impact will be devastating.
+             </p>
+          </section>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="space-y-8">
+          <section class="space-y-6">
+            <h2 class="text-3xl font-extrabold text-black-600">The New York City Gateway</h2>
+            <p class="text-lg leading-relaxed text-slate-700">
+              We recognize that certain locations hold a unique weight in the spirit. <strong>New York City</strong>, as a vital global hub, acts as a primary gateway for the entire world. What happens in the atmosphere of New York resonates across the globe.
+            </p>
+          </section>
+
+          <!-- IMAGE SPACE #2 (e.g., New York City Gateway or Prayer at the Lintel) -->
+          <div class="group relative overflow-hidden rounded-[2rem] bg-slate-100 aspect-video flex items-center justify-center border-2 border-dashed border-slate-300">
+            <div class="text-center p-6">
+              <svg class="mx-auto h-12 w-12 text-slate-400 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <p class="text-slate-500 font-medium">Image Space: NYC Gateway</p>
+              <p class="text-slate-400 text-xs mt-1">Suggested: NYC Skyline or Prophetic Intercession</p>
+            </div>
+            <!-- Replace <img> src here -->
+            <img src="/src/assets/images/street-evanglism-ny2.jpg" class="absolute inset-0 w-full h-full object-cover" alt="NYC Gateway" />
+          </div>
+
+          <!-- Scripture Spotlight: Exodus 12:23 -->
+          <section class="bg-blue-900 text-white py-12 px-8 my-8 text-center rounded-[2.5rem] shadow-xl shadow-blue-200">
+            <p class="text-xl md:text-2xl italic leading-relaxed font-serif mb-6">
+              "For the Lord will pass through to smite the Egyptians; and when he seeth the blood upon the lintel... the Lord will pass over the door, and will not suffer the destroyer to come in."
+            </p>
+            <p class="font-black text-blue-300 tracking-[0.3em] uppercase text-xs">— Exodus 12:23</p>
+          </section>
+
+          <section class="space-y-6">
+            <h2 class="text-2xl font-bold text-blue-900">Purification & The Great Awakening</h2>
+            <p class="text-lg leading-relaxed text-slate-700">
+              As we proclaim the name of <strong>Jesus Only Saves</strong>, we release a spiritual frequency that purifies the soil. This purification cleanses the land from defilement and makes a way for a Great Awakening that begins in our most vital cities and spreads to every state.
+            </p>
+            <p class="text-lg leading-relaxed text-red-600">
+              We are making a way for the King of Glory to move freely from the streets of New York to the furthest corners of the 50 states.
+            </p>
+          </section>
+        </div>
+      </div>
+
+      <!-- Full Width Bottom Section -->
+      <section class="mt-20 text-center border-t border-slate-100 pt-16">
+        <div class="inline-block px-10 py-5 bg-blue-900 text-white rounded-full shadow-lg">
+          <p class="font-black tracking-[0.4em] uppercase text-sm">Apply the Blood • Jesus Only Saves</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+
+
+
+
+  
 <!-- ROW 2: Activities-->
       <section class="space-y-12 mt-24">
   <!-- Section Header -->
@@ -147,7 +266,7 @@ const photos = [
     <!-- 4 Cards Grid with Clickable Links -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">      
       <!-- Card 1: NYC Proclamation (Links to Home / NYC page) -->
-      <a href="#home" onclick="alert('Navigating to Home / NYC Proclamation Page'); return false;" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
+      <a href="evangelism/new-york"  class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
         <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
           🗽
         </div>
@@ -163,7 +282,7 @@ const photos = [
       </a>
 
   <!-- Card 2: 50 States Nation Tour (Links to tour page) -->
-      <a href="#tour" onclick="alert('Navigating to 50 States Proclamation Tour Page'); return false;" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
+      <a href="evangelism/usa"  class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
         <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
           🚐
         </div>
@@ -180,7 +299,7 @@ const photos = [
 
 
       <!-- Card 3: Homeless Outreach (Links to homeless page) -->
-      <a href="#homeless" onclick="alert('Navigating to Homeless Outreach Page'); return false;" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
+      <a href="ministries/homeless-outreach"  class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
         <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
           🤝
         </div>
@@ -197,7 +316,7 @@ const photos = [
 
     
       <!-- Card 4: Bible College (Links to bible college page) -->
-      <a href="#bible-college" onclick="alert('Navigating to Bible College Page'); return false;" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
+      <a href="seminary"  class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
         <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
           📖
         </div>
@@ -272,3 +391,11 @@ const photos = [
 
   </div>
 </template>
+
+<style scoped>
+/* Optional: Smooth font rendering */
+section {
+  font-family: 'Noto Sans KR', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+</style>

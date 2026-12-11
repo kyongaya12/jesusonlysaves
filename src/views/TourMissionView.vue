@@ -223,11 +223,6 @@ MissionPage.vue
       
     </div></div>
 
-
-
-
-
-
     
     </div>
 

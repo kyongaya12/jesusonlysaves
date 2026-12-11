@@ -1,3 +1,4 @@
+io.vue
 <template>
   <div class="bg-slate-50 min-h-screen font-sans">
     <!-- Header Section -->
@@ -18,62 +19,78 @@
 
     <div class="max-w-6xl mx-auto px-6 -mt-12 pb-20">
       <!-- Main Bio Card -->
-      <div class="bg-white rounded-3xl shadow-xl overflow-hidden mb-16 border border-gray-100">
+      <div class="bg-white rounded-[2rem] shadow-xl overflow-hidden mb-16 border border-gray-100">
+        <!-- The Grid ensures both columns are equal height -->
         <div class="grid grid-cols-1 lg:grid-cols-2">
-          <!-- Image Side -->
-          <div class="bg-gray-100 h-[450px] lg:h-auto flex items-center justify-center relative group">
-            <div class="text-center p-12">
-              <img src="/src/assets/images/pastor-and-his-wife.jpg" alt="Rev. Paul Kim and his wife" class="object-cover rounded-lg shadow-lg mb-4" /> 
-              <p class="text-gray-500 font-medium italic">Rev. Paul Kim & Rev. Dr. Kim</p>
+          
+          <!-- LEFT SIDE: The Gray Section -->
+          <!-- 1. Removed fixed h-[450px] to allow it to match the right side height -->
+          <!-- 2. 'flex flex-col' with 'justify-center' keeps content centered vertically -->
+          <div class="bg-gray-100 p-8 md:p-12 lg:p-16 flex flex-col items-center justify-center">
+            
+            <!-- Image Card Container -->
+            <div class="bg-white p-4 rounded-2xl shadow-sm w-full max-w-sm">
+              <img 
+                src="/src/assets/images/pastor-and-his-wife.png" 
+                alt="Rev. Paul Kim and his wife" 
+                class="w-full object-cover rounded-xl shadow-md mb-4" 
+              /> 
+              <p class="text-gray-500 font-medium italic text-center text-sm">
+                Rev. Paul Kim & Rev. Dr. Kim
+              </p>
             </div>
-            <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur text-blue-900 px-5 py-2 rounded-xl text-sm font-bold shadow-md border border-blue-100">
+
+            <!-- Floating Button Style -->
+            <button class="mt-8 bg-white text-blue-900 px-8 py-2.5 rounded-xl text-sm font-bold shadow-md border border-blue-50 hover:shadow-lg transition-shadow">
               Jesus Only Saves
-            </div>
+            </button>
           </div>
 
-          <!-- Text Side -->
-          <div class="p-8 md:p-14 space-y-6">
+          <!-- RIGHT SIDE: The Text Section -->
+          <div class="p-8 md:p-14 lg:p-20 space-y-6 flex flex-col justify-center bg-white">
             <h2 class="text-4xl font-bold text-blue-900">Rev. Paul Kim</h2>
-            <p class="text-gray-700 text-lg leading-relaxed">
-              Rev. Paul Kim is a man driven by a single, unwavering passion: <strong>Jesus Only Saves.</strong> With a ministry spanning five decades, his journey is a testament to God's faithfulness—overcoming persecution and arrest in China to bring the light of the Gospel to the most crowded corners of the world.
-            </p>
-            <p class="text-gray-700 text-lg leading-relaxed">
-              Alongside him is his wife, an ordained pastor and his constant partner in ministry. Since the day they were married, she has stood by his side on the front lines of evangelism. Together, they lead a multi-faceted ministry that balances bold public proclamation with deep spiritual care and academic training at their Bible College.
-            </p>
             
-            <!-- Bottom Banner/Circle Buttons -->
-            <div class="pt-8 flex flex-wrap items-center gap-6 border-t border-gray-100">
-              <div class="flex items-center gap-3">
-                <div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white shadow-lg">
-                  <Flag class="w-6 h-6" />
+            <div class="space-y-4 text-gray-700 text-lg leading-relaxed">
+              <p>
+                <span class="font-bold text-gray-900">Rev. Paul Kim</span> is a man driven by a single, unwavering passion: <strong>Jesus Only Saves.</strong> With a ministry spanning five decades, his journey is a testament to God's faithfulness—overcoming persecution and arrest in China to bring the light of the Gospel to the most crowded corners of the world.
+              </p>
+              <p>
+                Alongside him is his wife, an ordained pastor and his constant partner in ministry. Since the day they were married, she has stood by his side on the front lines of evangelism. Together, they lead a multi-faceted ministry that balances bold public proclamation with deep spiritual care and academic training at their Bible College.
+              </p>
+            </div>
+            
+            <!-- Bottom Icons -->
+            <div class="pt-10 flex flex-wrap items-center gap-8 border-t border-gray-100">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white shadow-md">
+                  <Flag class="w-5 h-5" />
                 </div>
-                <span class="text-sm font-bold text-gray-800 uppercase tracking-tight">Jesus Only<br/>Saves</span>
+                <span class="text-xs font-black text-gray-800 uppercase tracking-widest leading-tight">Jesus Only<br/>Saves</span>
               </div>
-              <div class="flex items-center gap-3">
-                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
-                  <Globe class="w-6 h-6" />
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-blue-600">
+                  <Globe class="w-5 h-5" />
                 </div>
-                <span class="text-sm font-bold text-gray-800 uppercase tracking-tight">All Nations<br/>Outreach</span>
+                <span class="text-xs font-black text-gray-800 uppercase tracking-widest leading-tight">All Nations<br/>Outreach</span>
               </div>
-              <div class="flex items-center gap-3">
-                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
-                  <Heart class="w-6 h-6" />
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-blue-600">
+                  <Heart class="w-5 h-5" />
                 </div>
-                <span class="text-sm font-bold text-gray-800 uppercase tracking-tight">Homeless<br/>Ministry</span>
+                <span class="text-xs font-black text-gray-800 uppercase tracking-widest leading-tight">Homeless<br/>Ministry</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Prayer House & Pillars Section -->
+      <!-- Tuesday Prayer House & Pillars Section -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
-        <!-- Tuesday Prayer House Card (Highlighted) -->
         <div class="md:col-span-2 bg-blue-900 text-white p-10 rounded-3xl shadow-lg relative overflow-hidden">
           <div class="relative z-10">
             <div class="flex items-center gap-4 mb-4">
-              <div class="bg-blue-500 p-3 rounded-xl">
-                <Users class="w-8 h-8 text-white" />
+              <div class="bg-blue-500 p-3 rounded-xl text-white">
+                <Users class="w-8 h-8" />
               </div>
               <h3 class="text-2xl font-bold">Tuesday Prayer House</h3>
             </div>
@@ -89,7 +106,6 @@
           </div>
         </div>
 
-        <!-- Bible College Card -->
         <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 flex flex-col justify-center">
           <div class="bg-blue-50 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
             <BookOpen class="w-8 h-8 text-blue-600" />
@@ -118,7 +134,7 @@
 
 <script setup>
 import { 
-  BookOpen, Users, Flag, Heart, Globe, Coffee 
+  BookOpen, Users, Flag, Heart, Globe 
 } from 'lucide-vue-next';
 
 const timeline = [

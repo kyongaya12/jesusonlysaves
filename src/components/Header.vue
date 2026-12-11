@@ -55,7 +55,7 @@ const handleClickOutside = (event) => {
           <!-- Evangelism Dropdown -->
           <div class="relative py-2 menu-container">
             <button @click.stop="toggleDropdown('evangelism')" class="nav-link flex items-center focus:outline-none py-1">
-              Proclamation Tour
+              Evangelism
               <svg class="w-3 h-3 ml-1 transform transition-transform duration-200" :class="activeDropdown === 'evangelism' ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
               </svg>
@@ -80,8 +80,8 @@ const handleClickOutside = (event) => {
             </button>
             <div v-show="activeDropdown === 'ministries'" class="absolute left-0 top-full pt-1 w-52 z-50">
               <div class="bg-white rounded-lg shadow-xl border border-gray-100 py-2">
-                <router-link to="/homeless" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Homeless Outreach</router-link>
-                <router-link to="/ministries/MulitNation" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Multi National</router-link>
+                <router-link to="/ministries/homeless-outreach" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Homeless Outreach</router-link>
+                <router-link to="/ministries/International Ministry" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">International Ministry</router-link>
                  <!--  <router-link to="/ministries/korean" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Korean</router-link>
                 <router-link to="/ministries/indonesian" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Indonesian</router-link>
                 <router-link to="/ministries/bangladeshi" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">Bangladeshi</router-link>
@@ -111,6 +111,8 @@ const handleClickOutside = (event) => {
           </div>
 
           <router-link to="/about" class="nav-link">About</router-link>
+          <router-link to="/contact" class="nav-link">Contact</router-link>
+                
           <router-link to="/support" class="bg-red-600 text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-red-700 transition shadow-md">
             Support
           </router-link>
@@ -163,8 +165,8 @@ const handleClickOutside = (event) => {
                 <span class="text-lg font-bold" v-text="mobileSubmenus.ministries ? '-' : '+'"></span>
               </button>
               <div v-if="mobileSubmenus.ministries" class="pl-4 space-y-2 mt-2 bg-gray-50 py-2 rounded">
-                <router-link @click="isMenuOpen = false" to="/homeless" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Homeless Outreach</router-link>
-               <router-link @click="isMenuOpen = false" to="/ministries/MulitNation" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Mulit Nation</router-link>
+                <router-link @click="isMenuOpen = false" to="/ministries/homeless-outreach" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Homeless Outreach</router-link>
+               <router-link @click="isMenuOpen = false" to="/ministries/international-ministry" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">International Ministry</router-link>
                 <!--<router-link @click="isMenuOpen = false" to="/ministries/korean" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Korean</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/indonesian" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Indonesian</router-link>
                 <router-link @click="isMenuOpen = false" to="/ministries/bangladeshi" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Bangladeshi</router-link>
@@ -188,7 +190,8 @@ const handleClickOutside = (event) => {
               </div> 
             </div>-->
             <router-link to="/seminary" class="nav-link">seminary</router-link>
-            <router-link @click="isMenuOpen = false" to="/about" class="nav-link text-base">About</router-link>
+            <router-link @click="isMenuOpen = false" to="/about" class="nav-link text-base">About</router-link>  
+            <router-link @click="isMenuOpen = false" to="/contact" class="nav-link text-base">Contact</router-link>
             <router-link @click="isMenuOpen = false" to="/support" class="bg-red-600 text-white px-6 py-3 rounded-xl text-center font-bold uppercase tracking-widest">
               Support
             </router-link>
