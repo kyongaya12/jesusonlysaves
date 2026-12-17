@@ -6,15 +6,25 @@ const router = useRouter()
 const goToSupport = () => router.push('/support')
 
 // Using relative paths to your images folder as seen in your sidebar
+// const photos = [
+//   "/src/assets/images/jesus1.jpg",
+//   "/src/assets/images/jesus2.jpg",
+//   "/src/assets/images/jesus3.jpg",
+//   "/src/assets/images/jesus4.jpg",
+//   "/src/assets/images/jesus5.jpg",
+//   "/src/assets/images/jesus6.jpg",
+//   "/src/assets/images/jesus7.jpg",
+//   "/src/assets/images/jesus8.jpg"
+// ]
 const photos = [
-  "/src/assets/images/jesus1.jpg",
-  "/src/assets/images/jesus2.jpg",
-  "/src/assets/images/jesus3.jpg",
-  "/src/assets/images/jesus4.jpg",
-  "/src/assets/images/jesus5.jpg",
-  "/src/assets/images/jesus6.jpg",
-  "/src/assets/images/jesus7.jpg",
-  "/src/assets/images/jesus8.jpg"
+  "/assets/images/jesus1.jpg",
+  "/assets/images/jesus2.jpg",
+  "/assets/images/jesus3.jpg",
+  "/assets/images/jesus4.jpg",
+  "/assets/images/jesus5.jpg",
+  "/assets/images/jesus6.jpg",
+  "/assets/images/jesus7.jpg",
+  "/assets/images/jesus8.jpg"
 ]
 </script>
 
