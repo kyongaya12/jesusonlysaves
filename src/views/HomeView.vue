@@ -17,14 +17,14 @@ const goToSupport = () => router.push('/support')
 //   "/src/assets/images/jesus8.jpg"
 // ]
 const photos = [
-  "/assets/images/jesus1.jpg",
-  "/assets/images/jesus2.jpg",
-  "/assets/images/jesus3.jpg",
-  "/assets/images/jesus4.jpg",
-  "/assets/images/jesus5.jpg",
-  "/assets/images/jesus6.jpg",
-  "/assets/images/jesus7.jpg",
-  "/assets/images/jesus8.jpg"
+  "/images/jesus1.jpg",
+  "/images/jesus2.jpg",
+  "/images/jesus3.jpg",
+  "/images/jesus4.jpg",
+  "/images/jesus5.jpg",
+  "/images/jesus6.jpg",
+  "/images/jesus7.jpg",
+  "/images/jesus8.jpg"
 ]
 </script>
 
