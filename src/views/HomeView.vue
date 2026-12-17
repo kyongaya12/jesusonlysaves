@@ -376,10 +376,10 @@ const photos = [
 </div>
 
 
-
+<!-- 
 <main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full">
  
-      <!-- ROW 2: GALLERY -->
+     
       <section class="space-y-12 pt-12 mb-24">
         <div class="text-center space-y-2">
           <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery</h2>
@@ -393,9 +393,43 @@ const photos = [
 
      
  
-    </main>
+    </main> -->
 
+     <div class="max-w-7xl mx-auto px-4 py-12">
     
+    <!-- 
+      grid-cols-1: 1 column on mobile (6 rows total)
+      md:grid-cols-2: 2 columns on desktop (3 rows total)
+      gap-4: spacing between images
+    -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      
+      <!-- ROW 1 -->
+      <div class="w-full">
+        <img src="/src/assets/images/jesus1.jpg" alt="Mission 1" class="w-full h-auto rounded-2xl shadow-sm" />
+      </div>
+      <div class="w-full">
+        <img src="/src/assets/images/jesus2.jpg" alt="Mission 2" class="w-full h-auto rounded-2xl shadow-sm" />
+      </div>
+
+      <!-- ROW 2 -->
+      <div class="w-full">
+        <img src="/src/assets/images/jesus3.jpg" alt="Mission 3" class="w-full h-auto rounded-2xl shadow-sm" />
+      </div>
+      <div class="w-full">
+        <img src="/src/assets/images/jesus4.jpg" alt="Mission 4" class="w-full h-auto rounded-2xl shadow-sm" />
+      </div>
+
+      <!-- ROW 3 -->
+      <div class="w-full">
+        <img src="/src/assets/images/jesus5.jpg" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm" />
+      </div>
+      <div class="w-full">
+        <img src="/src/assets/images/jesus6.jpg" alt="Mission 6" class="w-full h-auto rounded-2xl shadow-sm" />
+      </div>
+
+    </div>
+  </div>
 
    
 
