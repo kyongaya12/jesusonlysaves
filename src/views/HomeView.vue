@@ -380,7 +380,7 @@ const photos = [
 <main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full"> 
      <section class="space-y-12 pt-12 mt-24">
         <div class="text-center space-y-2">
-          <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery1</h2>
+          <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery</h2>
         </div>       
       </section>     
     </main>
