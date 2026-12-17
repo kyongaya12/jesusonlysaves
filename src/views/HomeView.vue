@@ -376,24 +376,14 @@ const photos = [
 </div>
 
 
-<!-- 
-<main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full">
- 
-     
-      <section class="space-y-12 pt-12 mb-24">
-        <div class="text-center space-y-2">
-          <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery</h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-0 gap-y-4 md:gap-6">
-          <div v-for="(img, i) in photos" :key="i" class="w-full">
-            <img :src="img" class="w-full h-auto block" />
-          </div>
-        </div>
-      </section>
 
-     
- 
-    </main> -->
+<main class="max-w-7xl mx-auto px-0 md:px-6 space-y-12 flex-grow w-full"> 
+     <section class="space-y-12 pt-12 mt-24">
+        <div class="text-center space-y-2">
+          <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery1</h2>
+        </div>       
+      </section>     
+    </main>
 
      <div class="max-w-7xl mx-auto px-4 py-12">
     
