@@ -8,7 +8,7 @@ const monthly = [
 </script>
 
 <template>
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mt-20 max-w-5xl mx-auto p-6">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center  max-w-5xl mx-auto p-6">
     <!-- Left Column: Mission / Info -->
     <div class="space-y-4">
       <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-700">

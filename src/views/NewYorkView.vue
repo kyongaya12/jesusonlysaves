@@ -2,7 +2,7 @@
 <template>
   <div class="min-h-screen bg-gray-50">
       <!-- 1. Match the heights: h-[500px] on both section and image -->
-<section class="relative h-[500px] flex items-end justify-center text-white pb-12">
+<section class="relative h-[500px] flex  justify-center text-white items-center bg-gradient-to-b from-blue-950 via-indigo-950 to-slate-950">
   
   <!-- 2. Image uses the same height -->
   <img 
@@ -14,9 +14,9 @@
   <!-- 3. Text container -->
   <div class="relative z-10 text-center px-4">
     <h2 class="text-4xl md:text-6xl font-bold mb-6">Proclaiming Jesus in the Heart of NYC</h2>
-    <button @click="joinUs" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition shadow-lg">
+    <!-- <button @click="joinUs" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition shadow-lg">
       Join Our Next March
-    </button>
+    </button> -->
   </div>
 </section>
 
@@ -70,7 +70,7 @@
       Our Manhattan team is uniquely international, composed of believers from many nations who have left behind comfort to answer the call of the Gospel. Bound by a deep love for Jesus and a burden for the lost, they show up week after week, regardless of the circumstances or bad weather.
     </p>
     <p>
-      Led by Rev. Paul Kim, the team stands faithfully through every season—whether rain, snow, freezing cold, or scorching heat. When the team is not out on the 50-states proclamation tour, you will always find them faithfully proclaiming the Gospel at Penn Station in New York, lifting high the only name that saves.
+      Led by Rev. Paul Kim, the team stands faithfully through every season—whether rain, snow, freezing cold, or scorching heat. Even when part of the team is away on the 50-states proclamation tour, another group faithfully shows up every Saturday from 10 AM to 2 PM. You will always find them proclaiming the Gospel at Penn Station in New York, lifting high the only name that saves.
     </p>
   </div>
 
