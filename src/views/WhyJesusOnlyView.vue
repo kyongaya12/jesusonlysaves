@@ -9,7 +9,34 @@ const handlePrayerAction = () => {
   buttonText.value = 'Praise God! Welcome to the Family of God.'
   alert('Glory to God! Your salvation is secure in Christ Jesus.')
 }
+
+
+const divinityPoints = [
+  {
+    title: "The Word Made Flesh",
+    reference: "John 1:1, 14",
+    verses: [
+      "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "And the Word was made flesh, and dwelt among us..."
+    ],
+    explanation: "John's Gospel begins by declaring that Jesus (the Word) existed from the beginning and <strong>is God</strong>. He did not just come from God; He is God who took on a human body to live among us."
+  },
+  {
+    title: "He Forgave Sins",
+    reference: "Mark 2:5",
+    verses: ["When Jesus saw their faith, he said unto the city of the palsy, Son, thy sins be forgiven thee."],
+    explanation: "The religious leaders were shocked because they knew that <strong>only God can forgive sins</strong>. By forgiving this man, Jesus was showing His divine identity and authority."
+  },
+  {
+    title: "The Great I AM",
+    reference: "John 8:58",
+    verses: ["Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am."],
+    explanation: "Jesus used the sacred name of God—<strong>'I AM'</strong>—which God revealed to Moses at the burning bush. He was claiming to be the eternal God who has always existed."
+  }
+]
 </script>
+
+
 
 <template>
 
@@ -87,30 +114,108 @@ const handlePrayerAction = () => {
         </div>
       </section>
 
-      <!-- Section 2: Jesus Is the Son of God -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
-        <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
-          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">2</span>
-          Jesus Is the Son of God, Not Just a Prophet
-        </h2>
-        <p class="text-slate-700 mb-4">
-          Throughout the Gospels, Jesus claimed authority that belonged to God alone. A prophet points people to God; Jesus stood before humanity and declared His divine nature:
+
+       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
+    <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+      <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm shrink-0">3</span>
+      Why Did Jesus Have to Come?
+    </h2>
+
+    <div class="space-y-8 text-slate-700">
+      
+      <!-- 1. The Simple Problem -->
+      <div>
+        <h3 class="text-xl font-bold text-slate-900 mb-2">The Broken Bridge</h3>
+        <p class="leading-relaxed">
+          In the beginning, humans had a perfect friendship with God. But when sin entered the world through Adam and Eve, that friendship was broken. It was like a giant canyon opened up between us and God. We couldn't jump across it on our own.
         </p>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
-          <div class="bg-red-50 p-4 rounded-xl border border-red-100">
-            <p class="font-bold text-red-900 text-sm">Forgave Sins</p>
-            <p class="text-xs text-red-700 mt-1">Mark 2:5</p>
-          </div>
-          <div class="bg-red-50 p-4 rounded-xl border border-red-100">
-            <p class="font-bold text-red-900 text-sm">Accepted Worship</p>
-            <p class="text-xs text-red-700 mt-1">Matthew 14:33</p>
-          </div>
-          <div class="bg-red-50 p-4 rounded-xl border border-red-100">
-            <p class="font-bold text-red-900 text-sm">"Before Abraham, I AM"</p>
-            <p class="text-xs text-red-700 mt-1">John 8:58</p>
-          </div>
+      </div>
+
+      <!-- 2. The Old Way (The Band-Aid) -->
+      <div class="bg-blue-50 p-5 rounded-xl border border-blue-100">
+        <h3 class="text-lg font-bold text-blue-900 mb-2">The "Old Way" of Forgiveness</h3>
+        <p class="text-sm mb-3">
+          Before Jesus, people used animal sacrifices (like lambs) to show they were sorry for their sins. A priest would offer the animal to God. 
+        </p>
+        <p class="text-sm font-medium">
+          But there was a problem: <span class="text-blue-800">An animal's life isn't equal to a human's life.</span> It was like putting a small band-aid on a deep wound. It covered the sin for a moment, but it didn't fix the heart.
+        </p>
+      </div>
+
+      <!-- 3. The Perfect Solution (Isaiah 53:5) -->
+      <div>
+        <h3 class="text-xl font-bold text-slate-900 mb-2">The Promised Hero</h3>
+        <p class="mb-4">
+          God loved us too much to leave us broken. 700 years before Jesus was born, God promised to send someone who would take our "stripes" (our punishment) so we wouldn't have to:
+        </p>
+        <div class="bg-red-50 border-l-4 border-red-500 p-4 mb-4">
+          <p class="italic text-red-900 font-medium">
+            "He was wounded for our mistakes, He was bruised for our sins... and by His stripes we are healed."
+          </p>
+          <p class="text-xs text-red-700 mt-1">— Isaiah 53:5</p>
         </div>
-      </section>
+      </div>
+
+      <!-- 4. Why Satan Was Scared -->
+      <div class="bg-slate-900 text-white p-6 rounded-xl">
+        <h3 class="text-lg font-bold mb-2 text-red-400">A Birth That Shook the World</h3>
+        <p class="text-sm leading-relaxed opacity-90">
+          When Jesus was born, the enemy (Satan) was terrified. He knew Jesus was the only one with <strong>"Divine Blood"</strong>—pure, sinless life—that could pay the debt forever. 
+        </p>
+        <p class="text-sm mt-3 opacity-90">
+          Just like the enemy tried to kill baby <strong>Moses</strong> to keep Israel in slavery, he tried to use <strong>King Herod</strong> to kill baby Jesus. But God protected Him, because Jesus was born with a mission: <strong>To be the perfect sacrifice.</strong>
+        </p>
+      </div>
+
+      <!-- 5. The Gift -->
+      <div class="text-center pt-4">
+        <p class="text-lg font-semibold text-slate-900">
+          Jesus didn't just come to be a teacher. 
+        </p>
+        <p class="text-slate-600">
+          He came to be the Bridge. His blood was the only payment big enough to bring you back to Father God.
+        </p>
+      </div>
+
+    </div>
+  </section>
+      <!-- Section 2: Jesus Is the Son of God -->
+  <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
+    <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+      <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm shrink-0">2</span>
+      Jesus Is the Son of God, Not Just a Prophet
+    </h2>
+    
+    <p class="text-slate-700 mb-8 text-lg leading-relaxed">
+      A prophet is a messenger who points people to God. Jesus did something no prophet ever dared: He spoke and acted with the authority of God Himself.
+    </p>
+
+    <div class="space-y-6">
+      <div 
+        v-for="(point, index) in divinityPoints" 
+        :key="index"
+        class="bg-red-50 p-6 rounded-xl border border-red-100 transition-hover hover:shadow-md"
+      >
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
+          <h3 class="font-bold text-red-900 text-lg">
+            {{ index + 1 }}. {{ point.title }}
+          </h3>
+          <span class="text-sm font-bold text-red-700 bg-red-100 px-3 py-1 rounded-full w-fit">
+            {{ point.reference }}
+          </span>
+        </div>
+        
+        <div class="italic text-slate-800 mb-4 border-l-4 border-red-200 pl-4 py-1 space-y-2">
+          <p v-for="(v, i) in point.verses" :key="i">"{{ v }}"</p>
+        </div>
+        
+        <p class="text-sm text-slate-700 leading-relaxed">
+          <span class="font-bold text-red-900 uppercase text-xs tracking-wider block mb-1">Explanation</span>
+          <span v-html="point.explanation"></span>
+        </p>
+      </div>
+    </div>
+  </section>
 
       <!-- Section 3: The Supreme Sacrifice -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
@@ -271,6 +376,10 @@ const handlePrayerAction = () => {
    </div>
 </template>
 
+
+
 <style scoped>
-/* Optional scoped styles */
+.transition-hover {
+  transition: all 0.3s ease;
+}
 </style>

@@ -7,9 +7,9 @@
           <p class="text-slate-400 text-sm">Jesus is the only way to salvation.</p>
         </div>
         <div class="space-y-4 text-sm text-slate-300">
-          <p>📍 Manhattan, NY</p>
+          <p>📍 76-11 Woodside Avenue, Flushing, NY 11373</p>
           <p>✉️ mission@jesusonlysaves.org</p>
-          <p>📞 Rev. Paul Kim (HeeBok Kim)</p>
+          
         </div>
         <div class="flex gap-6 text-slate-400 font-bold uppercase text-xs tracking-widest">
          <a 

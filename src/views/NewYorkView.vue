@@ -6,7 +6,7 @@
   
   <!-- 2. Image uses the same height -->
   <img 
-    src="/src/assets/images/proclamation-nyc.jpeg" 
+    src="/src/assets/images/ny-manhattan-team.jpg" 
     alt="NYC Streets" 
     class="absolute inset-0 w-full h-[500px] object-cover object-[50%_80%] brightness-50" 
   />
@@ -49,6 +49,75 @@
       </div>
     </div>
   </section>
+<section class="space-y-12 my-16 max-w-6xl mx-auto px-4">
+  
+  <!-- Section Header -->
+  <div class="text-center max-w-3xl mx-auto mb-12">
+    <span class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full inline-block shadow-sm mb-4">
+      Meet Our Team
+    </span>
+    <h2 class="text-3xl sm:text-4xl font-black text-slate-950 uppercase tracking-tight italic">
+      The Manhattan International Team
+    </h2>
+    <p class="text-slate-600 text-base sm:text-lg mt-4 leading-relaxed">
+      United by a single calling across different cultures and nations, our team stands together as a living testament to faith in action on the streets of New York City.
+    </p>
+  </div>
+
+  <!-- Team Description Card -->
+  <div class="bg-slate-50 border border-slate-200 p-8 sm:p-12 rounded-3xl shadow-sm text-slate-700 space-y-6 text-base sm:text-lg leading-relaxed">
+    <p>
+      Our Manhattan team is uniquely international, composed of believers from many nations who have left behind comfort to answer the call of the Gospel. Bound by a deep love for Jesus and a burden for the lost, they show up week after week, regardless of the circumstances or bad weather.
+    </p>
+    <p>
+      Led by Rev. Paul Kim, the team stands faithfully through every season—whether rain, snow, freezing cold, or scorching heat. When the team is not out on the 50-states proclamation tour, you will always find them faithfully proclaiming the Gospel at Penn Station in New York, lifting high the only name that saves.
+    </p>
+  </div>
+
+</section>
+
+ <!-- MISSION GALLERY SECTION (4 Rows / 8 Images in 2 Columns) -->
+  <section class="space-y-12 my-16 max-w-6xl mx-auto px-4">
+    <div class="text-center space-y-2">
+      <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Meet Our Team</h2>
+    </div>       
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Row 1 -->
+      <div class="w-full">
+        <img src="/src/assets/images/manhattan-evangelism-team.jpg" alt="Mission 1" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+      <div class="w-full">
+        <img src="/src/assets/images/manhattan-evangelism-team2.jpg" alt="Mission 2" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+
+      <!-- Row 2 -->
+      <div class="w-full">
+        <img src="/src/assets/images/manhattan-evangelism-team3.jpg" alt="Mission 3" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+      <div class="w-full">
+        <img src="/src/assets/images/street-evanglism1.jpg" alt="Mission 4" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+
+      <!-- Row 3 -->
+      <div class="w-full">
+        <img src="/src/assets/images/street-evanglism1.jpg" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+      <div class="w-full">
+        <img src="/src/assets/images/street-evanglism2.jpg" alt="Mission 6" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+
+      <!-- Row 4 -->
+      <div class="w-full">
+        <img src="/src/assets/images/street-evanglism3.jpg" alt="Mission 7" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+      <div class="w-full">
+        <img src="/src/assets/images/jesus8.jpg" alt="Mission 8" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+      </div>
+    </div>
+  </section>
+
+
 
 
     <section class="max-w-6xl mx-auto p-6">
