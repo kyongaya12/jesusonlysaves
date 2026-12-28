@@ -101,7 +101,7 @@
 
       <!-- Row 3 -->
       <div class="w-full">
-        <img src="/src/assets/images/street-evanglism1.jpg" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+        <img src="/src/assets/images/street-outreach.jpg" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
       </div>
       <div class="w-full">
         <img src="/src/assets/images/street-evanglism2.jpg" alt="Mission 6" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />

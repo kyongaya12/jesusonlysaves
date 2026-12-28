@@ -61,11 +61,22 @@ const photos = [
             <p class="text-xl text-slate-600 leading-relaxed">
               We believe that <strong class="text-slate-900 underline decoration-red-600 decoration-4">Jesus Christ</strong> is the only path to the salvation of the soul. 
             </p>
-            <div class="p-6 bg-slate-50 rounded-2xl border-l-8 border-red-600 text-left">
-              <p class="font-bold text-slate-800">
-                There is no other god, and no other name by which man can be saved.
-              </p>
-            </div>
+            <div class="w-full bg-slate-50 border-b border-gray-200 py-6 px-4">
+    <div class="container mx-auto max-w-4xl text-center">
+      <!-- Scripture Verse -->
+      <blockquote class="text-slate-700 font-medium text-sm md:text-base italic mb-3">
+        "Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved." 
+        <span class="font-bold text-red-600 not-italic block mt-1">— Acts 4:12</span>
+      </blockquote>
+
+      <!-- Explanation -->
+      <div class="text-slate-600 text-xs md:text-sm tracking-wide leading-relaxed font-semibold uppercase">
+        <span class="text-red-600 font-bold">No Mary, No Saints, No other religions.</span> 
+        Salvation is through a direct, personal connection in the name of 
+        <span class="text-red-600 font-bold">Jesus Christ alone.</span>
+      </div>
+    </div>
+  </div>
           </div>
 
           <div class="bg-slate-900 text-white p-8 md:p-16 rounded-3xl shadow-2xl relative">
@@ -289,7 +300,7 @@ const photos = [
       <!-- Mission Gallery Section -->
       <section class="space-y-12">
         <div class="text-center space-y-2">
-          <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">Mission Gallery</h2>
+          <h2 class="text-4xl font-black uppercase tracking-tighter text-slate-900">The Proclamation Mission </h2>
         </div>       
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -300,16 +311,16 @@ const photos = [
             <img src="/src/assets/images/jesus2.jpg" alt="Mission 2" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
           <div class="w-full">
-            <img src="/src/assets/images/jesus3.jpg" alt="Mission 3" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+            <img src="/src/assets/images/Street Evangelism musician.jpg" alt="Mission 3" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
           <div class="w-full">
-            <img src="/src/assets/images/jesus4.jpg" alt="Mission 4" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+            <img src="/src/assets/images/street-evangelism-brazilian.jpg" alt="Mission 4" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
           <div class="w-full">
-            <img src="/src/assets/images/jesus5.jpg" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+            <img src="/src/assets/images/senior-pastor-in-outreach.jpg" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
           <div class="w-full">
-            <img src="/src/assets/images/jesus6.jpg" alt="Mission 6" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+            <img src="/src/assets/images/street-outreach-spanish.jpg" alt="Mission 6" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
         </div>
       </section>

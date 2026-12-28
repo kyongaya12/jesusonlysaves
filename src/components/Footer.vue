@@ -3,7 +3,8 @@
     <footer class="bg-slate-900 text-white pt-20 pb-10 px-6 mt-auto">
       <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 border-b border-white/10 pb-16">
         <div class="space-y-6 ">
-          <div class="font-black text-2xl italic uppercase">Proclamation <span class="text-red-600">NYC</span></div>
+          <div class="font-black text-2xl italic uppercase">
+          TalithaKoum Mission Church </div>
           <p class="text-slate-400 text-sm">Jesus is the only way to salvation.</p>
         </div>
         <div class="space-y-4 text-sm text-slate-300">

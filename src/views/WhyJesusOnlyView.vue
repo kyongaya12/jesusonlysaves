@@ -3,14 +3,6 @@ import { ref } from 'vue'
 import SalvationSteps from './SalvationSteps.vue'
 import WalkingWithJesus from './WalkingWithJesus.vue'
 
-const buttonText = ref('I Have Prayed This Prayer')
-
-const handlePrayerAction = () => {
-  buttonText.value = 'Praise God! Welcome to the Family of God.'
-  alert('Glory to God! Your salvation is secure in Christ Jesus.')
-}
-
-
 const divinityPoints = [
   {
     title: "The Word Made Flesh",
@@ -24,7 +16,7 @@ const divinityPoints = [
   {
     title: "He Forgave Sins",
     reference: "Mark 2:5",
-    verses: ["When Jesus saw their faith, he said unto the city of the palsy, Son, thy sins be forgiven thee."],
+    verses: ["When Jesus saw their faith, he said unto the sick of the palsy, Son, thy sins be forgiven thee."],
     explanation: "The religious leaders were shocked because they knew that <strong>only God can forgive sins</strong>. By forgiving this man, Jesus was showing His divine identity and authority."
   },
   {
@@ -36,15 +28,11 @@ const divinityPoints = [
 ]
 </script>
 
-
-
 <template>
-
-
   <div class="min-h-screen bg-white text-slate-800 py-0 sm:py-10 px-0 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto space-y-12">
           
-        <!-- Top Large Landscape Hero Image -->
+      <!-- Top Large Landscape Hero Image -->
       <div class="relative w-full h-72 sm:h-96 sm:rounded-3xl overflow-hidden shadow-none sm:shadow-lg border-0">
         <img 
           src="/src/assets/images/jesus-with-cross.png" 
@@ -57,7 +45,7 @@ const divinityPoints = [
               The Way, The Truth, The Life
             </span>
             <h2 class="text-2xl sm:text-4xl font-extrabold mt-2 tracking-tight">
-              The Absolute Truth of Salvation
+              Jesus Only Saves: The Absolute Truth of Salvation
             </h2>
           </div>
         </div>
@@ -66,193 +54,165 @@ const divinityPoints = [
       <!-- Header Section -->
       <header class="text-center bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <span class="inline-block bg-red-100 text-red-700 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
-          The Absolute Truth
+          Jesus Christ Alone
         </span>
         <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
           Why Jesus Only? The Only Way to Salvation
         </h1>
         <p class="text-lg text-slate-600 italic max-w-2xl mx-auto">
-          "Hallelujah! Let me ask you a question today—one that carries the weight of eternity: Who is Jesus to you, and how can your soul be saved?"
+          "Hallelujah! Jesus Christ, God Himself, came to earth so that whoever believes in Him has eternal life."
         </p>
         <div class="mt-6 p-4 bg-red-50 border-l-4 border-red-600 text-red-900 text-left rounded-r-lg max-w-2xl mx-auto text-sm">
-          <strong>Core Truth:</strong> Jesus is not just a prophet—He is the eternal Son of God, and He is the only way to eternal life. No religion, no philosophy, and no other name under heaven can save a human soul.
+          <strong>Core Truth:</strong> Salvation is found in no one else. 
+          <span class="text-red-700 font-bold block mt-1">NO Mary, NO saints, NO Islam, NO Hinduism. Only a direct connection in Jesus Christ's name!</span>
         </div>
       </header>
+
+      <!-- Section: The Soul, Heaven's Protocol, and Where the Soul Goes -->
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
+        <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">💡</span>
+          Have You Ever Realized Your Body Has a Soul?
+        </h2>
+        <div class="space-y-4 text-slate-700 leading-relaxed">
+          <p>
+            Do you ever hear about someone on a hospital bed realizing their soul is hovering above the room, looking down, and then coming back into their body? That experience reveals a deep reality: <strong>our physical body houses a living soul!</strong>
+          </p>
+          <p>
+            So when people die, where does the soul go? Who created us? Is there a judgment after death? Who is controlling things after we die?
+          </p>
+          <div class="bg-slate-900 text-white p-5 rounded-xl my-4">
+            <p class="italic font-medium text-red-200">
+              "The Bible says that God is our Creator, and after death, we will face judgment."
+            </p>
+            <span class="text-xs text-red-400 uppercase tracking-widest mt-1 block">— Hebrews 9:27</span>
+          </div>
+          <p>
+            Think about it this way: <strong>If you want to go into someone's house, is it fair that they don't accept a complete stranger?</strong> In heaven, the Father has a holy protocol to follow if we want to be His children and enter His home when we die. He obviously will not accept anyone who didn't meet His requirement. We must have fellowship and truly get to know Jesus!
+          </p>
+        </div>
+      </section>
+
       <!-- Section 1: Why Did Jesus Have to Come? -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">1</span>
-          Why Did Jesus Have to Come?
+          Why Did Jesus Have to Come to This Earth?
         </h2>
-        <div class="space-y-4 text-slate-700 leading-relaxed">
+        <div class="space-y-6 text-slate-700 leading-relaxed">
           <p>
-            To understand why Jesus had to leave heaven and walk upon this earth, we must go back to the very beginning. God created the first humans, Adam and Eve, in His image, placing them in the Garden of Eden to live in unbroken fellowship with Him. But they chose to disobey God and rebel against His command. That was the first sin.
-          </p>
-          <p>
-            The moment Adam and Eve sinned, something tragic happened: their relationship with God was completely disconnected. Sin built an impassable wall between a holy God and sinful humanity.
+            To understand why Jesus laid aside His heavenly glory, we must return to the Garden of Eden. God created Adam and Eve in His image for unbroken fellowship. But they chose to disobey and rebel. <strong>That was the first sin.</strong> The moment they sinned, an impassable wall was built between a holy God and sinful humanity.
           </p>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
             <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-              <h3 class="font-bold text-slate-900 mb-2">The Sin That Carries Through Generations</h3>
+              <h3 class="font-bold text-slate-900 mb-2">Sin Passed Down Through Generations</h3>
               <ul class="list-disc list-inside space-y-2 text-sm">
-                <li>Original sin passed down through the bloodline to every generation.</li>
-                <li>Every human being—<strong>even as a newborn baby</strong>—is born with a sin nature inherited from Adam.</li>
-                <li>Because of this inherited sin, every person is born spiritually separated from God, carrying guilt before a holy Creator.</li>
+                <li>Original sin was transmitted through the bloodline of every subsequent generation.</li>
+                <li>Even a newborn baby is born with a sin nature inherited from Adam—you don't need to teach a child to lie or rebel.</li>
+                <li>Every person is born bearing guilt before a holy Creator, spiritually separated from God.</li>
               </ul>
             </div>
             <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-              <h3 class="font-bold text-slate-900 mb-2">Why God Requires a Blood Sacrifice</h3>
-              <p class="text-sm mb-2">God is absolute purity and holiness; He cannot fellowship with sin. His justice demands punishment:</p>
+              <h3 class="font-bold text-slate-900 mb-2">Why God Demands Blood Sacrifice</h3>
+              <p class="text-sm mb-2">God is absolute holiness and purity. His justice demands judgment ("life for life"):</p>
               <ul class="list-disc list-inside space-y-1 text-sm">
-                <li>Sin brings death; forgiveness requires blood.</li>
-                <li>Old Testament animal sacrifices were only temporary shadows pointing to Christ.</li>
-                <li>No human prophet could fix a broken bloodline or pay an eternal debt.</li>
+                <li>Sin brings death, and forgiveness requires the shedding of blood.</li>
+                <li>Old Testament animal sacrifices (like lambs and temple offerings) were temporary shadows pointing to Christ.</li>
+                <li>No human prophet could fix a broken bloodline or pay an eternal debt. The Son of God Himself had to shed His own blood.</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-
-       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
-    <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-3">
-      <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm shrink-0">3</span>
-      Why Did Jesus Have to Come?
-    </h2>
-
-    <div class="space-y-8 text-slate-700">
-      
-      <!-- 1. The Simple Problem -->
-      <div>
-        <h3 class="text-xl font-bold text-slate-900 mb-2">The Broken Bridge</h3>
-        <p class="leading-relaxed">
-          In the beginning, humans had a perfect friendship with God. But when sin entered the world through Adam and Eve, that friendship was broken. It was like a giant canyon opened up between us and God. We couldn't jump across it on our own.
-        </p>
-      </div>
-
-      <!-- 2. The Old Way (The Band-Aid) -->
-      <div class="bg-blue-50 p-5 rounded-xl border border-blue-100">
-        <h3 class="text-lg font-bold text-blue-900 mb-2">The "Old Way" of Forgiveness</h3>
-        <p class="text-sm mb-3">
-          Before Jesus, people used animal sacrifices (like lambs) to show they were sorry for their sins. A priest would offer the animal to God. 
-        </p>
-        <p class="text-sm font-medium">
-          But there was a problem: <span class="text-blue-800">An animal's life isn't equal to a human's life.</span> It was like putting a small band-aid on a deep wound. It covered the sin for a moment, but it didn't fix the heart.
-        </p>
-      </div>
-
-      <!-- 3. The Perfect Solution (Isaiah 53:5) -->
-      <div>
-        <h3 class="text-xl font-bold text-slate-900 mb-2">The Promised Hero</h3>
-        <p class="mb-4">
-          God loved us too much to leave us broken. 700 years before Jesus was born, God promised to send someone who would take our "stripes" (our punishment) so we wouldn't have to:
-        </p>
-        <div class="bg-red-50 border-l-4 border-red-500 p-4 mb-4">
-          <p class="italic text-red-900 font-medium">
-            "He was wounded for our mistakes, He was bruised for our sins... and by His stripes we are healed."
-          </p>
-          <p class="text-xs text-red-700 mt-1">— Isaiah 53:5</p>
-        </div>
-      </div>
-
-      <!-- 4. Why Satan Was Scared -->
-      <div class="bg-slate-900 text-white p-6 rounded-xl">
-        <h3 class="text-lg font-bold mb-2 text-red-400">A Birth That Shook the World</h3>
-        <p class="text-sm leading-relaxed opacity-90">
-          When Jesus was born, the enemy (Satan) was terrified. He knew Jesus was the only one with <strong>"Divine Blood"</strong>—pure, sinless life—that could pay the debt forever. 
-        </p>
-        <p class="text-sm mt-3 opacity-90">
-          Just like the enemy tried to kill baby <strong>Moses</strong> to keep Israel in slavery, he tried to use <strong>King Herod</strong> to kill baby Jesus. But God protected Him, because Jesus was born with a mission: <strong>To be the perfect sacrifice.</strong>
-        </p>
-      </div>
-
-      <!-- 5. The Gift -->
-      <div class="text-center pt-4">
-        <p class="text-lg font-semibold text-slate-900">
-          Jesus didn't just come to be a teacher. 
-        </p>
-        <p class="text-slate-600">
-          He came to be the Bridge. His blood was the only payment big enough to bring you back to Father God.
-        </p>
-      </div>
-
-    </div>
-  </section>
       <!-- Section 2: Jesus Is the Son of God -->
-  <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
-    <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-3">
-      <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm shrink-0">2</span>
-      Jesus Is the Son of God, Not Just a Prophet
-    </h2>
-    
-    <p class="text-slate-700 mb-8 text-lg leading-relaxed">
-      A prophet is a messenger who points people to God. Jesus did something no prophet ever dared: He spoke and acted with the authority of God Himself.
-    </p>
-
-    <div class="space-y-6">
-      <div 
-        v-for="(point, index) in divinityPoints" 
-        :key="index"
-        class="bg-red-50 p-6 rounded-xl border border-red-100 transition-hover hover:shadow-md"
-      >
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
-          <h3 class="font-bold text-red-900 text-lg">
-            {{ index + 1 }}. {{ point.title }}
-          </h3>
-          <span class="text-sm font-bold text-red-700 bg-red-100 px-3 py-1 rounded-full w-fit">
-            {{ point.reference }}
-          </span>
-        </div>
+      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
+        <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm shrink-0">2</span>
+          Jesus Is the Son of God, Not Just a Prophet
+        </h2>
         
-        <div class="italic text-slate-800 mb-4 border-l-4 border-red-200 pl-4 py-1 space-y-2">
-          <p v-for="(v, i) in point.verses" :key="i">"{{ v }}"</p>
-        </div>
-        
-        <p class="text-sm text-slate-700 leading-relaxed">
-          <span class="font-bold text-red-900 uppercase text-xs tracking-wider block mb-1">Explanation</span>
-          <span v-html="point.explanation"></span>
+        <p class="text-slate-700 mb-6 text-base leading-relaxed">
+          Because human blood is tainted by Adam's sin, no ordinary man or prophet could pay for another's sins. This is why Jesus came through a miraculous <strong>Virgin Birth</strong> (Matthew 1:20):
         </p>
-      </div>
-    </div>
-  </section>
 
-      <!-- Section 3: The Supreme Sacrifice -->
+        <div class="bg-red-50 p-5 rounded-xl border border-red-100 mb-8 space-y-2 text-sm text-slate-800">
+          <p>✨ <strong>Divine Blood:</strong> Because His Father was God, His blood was pure, sinless, and divine. Because His mother was human, He could represent us in the flesh.</p>
+          <p>✨ <strong>No Human Intercessors:</strong> <em>"For there is one God, and one mediator between God and men, the man Christ Jesus" (1 Timothy 2:5).</em> The Bible does not instruct believers to pray to deceased saints or Mary. Jesus alone is our living intercessor!</p>
+        </div>
+
+        <div class="space-y-6">
+          <div 
+            v-for="(point, index) in divinityPoints" 
+            :key="index"
+            class="bg-slate-50 p-6 rounded-xl border border-slate-200"
+          >
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
+              <h3 class="font-bold text-slate-900 text-lg">
+                {{ index + 1 }}. {{ point.title }}
+              </h3>
+              <span class="text-sm font-bold text-red-700 bg-red-100 px-3 py-1 rounded-full w-fit">
+                {{ point.reference }}
+              </span>
+            </div>
+            
+            <div class="italic text-slate-800 mb-4 border-l-4 border-red-500 pl-4 py-1 space-y-2">
+              <p v-for="(v, i) in point.verses" :key="i">"{{ v }}"</p>
+            </div>
+            
+            <p class="text-sm text-slate-700 leading-relaxed">
+              <span class="font-bold text-slate-900 uppercase text-xs tracking-wider block mb-1">Explanation</span>
+              <span v-html="point.explanation"></span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: What Jesus Did & The Loving Character of God -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">3</span>
-          The Supreme Sacrifice on the Cross (Divine Blood)
+          The Two Main Things Jesus Did (An Amazing, Caring God)
         </h2>
         <div class="space-y-4 text-slate-700 leading-relaxed">
           <p>
-            Because human blood is tainted by the sin of Adam, no ordinary man, religious leader, or prophet could ever offer a blood sacrifice pure enough to pay for another person's sins. <strong>This is why Jesus had to come through a virgin birth.</strong>
+            How is Jesus different from other religious figures? Jesus is a loving, caring God! When He walked on earth, He healed the sick, raised the dead, and commanded evil spirits to leave. He cared deeply for whoever believed in Him.
           </p>
-          <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-2">
-            <p class="text-sm">✨ <strong>The Virgin Birth & Divine Blood:</strong> Conceived by the power of the Holy Spirit (Matthew 1:20).</p>
-            <ul class="list-disc list-inside text-sm space-y-1 pl-2">
-              <li>Because His Father was God, His blood was pure, sinless, and divine.</li>
-              <li>Because His mother was human, He could truly represent us in the flesh.</li>
-              <li><strong>Only Jesus holds the divine authority to wash away sin</strong> and fully satisfy the justice of God the Father.</li>
-            </ul>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+            <div class="bg-red-50 p-5 rounded-xl border border-red-100">
+              <h3 class="font-bold text-red-900 mb-2">1. Salvation of the Soul</h3>
+              <p class="text-sm">
+                Jesus died on the cross as a sacrifice for our sins, bridging the giant gap between humanity and the Father. He resurrected in 3 days, proving His victory over death!
+              </p>
+            </div>
+            <div class="bg-red-50 p-5 rounded-xl border border-red-100">
+              <h3 class="font-bold text-red-900 mb-2">2. The Gift of the Holy Spirit & Power</h3>
+              <p class="text-sm">
+                Jesus had to leave and go to heaven so that God could send the Holy Spirit in Jesus' name (Luke 3:16). He didn't leave us empty! The Holy Spirit is the Spirit of Jesus Christ helping, comforting, and guiding us.
+              </p>
+            </div>
           </div>
-          <blockquote class="border-l-4 border-slate-900 pl-4 py-2 italic text-slate-800 bg-slate-50 rounded-r-lg">
-            "But He was wounded for our transgressions, He was bruised for our iniquities; The chastisement for our peace was upon Him, and by His stripes we are healed." — <strong>Isaiah 53:5</strong>
+
+          <blockquote class="border-l-4 border-red-600 pl-4 py-2 italic text-slate-800 bg-red-50/50 rounded-r-lg">
+            "What an amazing God! He suffered and died on the cross for us, sending His Holy Spirit to guide us in the right direction and teach us how to communicate with the Father."
           </blockquote>
         </div>
       </section>
 
-      <!-- Section 4: Resurrection & Holy Spirit -->
+      <!-- Section 4: The Holy Spirit & Your Body's Temple -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">4</span>
-          His Victorious Resurrection & The Gift of the Holy Spirit
+          The Holy Spirit: God Inside Your Body's Temple
         </h2>
         <div class="space-y-4 text-slate-700 leading-relaxed">
           <p>
-            Death could not hold Him. Three days after His crucifixion, Jesus rose physically from the dead! Today, Jesus Christ is seated at the right hand of God the Father in heaven, interceding for us.
+            The Holy Spirit is for <em>after</em> you become a Christian. When you accept Christ, <strong>inside your body is a temple</strong>, and this temple needs a daily relationship with the Holy Spirit to connect with the Father in Jesus' Name!
           </p>
           <p>
-            Before He ascended, He promised the Comforter. The <strong>Holy Spirit</strong> remains active on earth today, living inside every true believer. We are strongly encouraged to seek and receive the <strong>baptism of the Holy Spirit</strong>, who fills us with spiritual power and seals us for eternity.
+            Our God is a loving and caring God. Not only do those who believe in Him go to heaven after death, but while we are living, His Spirit is right inside us—helping, comforting, and guiding us to the right direction.
           </p>
         </div>
       </section>
@@ -261,12 +221,12 @@ const divinityPoints = [
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-8">
         <div class="flex items-center gap-3">
           <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">5</span>
-          <h2 class="text-2xl font-bold text-slate-900">Your Eternal Choice: Heaven, Hell, and the Judgment</h2>
+          <h2 class="text-2xl font-bold text-slate-900">Your Eternal Choice: Heaven, Hell, and Judgment</h2>
         </div>
 
         <div class="space-y-4 text-slate-700 leading-relaxed">
           <p>
-            Many people mistakenly believe that when a person dies, everything simply stops and ceases to exist. However, God’s Word clearly reveals that physical death is only a doorway to eternity, followed by a definite judgment.
+            Because physical death is a doorway to eternity followed by judgment, we must be ready. 
           </p>
 
           <div class="bg-slate-900 text-white rounded-xl p-6 text-center shadow-sm">
@@ -275,10 +235,6 @@ const divinityPoints = [
             </p>
             <span class="text-xs font-bold tracking-widest text-red-400 uppercase">— Hebrews 9:27</span>
           </div>
-
-          <p class="text-slate-700">
-            The Bible explicitly teaches that eternity is divided into two destinations: <strong class="text-slate-900">Heaven</strong> for those who are saved through faith in Jesus Christ, and <strong class="text-slate-900">Hell</strong> for those who reject Him.
-          </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -287,9 +243,9 @@ const divinityPoints = [
             <div>
               <div class="flex items-center gap-2 mb-3">
                 <span class="text-xl">⚠️</span>
-                <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">What the Bible Says About Hell</h3>
+                <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">Without Christ (Judgment)</h3>
               </div>
-              <p class="text-red-600 font-bold text-xs mb-4 uppercase tracking-wider">Eternal Separation & Judgment</p>
+              <p class="text-red-600 font-bold text-xs mb-4 uppercase tracking-wider">Eternal Separation</p>
               
               <div class="space-y-3 text-slate-700 text-sm">
                 <blockquote class="border-l-2 border-red-500 pl-3 py-1 italic">
@@ -300,15 +256,8 @@ const divinityPoints = [
                   "And anyone not found written in the Book of Life was cast into the lake of fire." 
                   <span class="block not-italic font-bold text-slate-900 mt-1">— Revelation 20:15</span>
                 </blockquote>
-                <blockquote class="border-l-2 border-red-500 pl-3 py-1 italic">
-                  "...to go to hell, into the fire that shall never be quenched." 
-                  <span class="block not-italic font-bold text-slate-900 mt-1">— Mark 9:43</span>
-                </blockquote>
               </div>
             </div>
-            <p class="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-500 italic">
-              Jesus Himself warned clearly about the reality of eternal punishment.
-            </p>
           </div>
 
           <!-- Heaven Column -->
@@ -316,49 +265,36 @@ const divinityPoints = [
             <div>
               <div class="flex items-center gap-2 mb-3">
                 <span class="text-xl">✨</span>
-                <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">What the Bible Says About Heaven</h3>
+                <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">In Jesus Christ (Heaven)</h3>
               </div>
               <p class="text-emerald-600 font-bold text-xs mb-4 uppercase tracking-wider">Eternal Life with God</p>
               
               <div class="space-y-3 text-slate-700 text-sm">
                 <blockquote class="border-l-2 border-emerald-500 pl-3 py-1 italic">
-                  "In My Father’s house are many mansions... I go to prepare a place for you... that where I am, there you may be also." 
+                  "In My Father’s house are many mansions... I go to prepare a place for you..." 
                   <span class="block not-italic font-bold text-slate-900 mt-1">— John 14:2-3</span>
                 </blockquote>
                 <blockquote class="border-l-2 border-emerald-500 pl-3 py-1 italic">
-                  "And God will wipe away every tear from their eyes; there shall be no more death, nor sorrow, nor crying..." 
+                  "And God will wipe away every tear from their eyes; there shall be no more death..." 
                   <span class="block not-italic font-bold text-slate-900 mt-1">— Revelation 21:4</span>
                 </blockquote>
               </div>
             </div>
-            <p class="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-500 italic">
-              God promises eternal glory and fellowship to those who surrender to Jesus.
-            </p>
           </div>
         </div>
 
         <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200 text-center space-y-4">
           <h3 class="text-lg font-bold uppercase tracking-wide text-slate-900">
-            The Only Way to Escape Judgment
+            The Only Way to Salvation
           </h3>
-          <p class="text-slate-600 text-sm max-w-xl mx-auto">
-            Salvation and eternal life in heaven are found exclusively in Jesus Christ. There is no other path:
-          </p>
-
           <div class="space-y-3 max-w-xl mx-auto text-left bg-white p-5 rounded-xl border border-slate-200 text-sm">
             <p class="text-slate-800 italic">
-              "I am the way, the truth, and the life. No one comes to the Father except through Me." 
-              <span class="block not-italic font-bold text-red-600 mt-1">— John 14:6</span>
-            </p>
-            <hr class="border-slate-100">
-            <p class="text-slate-800 italic">
-              "Nor is there salvation in any other, for there is no other name under heaven given among men by which we must be saved." 
+              "Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved." 
               <span class="block not-italic font-bold text-red-600 mt-1">— Acts 4:12</span>
             </p>
           </div>
-
           <p class="text-slate-900 font-bold text-sm sm:text-base pt-2">
-            Because death is certain and judgment follows, <span class="text-red-600">today is the day of salvation.</span> Trust in Jesus Christ alone before it is too late.
+            Trust in Jesus Christ alone today!
           </p>
         </div>
       </section>
@@ -368,15 +304,14 @@ const divinityPoints = [
         <SalvationSteps />
       </section>
 
-     
+      <!-- Walking With Jesus Component -->
       <section>
-      <WalkingWithJesus />
+        <WalkingWithJesus />
       </section>
-      </div>
-   </div>
+
+    </div>
+  </div>
 </template>
-
-
 
 <style scoped>
 .transition-hover {

@@ -49,7 +49,7 @@
                 title="Click to join the team"
               >
                 <img 
-                  src="/src/assets/images/contact.png" 
+                  src="/src/assets/images/jesus-army.png" 
                   alt="Contact Team" 
                   class="w-16 h-16 object-contain rounded-md"
                 />

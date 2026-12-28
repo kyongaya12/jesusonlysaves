@@ -1,3 +1,4 @@
+.vue
 <script setup>
 import { ref, reactive } from 'vue';
 
@@ -30,16 +31,18 @@ const closeAllDropdowns = () => {
   <nav class="w-full bg-white border-b border-gray-200 shadow-sm sticky top-0 z-[100]">
     <div class="container mx-auto px-4 py-4 flex justify-between items-center">
       
-      <!-- Left Side Logo -->
-      <router-link to="/" class="flex flex-col">
-        <div class="flex flex-col items-center justify-center">
-          <span class="text-red-600 font-black text-2xl leading-none tracking-tighter">
-            JESUS ONLY SAVES
-          </span>
-          <span class="text-slate-500 font-bold text-[10px] tracking-[0.3em] leading-none uppercase mt-1">
-            Proclamation Missionary Team
-          </span>
-        </div>
+      <!-- Left Side Logo & Branding -->
+      <router-link to="/" class="flex items-center space-x-3 group">
+  <img src="/src/assets/images/jesus-army.png" alt="Jesus Army" class="w-10 h-10 rounded-full object-cover shadow-md border-4 border-black-600 p-0.5" />
+      <!-- Text Branding -->
+  <div class="flex flex-col items-center justify-center h-12">
+    <span class="text-red-600 font-black text-xl lg:text-2xl leading-none tracking-tighter">
+      JESUS ONLY SAVES
+    </span>
+    <span class="text-slate-500 font-bold text-[10px] tracking-[0.2em] leading-none uppercase mt-1 text-center">
+      TalithaKoum Mission Church
+    </span>
+  </div>
       </router-link>
 
       <!-- Desktop Menu -->
