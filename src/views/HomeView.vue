@@ -20,7 +20,7 @@ const photos = [
   <div class="min-h-screen bg-white text-slate-900 flex flex-col font-sans overflow-x-hidden">
   
     <!-- HERO (Full Width) -->
-    <header class="relative h-[380px] md:h-[550px] w-full bg-slate-900 overflow-hidden">
+    <header class="relative h-[480px] md:h-[580px] w-full bg-slate-900 overflow-hidden">
       <!-- Mobile Image -->
       <img 
         src="/src/assets/images/jesus-proclamation-mobile.png" 
@@ -34,7 +34,7 @@ const photos = [
         class="hidden md:block w-full h-full object-cover object-[center_75%] opacity-40" 
       />
       <!-- Overlay Content -->
-      <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-6 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-slate-950/40">
+      <!-- <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-6 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-slate-950/40">
         <h1 class="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter italic">
           Manhattan Proclamation
         </h1>
@@ -42,7 +42,7 @@ const photos = [
         <p class="text-white font-bold uppercase tracking-[0.4em] text-xs sm:text-base md:text-lg">
           Jesus is the Only Way to Salvation
         </p>
-      </div>
+      </div> -->
     </header>
 
     <!-- MAIN WRAPPER WITH UNIFORM PADDING -->
@@ -111,24 +111,25 @@ const photos = [
           </h2>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-          <div class="flex justify-center">
-            <img 
-              src="/src/assets/images/leader.png" 
-              alt="Rev. Paul Kim" 
-              class="w-full max-w-md h-[450px] object-cover rounded-2xl border-4 border-slate-200 shadow-lg"
-            />
-          </div>
+    <div class="flex flex-col items-center w-full space-y-8">
+  <div class="w-full flex justify-center">
+    <img 
+      src="/src/assets/images/leader.png" 
+      alt="Rev. Paul Kim" 
+      class="w-full h-auto object-contain rounded-2xl border-4 border-slate-200 shadow-lg"
+    />
+  </div>
 
-          <div class="text-slate-700 text-base sm:text-lg leading-relaxed space-y-4 pt-2">
-            <p>
-              This global mission unites believers in confessing Jesus Christ as Lord. At its heart is the lifelong ministry of Rev. Paul Kim, who has dedicated over 50 years to street evangelism.
-            </p>
-            <p>
-              Beginning his journey at 19 in South Korea, Rev. Kim spent years planting seeds of faith across Asia before moving to the United States. After a decade of faithful service in Elmhurst, he received a clear calling to bring the Gospel to the heart of Manhattan. For over 25 years, he has remained steadfast in this public witness. Today, his burden for the lost has expanded into a national effort spanning all 50 states.
-            </p>
-          </div>
-        </div>
+  <div class="text-slate-700 text-base sm:text-lg leading-relaxed space-y-4 w-full">
+    <p>
+      This global mission unites believers in confessing Jesus Christ as Lord. At its heart is the lifelong ministry of Rev. Paul Kim, who has dedicated over 50 years to street evangelism.
+    </p>
+    <p>
+      Beginning his journey at 19 in South Korea, Rev. Kim spent years planting seeds of faith across Asia before moving to the United States. After a decade of faithful service in Elmhurst, he received a clear calling to bring the Gospel to the heart of Manhattan. For over 25 years, he has remained steadfast in this public witness. Today, his burden for the lost has expanded into a national effort spanning all 50 states.
+    </p>
+  </div>
+</div>
+
       </section>
 
       <!-- THE BLOOD COVENANT SECTION -->
@@ -179,6 +180,9 @@ const photos = [
                  America holds a unique responsibility in the global spread of the Gospel. If we allow the enemy to occupy our territories, the global impact will be devastating.
                </p>
             </div>
+             <div class="group relative overflow-hidden rounded-[2rem] bg-slate-100 aspect-video flex items-center justify-center border-2 border-slate-200">
+              <img src="/src/assets/images/jesus-marching.png" class="absolute inset-0 w-full h-full object-cover" alt="NYC Gateway" />
+            </div>
           </div>
 
           <!-- RIGHT COLUMN -->
@@ -190,16 +194,16 @@ const photos = [
               </p>
             </div>
 
-            <div class="group relative overflow-hidden rounded-[2rem] bg-slate-100 aspect-video flex items-center justify-center border-2 border-slate-200">
-              <img src="/src/assets/images/jesus-marching.png" class="absolute inset-0 w-full h-full object-cover" alt="NYC Gateway" />
-            </div>
+           
 
-            <div class="bg-blue-900 text-white py-12 px-8 my-8 text-center rounded-[2.5rem] shadow-xl shadow-blue-200">
-              <p class="text-xl md:text-2xl italic leading-relaxed font-serif mb-6">
-                "For the Lord will pass through to smite the Egyptians; and when he seeth the blood upon the lintel... the Lord will pass over the door, and will not suffer the destroyer to come in."
-              </p>
-              <p class="font-black text-blue-300 tracking-[0.3em] uppercase text-xs">— Exodus 12:23</p>
-            </div>
+           <div class="relative w-full h-150"> <!-- Add relative and height to the container -->
+  <img 
+    src="/src/assets/images/door-post-lamb-blood.png" 
+    class="absolute inset-0 w-full h-full object-cover" 
+    alt="NYC Gateway" 
+  />
+</div>
+            
 
             <div class="space-y-6">
               <h3 class="text-2xl font-bold text-blue-900">Purification & The Great Awakening</h3>
@@ -304,6 +308,13 @@ const photos = [
         </div>       
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="w-full">
+            <img src="/src/assets/images/pray-for-people.jpg" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+          </div>
+          <div class="w-full">
+            <img src="/src/assets/images/street-minister.jpg" alt="Mission 6" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+          </div>
+          
           <div class="w-full">
             <img src="/src/assets/images/jesus1.jpg" alt="Mission 1" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
