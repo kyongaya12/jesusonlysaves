@@ -18,8 +18,7 @@ const photos = [
 
 <template>
   <div class="min-h-screen bg-white text-slate-900 flex flex-col font-sans overflow-x-hidden">
-  
-    <!-- HERO (Full Width) -->
+   <!-- HERO (Full Width) -->
     <header class="relative h-[480px] md:h-[580px] w-full bg-slate-900 overflow-hidden">
       <!-- Mobile Image -->
       <img 
