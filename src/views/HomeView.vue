@@ -195,11 +195,10 @@ const photos = [
             </div>
 
            
-
-           <div class="relative w-full h-150"> <!-- Add relative and height to the container -->
+<div class="relative w-full aspect-[4/4] sm:aspect-[1/1] bg-black">
   <img 
     src="/src/assets/images/door-post-lamb-blood.png" 
-    class="absolute inset-0 w-full h-full object-cover" 
+    class="absolute inset-0 w-full h-full object-contain object-center" 
     alt="NYC Gateway" 
   />
 </div>
