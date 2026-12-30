@@ -226,7 +226,7 @@ const photos = [
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">      
-          <a href="evangelism/new-york" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
+          <a href="/evangelism/new-york" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
             <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
               🗽
             </div>
@@ -241,7 +241,7 @@ const photos = [
             </p>
           </a>
 
-          <a href="evangelism/usa" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
+          <a href="/evangelism/usa" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
             <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
               🚐
             </div>
@@ -256,7 +256,7 @@ const photos = [
             </p>
           </a>
 
-          <a href="ministries/homeless-outreach" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
+          <a href="/homeless-outreach" class="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-md hover:border-red-200 group">
             <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-sm group-hover:scale-110 transition-transform">
               🤝
             </div>

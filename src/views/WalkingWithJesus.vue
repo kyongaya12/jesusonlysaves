@@ -1,4 +1,4 @@
-<template> 
+<template>
 <div class="w-full bg-white space-y-8 pb-12">
 <section>
   <!-- 1. FULL WIDTH HERO BANNER (Place this right at the top of template) -->
@@ -33,12 +33,13 @@
 <div class="grid grid-cols-1 mt-16 md:grid-cols-2 gap-6 w-full">
   
   <!-- Card 1: Read God's Word Daily -->
-  <div class="bg-white p-6 md:p-8 rounded-2xl  shadow-sm border border-slate-100 flex items-start gap-4 md:gap-6">
-    <img 
-      src="@/assets/images/bible-open-icon.png" 
-      alt="Bible Icon" 
-      class="w-[100px] h-[100px] object-contain flex-shrink-0" 
-    />
+  <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-4 md:gap-6">
+    <!-- Icon: Open Book -->
+    <div class="w-14 h-14 md:w-16 md:h-16 bg-red-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-red-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+      </svg>
+    </div>
     <div class="space-y-2">
       <h3 class="text-xl md:text-2xl font-bold text-slate-900">Read God's Word Daily</h3>
       <p class="text-base md:text-lg text-slate-800 leading-relaxed">
@@ -49,11 +50,12 @@
 
   <!-- Card 2: Pray to the Father in Jesus' Name -->
   <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-4 md:gap-6">
-    <img 
-      src="@/assets/images/lift-up-hand-pray-icon.png" 
-      alt="Prayer Icon" 
-      class="w-[100px] h-[100px] object-contain flex-shrink-0" 
-    />
+    <!-- Icon: Praying Hands -->
+    <div class="w-14 h-14 md:w-16 md:h-16 bg-red-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-red-700" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 2c.5 0 1 .3 1.2.8l1.3 3.2c.3.8.5 1.7.5 2.5v3l2.5 4.5c.3.6.5 1.3.5 2V20a1 1 0 0 1-1 1h-3.2a1 1 0 0 1-.9-.6L12 18l-1.9 2.4a1 1 0 0 1-.9.6H6a1 1 0 0 1-1-1v-2c0-.7.2-1.4.5-2L8 11.5v-3c0-.8.2-1.7.5-2.5l1.3-3.2C10 2.3 10.5 2 11 2h1z"/>
+      </svg>
+    </div>
     <div class="space-y-2">
       <h3 class="text-xl md:text-2xl font-bold text-slate-900">Pray to the Father in Jesus' Name</h3>
       <p class="text-base md:text-lg text-slate-800 leading-relaxed">
@@ -63,9 +65,7 @@
   </div>
 
 </div>
-
-
-       
+      
       </section>
 
 
@@ -138,6 +138,26 @@
             The disciples obeyed and stayed together in prayer. Then, the Day of Pentecost arrived, and the Holy Spirit came down with power!
           </p>
 
+          <!-- Acts 2:4 Scripture Card -->
+          <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
+            <p class="text-slate-800 italic text-sm sm:text-base">
+              "All of them were filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them."
+            </p>
+            <p class="text-red-700 font-bold text-sm">— Acts 2:4</p>
+          </div>
+
+          <!-- Invitation Teaching -->
+          <p>
+            The Holy Spirit does not force His way in — <strong>you must recognize Him and invite Him to live inside your body</strong>, for your body is the temple of the Holy Spirit (1 Corinthians 6:19).
+          </p>
+
+          <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
+            <p class="text-slate-800 text-sm sm:text-base">
+              Just as unconfessed sin unknowingly opens the door to darkness inside the body, the Holy Spirit must be <strong>recognized and invited</strong> — welcomed to dwell within you.
+            </p>
+            <p class="text-red-700 font-bold text-sm">— 1 Corinthians 6:19 · Ephesians 5:18</p>
+          </div>
+
           <!-- Key Roles Grid -->
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
             <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
@@ -163,7 +183,87 @@
               In our own human strength, overcoming sin is impossible. But with the Holy Spirit walking with us and living inside us, we are given the grace and power to conquer temptation and live holy lives that honor God.
             </p>
           </div>
-        </div>
+
+          <!-- ============================================= -->
+          <!-- Types of Speaking in Tongues                  -->
+          <!-- ============================================= -->
+          <div class="pt-4 space-y-4">
+                  <!-- ============================================= -->
+<!-- Two Types of Speaking in Tongues              -->
+<!-- ============================================= -->
+<div class="pt-4 space-y-4">
+  <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight text-center">
+    Two Types of Speaking in Tongues
+  </h3>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <!-- Type 1: KNOWN Language -->
+    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+      <h4 class="font-bold text-slate-900 mb-1 text-sm">1. Known Language 🌍</h4>
+      <p class="text-xs text-slate-600">
+        Real, known earthly languages from other countries — like Parthian, Mede, Egyptian, or Arabic — spoken publicly without ever having studied them. At Pentecost, visitors from many nations were amazed because <strong class="text-slate-800">each one heard the gospel in his own native language</strong> and understood it naturally (Acts 2:5–11). "Tongues are a sign not for believers but for unbelievers." (1 Cor 14:22)
+      </p>
+    </div>
+
+    <!-- Type 2: UNKNOWN Language — EMPHASIZED -->
+    <div class="bg-red-700 p-5 rounded-xl shadow-md">
+      <h4 class="font-bold text-white mb-1 text-sm">2. Unknown Language ★</h4>
+      <p class="text-xs text-red-100">
+        Unknown tongues — spoken not to men, but to God. No one understands this language; it is a heavenly prayer language between you and the Holy Spirit. This is the prayer language that <strong class="text-white">builds up your faith</strong> and strengthens your spirit. (1 Cor 14:2, 1 Cor 14:4, Jude 1:20)
+      </p>
+    </div>
+  </div>
+
+  <!-- 1 Cor 14:2 Scripture Card -->
+  <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
+    <p class="text-slate-800 italic text-sm sm:text-base">
+      "For anyone who speaks in a tongue does not speak to men but to God, since no one understands him; he utters mysteries in the Spirit."
+    </p>
+    <p class="text-red-700 font-bold text-sm">— 1 Corinthians 14:2</p>
+  </div>
+
+  <!-- 1 Cor 14:4 / Jude 1:20 Scripture Card -->
+  <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
+    <p class="text-slate-800 italic text-sm sm:text-base">
+      "The one who speaks in a tongue builds up himself... But you, beloved, building yourselves up in your most holy faith and praying in the Holy Spirit."
+    </p>
+    <p class="text-red-700 font-bold text-sm">— 1 Corinthians 14:4 · Jude 1:20</p>
+  </div>
+</div>
+</div>
+
+
+       
+        <!-- ============================================= -->
+<!-- Benefit: Refreshing Your Soul                 -->
+<!-- ============================================= -->
+<div class="pt-4 space-y-4">
+  <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight text-center">
+    The Benefit: Refreshing for Your Soul 🌊
+  </h3>
+
+  <p class="text-slate-700 text-sm sm:text-base">
+    Praying in tongues is not only for building up your faith — it brings <strong>rest and refreshment</strong> to your weary soul. When you pray in the Spirit, the burden lifts, your heart finds peace, and your spirit is renewed.
+  </p>
+
+  <!-- Isaiah 28:11-12 Scripture Card -->
+  <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
+    <p class="text-slate-800 italic text-sm sm:text-base">
+      "Very well then, with foreign lips and strange tongues God will speak to this people... 'This is the resting place, let the weary rest; this is the place of repose.'"
+    </p>
+    <p class="text-red-700 font-bold text-sm">— Isaiah 28:11–12</p>
+  </div>
+
+  <!-- Supporting Verses Card -->
+  <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
+    <p class="text-slate-800 italic text-sm sm:text-base">
+      "The Spirit helps us in our weakness. We do not know what we ought to pray for, but the Spirit himself intercedes for us through wordless groans."
+    </p>
+    <p class="text-red-700 font-bold text-sm">— Romans 8:26</p>
+  </div>
+</div>
+</div>
+
       </section>
 
       <!-- Section 7: Spiritual Growth & Kingdom Work (Added to Complete Content) -->
