@@ -33,7 +33,7 @@ const closeAllDropdowns = () => {
       
       <!-- Left Side Logo & Branding -->
       <router-link to="/" class="flex items-center space-x-3 group">
-  <img src="/src/assets/images/jesus-army.png" alt="Jesus Army" class="w-15 h-15  object-cover " />
+  <img src="/src/assets/images/jesus-army.png" alt="Jesus Army" class="w-12 h-12  object-cover " />
       <!-- Text Branding -->
   <div class="flex flex-col items-center justify-center h-12">
     <span class="text-red-600 font-black text-xl lg:text-2xl leading-none tracking-tighter">

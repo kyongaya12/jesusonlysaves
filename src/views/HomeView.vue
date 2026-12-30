@@ -19,30 +19,20 @@ const photos = [
 <template>
   <div class="min-h-screen bg-white text-slate-900 flex flex-col font-sans overflow-x-hidden">
    <!-- HERO (Full Width) -->
-    <header class="relative h-[480px] md:h-[580px] w-full bg-slate-900 overflow-hidden">
-      <!-- Mobile Image -->
-      <img 
-        src="/src/assets/images/jesus-proclamation-mobile.png" 
-        alt="Manhattan Proclamation Mobile" 
-        class="block md:hidden w-full h-full object-cover object-center opacity-40" 
-      />
-      <!-- Desktop Image -->
-      <img 
-        src="/src/assets/images/jesus-proclamation.png" 
-        alt="Manhattan Proclamation Desktop" 
-        class="hidden md:block w-full h-full object-cover object-[center_75%] opacity-40" 
-      />
-      <!-- Overlay Content -->
-      <!-- <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-6 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-slate-950/40">
-        <h1 class="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter italic">
-          Manhattan Proclamation
-        </h1>
-        <div class="h-2 w-28 bg-red-600 my-4 mx-auto"></div>
-        <p class="text-white font-bold uppercase tracking-[0.4em] text-xs sm:text-base md:text-lg">
-          Jesus is the Only Way to Salvation
-        </p>
-      </div> -->
-    </header>
+   <header class="relative w-full min-h-[300px] bg-slate-900 overflow-hidden">
+  <!-- Mobile Image -->
+  <img 
+    src="/src/assets/images/jesus-only-saves-banner.png" 
+    alt="Manhattan Proclamation Mobile" 
+    class="block md:hidden w-full h-full object-cover object-center" 
+  />
+  <!-- Desktop Image (full size) -->
+  <img 
+    src="/src/assets/images/jesus-only-saves-banner.png" 
+    alt="Manhattan Proclamation Desktop" 
+    class="hidden md:block w-full h-full object-cover object-center" 
+  />
+</header>
 
     <!-- MAIN WRAPPER WITH UNIFORM PADDING -->
     <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 flex-grow my-12"> 
