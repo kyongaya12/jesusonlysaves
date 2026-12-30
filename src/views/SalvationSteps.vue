@@ -177,6 +177,6 @@ const steps = [
 
 <style>
 .congrats-section {
-  background-image: url('/src/assets/images/congraguation-you- are a-christian.png');
+  background-image: url('/src/assets/images/congraguation-you-are a-christian.png');
 }
 </style>
