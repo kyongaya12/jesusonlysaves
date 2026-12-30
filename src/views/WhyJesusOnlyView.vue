@@ -181,7 +181,7 @@ const divinityPoints = [
               <h3 class="text-2xl md:text-3xl font-bold text-red-900">Cain and Abel — Only Blood Was Accepted</h3>
             </div>
             <p class="text-lg md:text-xl text-slate-800 leading-relaxed">
-              Both brothers brought offerings, but only Abel's blood sacrifice was accepted by God — Cain's offering of fruits was rejected. Without the shedding of blood, there is no forgiveness of sin. "By faith Abel brought a better offering... and by faith he still speaks." (Hebrews 11:4)
+              Both brothers brought offerings, but only Abel's blood sacrifice was accepted by God — Cain's offering of grain was rejected. Without the shedding of blood, there is no forgiveness of sin. "By faith Abel brought a better offering... and by faith he still speaks." (Hebrews 11:4)
             </p>
           </div>
           <div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-md bg-red-50 flex items-center justify-center order-1 md:order-2">
@@ -327,36 +327,39 @@ const divinityPoints = [
       </section>
 
       <!-- Section 3: What Jesus Did & The Loving Character of God -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
-        <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
-          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">3</span>
-          The Two Main Things Jesus Did (An Amazing, Caring God)
-        </h2>
-        <div class="space-y-4 text-slate-700 leading-relaxed">
-          <p>
-            How is Jesus different from other religious figures? Jesus is a loving, caring God! When He walked on earth, He healed the sick, raised the dead, and commanded evil spirits to leave. He cared deeply for whoever believed in Him.
-          </p>
+     <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-6">
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
-            <div class="bg-red-50 p-5 rounded-xl border border-red-100">
-              <h3 class="font-bold text-red-900 mb-2">1. Salvation of the Soul</h3>
-              <p class="text-sm">
-                Jesus died on the cross as a sacrifice for our sins, bridging the giant gap between humanity and the Father. He resurrected in 3 days, proving His victory over death!
-              </p>
-            </div>
-            <div class="bg-red-50 p-5 rounded-xl border border-red-100">
-              <h3 class="font-bold text-red-900 mb-2">2. The Gift of the Holy Spirit &amp; Power</h3>
-              <p class="text-sm">
-                Jesus had to leave and go to heaven so that God could send the Holy Spirit in Jesus' name (Luke 3:16). He didn't leave us empty! The Holy Spirit is the Spirit of Jesus Christ helping, comforting, and guiding us.
-              </p>
-            </div>
-          </div>
+  <!-- Card 1: Salvation of the Soul -->
+  <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+    <img
+      src="/src/assets/images/Salvation of the Soul.png"
+      alt="The gap between humanity and God bridged by the cross"
+      class="w-full h-auto object-contain"
+    />
+    <div class="p-5">
+      <h3 class="font-bold text-red-900 mb-2">1. Salvation of the Soul</h3>
+      <p class="text-sm text-gray-700">
+        Jesus died on the cross as a sacrifice for our sins, bridging the giant gap between humanity and the Father. He resurrected in 3 days, proving His victory over death!
+      </p>
+    </div>
+  </div>
 
-          <blockquote class="border-l-4 border-red-600 pl-4 py-2 italic text-slate-800 bg-red-50/50 rounded-r-lg">
-            "What an amazing God! He suffered and died on the cross for us, sending His Holy Spirit to guide us in the right direction and teach us how to communicate with the Father."
-          </blockquote>
-        </div>
-      </section>
+  <!-- Card 2: The Gift of the Holy Spirit & Power -->
+  <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+    <img
+      src="/src/assets/images/The Gift of the Holy Spirit & Power.png"
+      alt="The Holy Spirit helping, comforting, and guiding us"
+      class="w-full h-auto object-contain"
+    />
+    <div class="p-5">
+      <h3 class="font-bold text-red-900 mb-2">2. The Gift of the Holy Spirit &amp; Power</h3>
+      <p class="text-sm text-gray-700">
+        Jesus had to leave and go to heaven so that God could send the Holy Spirit in Jesus' name (Luke 3:16). He didn't leave us empty! The Holy Spirit is the Spirit of Jesus Christ helping, comforting, and guiding us.
+      </p>
+    </div>
+  </div>
+
+</div>
 
       <!-- Section 4: The Holy Spirit & Your Body's Temple -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
