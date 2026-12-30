@@ -19,21 +19,20 @@ const photos = [
 <template>
   <div class="min-h-screen bg-white text-slate-900 flex flex-col font-sans overflow-x-hidden">
    <!-- HERO (Full Width) -->
-   <header class="relative w-full min-h-[300px] bg-slate-900 overflow-hidden">
+ <header class="relative w-full h-[300px] md:h-auto bg-slate-900 overflow-hidden">
   <!-- Mobile Image -->
   <img 
-    src="/src/assets/images/jesus-only-saves-banner.png" 
+    src="/src/assets/images/jesus-only-saves-mobile.png" 
     alt="Manhattan Proclamation Mobile" 
-    class="block md:hidden w-full h-full object-cover object-center" 
+    class="absolute inset-0 h-full w-full object-cover object-top md:hidden" 
   />
-  <!-- Desktop Image (full size) -->
+  <!-- Desktop Image (in normal flow, defines height) -->
   <img 
     src="/src/assets/images/jesus-only-saves-banner.png" 
     alt="Manhattan Proclamation Desktop" 
-    class="hidden md:block w-full h-full object-cover object-center" 
+    class="hidden md:block w-full h-auto" 
   />
 </header>
-
     <!-- MAIN WRAPPER WITH UNIFORM PADDING -->
     <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 flex-grow my-12"> 
       
