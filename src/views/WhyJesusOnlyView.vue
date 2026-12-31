@@ -67,30 +67,105 @@ const divinityPoints = [
         </div>
       </header>
 
-      <!-- Section: The Soul, Heaven's Protocol, and Where the Soul Goes -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
-        <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
-          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">💡</span>
-          Have You Ever Realized Your Body Has a Soul?
-        </h2>
-        <div class="space-y-4 text-slate-700 leading-relaxed">
-          <p>
-            Do you ever hear about someone on a hospital bed realizing their soul is hovering above the room, looking down, and then coming back into their body? That experience reveals a deep reality: <strong>our physical body houses a living soul!</strong>
-          </p>
-          <p>
-            So when people die, where does the soul go? Who created us? Is there a judgment after death? Who is controlling things after we die?
-          </p>
-          <div class="bg-slate-900 text-white p-5 rounded-xl my-4">
-            <p class="italic font-medium text-red-200">
-              "The Bible says that God is our Creator, and after death, we will face judgment."
-            </p>
-            <span class="text-xs text-red-400 uppercase tracking-widest mt-1 block">— Hebrews 9:27</span>
+      <!-- ===== SECTION: The Reality of the Soul ===== -->
+      <section class="py-16 px-4 bg-gradient-to-b from-white to-slate-50 sm:rounded-2xl">
+        <div class="max-w-6xl mx-auto">
+
+          <!-- Section Heading -->
+          <div class="text-center mb-10">
+            <p class="text-red-600 font-semibold tracking-wide uppercase text-sm mb-2">💡 The Reality of the Soul</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900">
+              Have You Ever Realized Your Body Has a Soul?
+            </h2>
           </div>
-          <p>
-            Think about it this way: <strong>If you want to go into someone's house, is it fair that they don't accept a complete stranger?</strong> In heaven, the Father has a holy protocol to follow if we want to be His children and enter His home when we die. He obviously will not accept anyone who didn't meet His requirement. We must have fellowship and truly get to know Jesus!
-          </p>
+
+          <!-- Intro Paragraph + Image 1 (side by side) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-10">
+            <div class="text-slate-700 leading-relaxed space-y-4">
+              <p>
+                Do you ever hear about someone on a hospital bed realizing their soul is hovering above the room,
+                looking down, and then coming back into their body? That experience reveals a deep reality:
+                <strong>our physical body houses a living soul!</strong>
+              </p>
+              <p>
+                So when people die, where does the soul go? Who created us? Is there a judgment after death?
+                Who is controlling things after we die?
+              </p>
+            </div>
+            <img
+              src="/src/assets/images/hovering-around-soul.png"
+              alt="The soul is separate from the body"
+              class="w-full h-auto rounded-xl shadow-md object-contain"
+            />
+          </div>
+
+          <!-- Scripture Quote -->
+          <blockquote class="border-l-4 border-red-600 pl-4 py-3 italic text-slate-800 bg-red-50/50 rounded-r-lg mb-10 max-w-3xl mx-auto">
+            <p class="mb-2">"The Bible says that God is our Creator, and after death, we will face judgment."</p>
+            <footer class="text-sm font-semibold text-red-700 not-italic">— Hebrews 9:27</footer>
+          </blockquote>
+
+          <!-- Heaven's Protocol Analogy + Image (side by side) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="text-slate-700 leading-relaxed">
+              <p>
+                Think about it this way: If you want to go into someone's house, is it fair that they don't accept
+                a complete stranger? In heaven, the Father has a <strong>holy protocol</strong> to follow if we want
+                to be His children and enter His home when we die. He obviously will not accept anyone who didn't
+                meet His requirement. <strong>We must have fellowship and truly get to know Jesus!</strong>
+              </p>
+            </div>
+            <img
+              src="/src/assets/images/which-denomiation-is-matter-father.png"
+              alt="Entering heaven requires knowing Jesus"
+              class="w-full h-auto rounded-xl shadow-md object-contain"
+            />
+          </div>
+
         </div>
       </section>
+      <!-- ===== SECTION END: The Reality of the Soul ===== -->
+
+      <!-- ===== SECTION: The Heavenly Court ===== -->
+      <section class="py-16 px-4 bg-gradient-to-b from-white to-slate-50 sm:rounded-2xl">
+        <div class="max-w-6xl mx-auto">
+
+          <!-- Section Heading -->
+          <div class="text-center mb-10">
+            <p class="text-red-600 font-semibold tracking-wide uppercase text-sm mb-2">⚖️ The Heavenly Court</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900">
+              Is Your Name in the Book of Life?
+            </h2>
+          </div>
+
+          <!-- Image + Quote (side by side) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-10">
+            <img
+              src="/src/assets/images/judgment-after-death.png"
+              alt="The Book of Life and the heavenly court"
+              class="w-full h-auto rounded-xl shadow-md object-contain"
+            />
+
+            <blockquote class="border-l-4 border-red-600 pl-4 py-3 italic text-slate-800 bg-red-50/50 rounded-r-lg">
+              <p>
+                "Is your name written in the Book of Life? If you stood before the heavenly court of the Father
+                today, who would save your soul from hell? Buddha? Mary? Muhammad? Did any of them pay the price
+                for your soul? No — believing whatever you <em>feel</em> like, or simply following a tradition,
+                is not the right answer. You have to find out what is the truth to save your soul for eternity.
+                Only divine blood could pay that price, and that blood was shed by Jesus Christ alone."
+              </p>
+            </blockquote>
+          </div>
+
+          <!-- Supporting Verse -->
+          <p class="text-center text-red-700 font-semibold">
+            "I am the way, the truth, and the life. No one comes to the Father except through me."
+            — John 14:6
+          </p>
+
+        </div>
+      </section>
+      <!-- ===== SECTION END: The Heavenly Court ===== -->
 
       <!-- Section 1: Why Did Jesus Have to Come? -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
@@ -326,40 +401,40 @@ const divinityPoints = [
         </div>
       </section>
 
-      <!-- Section 3: What Jesus Did & The Loving Character of God -->
-     <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Section 3: Image Cards -->
+      <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-6">
 
-  <!-- Card 1: Salvation of the Soul -->
-  <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
-    <img
-      src="/src/assets/images/Salvation of the Soul.png"
-      alt="The gap between humanity and God bridged by the cross"
-      class="w-full h-auto object-contain"
-    />
-    <div class="p-5">
-      <h3 class="font-bold text-red-900 mb-2">1. Salvation of the Soul</h3>
-      <p class="text-sm text-gray-700">
-        Jesus died on the cross as a sacrifice for our sins, bridging the giant gap between humanity and the Father. He resurrected in 3 days, proving His victory over death!
-      </p>
-    </div>
-  </div>
+        <!-- Card 1: Salvation of the Soul -->
+        <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+          <img
+            src="/src/assets/images/Salvation of the Soul.png"
+            alt="The gap between humanity and God bridged by the cross"
+            class="w-full h-auto object-contain"
+          />
+          <div class="p-5">
+            <h3 class="font-bold text-red-900 mb-2">1. Salvation of the Soul</h3>
+            <p class="text-sm text-gray-700">
+              Jesus died on the cross as a sacrifice for our sins, bridging the giant gap between humanity and the Father. He resurrected in 3 days, proving His victory over death!
+            </p>
+          </div>
+        </div>
 
-  <!-- Card 2: The Gift of the Holy Spirit & Power -->
-  <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
-    <img
-      src="/src/assets/images/The Gift of the Holy Spirit & Power.png"
-      alt="The Holy Spirit helping, comforting, and guiding us"
-      class="w-full h-auto object-contain"
-    />
-    <div class="p-5">
-      <h3 class="font-bold text-red-900 mb-2">2. The Gift of the Holy Spirit &amp; Power</h3>
-      <p class="text-sm text-gray-700">
-        Jesus had to leave and go to heaven so that God could send the Holy Spirit in Jesus' name (Luke 3:16). He didn't leave us empty! The Holy Spirit is the Spirit of Jesus Christ helping, comforting, and guiding us.
-      </p>
-    </div>
-  </div>
+        <!-- Card 2: The Gift of the Holy Spirit & Power -->
+        <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+          <img
+            src="/src/assets/images/The Gift of the Holy Spirit & Power.png"
+            alt="The Holy Spirit helping, comforting, and guiding us"
+            class="w-full h-auto object-contain"
+          />
+          <div class="p-5">
+            <h3 class="font-bold text-red-900 mb-2">2. The Gift of the Holy Spirit &amp; Power</h3>
+            <p class="text-sm text-gray-700">
+              Jesus had to leave and go to heaven so that God could send the Holy Spirit in Jesus' name (Luke 3:16). He didn't leave us empty! The Holy Spirit is the Spirit of Jesus Christ helping, comforting, and guiding us.
+            </p>
+          </div>
+        </div>
 
-</div>
+      </div>
 
       <!-- Section 4: The Holy Spirit & Your Body's Temple -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
@@ -445,25 +520,22 @@ const divinityPoints = [
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="w-full">
-            <img src="/src/assets/images/hell.png" alt="Mission 5" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+            <img src="/src/assets/images/hell.png" alt="Hell" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
           <div class="w-full">
-            <img src="/src/assets/images/heaven.png" alt="Mission 6" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
+            <img src="/src/assets/images/heaven.png" alt="Heaven" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
           </div>
         </div>
 
         <div class="relative space-y-6 bg-white text-center">
-          <!-- Badge -->
           <span class="inline-block bg-red-700 text-white text-xs sm:text-sm font-black uppercase tracking-widest px-5 py-2 rounded-full shadow-lg">
             The Only Way to Salvation
           </span>
 
-          <!-- Main Heading -->
           <h3 class="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
             Salvation Is Found in Jesus Christ Alone
           </h3>
 
-          <!-- Explanation -->
           <p class="text-slate-800 text-base sm:text-xl font-bold leading-relaxed max-w-2xl mx-auto">
             Not in Mary, not in the saints,<br class="hidden sm:block" />
             not in Islam, Hinduism, or Buddhism —
@@ -472,7 +544,6 @@ const divinityPoints = [
             You can be saved only through the name of <span class="text-red-700 underline decoration-4 underline-offset-4">Jesus Christ</span>.
           </p>
 
-          <!-- Scripture Card -->
           <div class="max-w-2xl mx-auto bg-red-50 rounded-2xl p-6 sm:p-8 shadow-xl">
             <p class="text-slate-900 text-base sm:text-xl italic font-medium leading-relaxed">
               "Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved."
@@ -482,7 +553,6 @@ const divinityPoints = [
             </p>
           </div>
 
-          <!-- Call to Action -->
           <p class="text-red-700 text-lg sm:text-2xl font-black pt-2 tracking-wide">
             Trust in Jesus Christ alone — today! ✝️
           </p>
