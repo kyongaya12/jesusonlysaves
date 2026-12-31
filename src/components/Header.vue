@@ -1,4 +1,3 @@
-.vue
 <script setup>
 import { ref, reactive } from 'vue';
 
@@ -7,6 +6,7 @@ const isMenuOpen = ref(false);
 const activeDropdown = ref(null);
 
 const mobileSubmenus = reactive({
+  whyJesusOnly: false,
   evangelism: false,
   ministries: false,
   seminary: false
@@ -33,21 +33,40 @@ const closeAllDropdowns = () => {
       
       <!-- Left Side Logo & Branding -->
       <router-link to="/" class="flex items-center space-x-3 group">
-  <img src="/src/assets/images/jesus-army.png" alt="Jesus Army" class="w-12 h-12  object-cover " />
-      <!-- Text Branding -->
-  <div class="flex flex-col items-center justify-center h-12">
-    <span class="text-red-600 font-black text-xl lg:text-2xl leading-none tracking-tighter">
-      JESUS ONLY SAVES
-    </span>
-    <span class="text-slate-500 font-bold text-[10px] tracking-[0.2em] leading-none uppercase mt-1 text-center">
-      TalithaKoum Mission Church
-    </span>
-  </div>
+        <img src="/src/assets/images/jesus-army.png" alt="Jesus Army" class="w-12 h-12 object-cover" />
+        <!-- Text Branding -->
+        <div class="flex flex-col items-center justify-center h-12">
+          <span class="text-red-600 font-black text-xl lg:text-2xl leading-none tracking-tighter">
+            JESUS ONLY SAVES
+          </span>
+          <span class="text-slate-500 font-bold text-[10px] tracking-[0.2em] leading-none uppercase mt-1 text-center">
+            TalithaKoum Mission Church
+          </span>
+        </div>
       </router-link>
 
       <!-- Desktop Menu -->
       <div class="hidden lg:flex items-center space-x-6">
-        <router-link to="/jesus" class="nav-link">Why Jesus Only</router-link>
+
+        <!-- Why Jesus Only Dropdown -->
+        <div class="relative py-2 menu-container">
+          <button @click.stop="toggleDropdown('whyJesusOnly')" class="nav-link flex items-center focus:outline-none py-1">
+            Why Jesus Only
+            <svg class="w-3 h-3 ml-1 transform transition-transform duration-200" :class="activeDropdown === 'whyJesusOnly' ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div v-show="activeDropdown === 'whyJesusOnly'" class="absolute left-0 top-full pt-1 w-56 z-50">
+            <div class="bg-white rounded-lg shadow-xl border border-gray-100 py-2">
+              <router-link to="/salvation" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">
+                Salvation
+              </router-link>
+              <router-link to="/holy-spirit" @click="closeAllDropdowns" class="block px-4 py-2 text-xs font-bold text-slate-600 hover:bg-gray-50 hover:text-red-600 uppercase tracking-wider">
+                Holy Spirit
+              </router-link>
+            </div>
+          </div>
+        </div>
 
         <!-- Evangelism Dropdown -->
         <div class="relative py-2 menu-container">
@@ -105,8 +124,19 @@ const closeAllDropdowns = () => {
     >
       <div v-if="isMenuOpen" class="lg:hidden bg-white border-t border-gray-100 shadow-xl max-h-[80vh] overflow-y-auto">
         <div class="flex flex-col p-4 space-y-4">
-          <router-link @click="isMenuOpen = false" to="/jesus" class="nav-link text-base">Why Jesus Only</router-link>
-          
+
+          <!-- Mobile Why Jesus Only Accordion -->
+          <div class="border-b border-gray-100 pb-2">
+            <button @click="toggleMobileSubmenu('whyJesusOnly')" class="w-full flex justify-between items-center nav-link text-base focus:outline-none">
+              Why Jesus Only
+              <span class="text-lg font-bold" v-text="mobileSubmenus.whyJesusOnly ? '-' : '+'"></span>
+            </button>
+            <div v-if="mobileSubmenus.whyJesusOnly" class="pl-4 space-y-2 mt-2 bg-gray-50 py-2 rounded">
+              <router-link @click="isMenuOpen = false" to="/salvation" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Salvation</router-link>
+              <router-link @click="isMenuOpen = false" to="/holy-spirit" class="block text-xs font-bold text-slate-600 uppercase tracking-wider py-1">Holy Spirit</router-link>
+            </div>
+          </div>
+
           <!-- Mobile Evangelism Accordion -->
           <div class="border-b border-gray-100 pb-2">
             <button @click="toggleMobileSubmenu('evangelism')" class="w-full flex justify-between items-center nav-link text-base focus:outline-none">

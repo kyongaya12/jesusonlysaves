@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import SalvationSteps from './SalvationSteps.vue'
-import WalkingWithJesus from './WalkingWithJesus.vue'
+
 
 const divinityPoints = [
   {
@@ -167,6 +167,125 @@ const divinityPoints = [
       </section>
       <!-- ===== SECTION END: The Heavenly Court ===== -->
 
+
+<!-- Section 5: Eternal Choice (Heaven, Hell, and Judgment) -->
+<section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-8">
+  <div class="flex items-center gap-3">
+    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">5</span>
+    <h2 class="text-2xl font-bold text-slate-900">Your Eternal Choice: Heaven, Hell, and Judgment</h2>
+  </div>
+
+  <div class="space-y-4 text-slate-700 leading-relaxed">
+    <p>
+      Because physical death is a doorway to eternity followed by judgment, we must be ready.
+    </p>
+
+    <div class="bg-slate-900 text-white rounded-xl p-6 text-center shadow-sm">
+      <p class="text-base sm:text-lg font-serif italic mb-2 text-red-200">
+        "It is appointed for men to die once, but after this the judgment."
+      </p>
+      <span class="text-xs font-bold tracking-widest text-red-400 uppercase">— Hebrews 9:27</span>
+    </div>
+  </div>
+
+  <!-- Card + Image together in ONE column each -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+    <!-- LEFT: Hell card + Hell image -->
+    <div class="flex flex-col gap-4">
+      <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex-1">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="text-xl">⚠️</span>
+          <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">Without Christ (Judgment)</h3>
+        </div>
+        <p class="text-red-600 font-bold text-xs mb-4 uppercase tracking-wider">Eternal Separation</p>
+
+        <div class="space-y-3 text-slate-700 text-sm">
+          <blockquote class="border-l-2 border-red-500 pl-3 py-1 italic">
+            "And these will go away into everlasting punishment, but the righteous into eternal life."
+            <span class="block not-italic font-bold text-slate-900 mt-1">— Matthew 25:46</span>
+          </blockquote>
+          <blockquote class="border-l-2 border-red-500 pl-3 py-1 italic">
+            "And anyone not found written in the Book of Life was cast into the lake of fire."
+            <span class="block not-italic font-bold text-slate-900 mt-1">— Revelation 20:15</span>
+          </blockquote>
+        </div>
+      </div>
+
+      <img
+        src="/src/assets/images/hell.png"
+        alt="Hell — eternal separation"
+        class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video"
+      />
+    </div>
+
+    <!-- RIGHT: Heaven card + Heaven image -->
+    <div class="flex flex-col gap-4">
+      <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex-1">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="text-xl">✨</span>
+          <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">In Jesus Christ (Heaven)</h3>
+        </div>
+        <p class="text-emerald-600 font-bold text-xs mb-4 uppercase tracking-wider">Eternal Life with God</p>
+
+        <div class="space-y-3 text-slate-700 text-sm">
+          <blockquote class="border-l-2 border-emerald-500 pl-3 py-1 italic">
+            "In My Father's house are many mansions... I go to prepare a place for you..."
+            <span class="block not-italic font-bold text-slate-900 mt-1">— John 14:2-3</span>
+          </blockquote>
+          <blockquote class="border-l-2 border-emerald-500 pl-3 py-1 italic">
+            "And God will wipe away every tear from their eyes; there shall be no more death..."
+            <span class="block not-italic font-bold text-slate-900 mt-1">— Revelation 21:4</span>
+          </blockquote>
+        </div>
+      </div>
+
+      <img
+        src="/src/assets/images/heaven.png"
+        alt="Heaven — eternal life with God"
+        class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video"
+      />
+    </div>
+
+  </div>
+
+  <!-- "Only Way" callout unchanged -->
+  <div class="relative space-y-6 bg-white text-center">
+    <span class="inline-block bg-red-700 text-white text-xs sm:text-sm font-black uppercase tracking-widest px-5 py-2 rounded-full shadow-lg">
+      The Only Way to Salvation
+    </span>
+
+    <h3 class="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
+      Salvation Is Found in Jesus Christ Alone
+    </h3>
+
+    <p class="text-slate-800 text-base sm:text-xl font-bold leading-relaxed max-w-2xl mx-auto">
+      Not in Mary, not in the saints,<br class="hidden sm:block" />
+      not in Islam, Hinduism, or Buddhism —
+    </p>
+    <p class="text-slate-700 text-base sm:text-xl font-extrabold leading-relaxed max-w-2xl mx-auto">
+      You can be saved only through the name of <span class="text-red-700 underline decoration-4 underline-offset-4">Jesus Christ</span>.
+    </p>
+
+    <div class="max-w-2xl mx-auto bg-red-50 rounded-2xl p-6 sm:p-8 shadow-xl">
+      <p class="text-slate-900 text-base sm:text-xl italic font-medium leading-relaxed">
+        "Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved."
+      </p>
+      <p class="text-red-600 font-black text-base sm:text-lg mt-3 tracking-wide">
+        — Acts 4:12
+      </p>
+    </div>
+
+    <p class="text-red-700 text-lg sm:text-2xl font-black pt-2 tracking-wide">
+      Trust in Jesus Christ alone — today! ✝️
+    </p>
+  </div>
+</section>
+
+
+
+
+
       <!-- Section 1: Why Did Jesus Have to Come? -->
       <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
         <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
@@ -233,12 +352,14 @@ const divinityPoints = [
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-slate-100">
           <div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-md bg-red-50 flex items-center justify-center">
             <img src="/src/assets/images/adam-eve-sacrifice.png" alt="Adam and Eve Sacrifice" class="w-full h-full object-cover object-center rounded-2xl" />
-            <span class="absolute bottom-4 bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-              Genesis 3:21
-            </span>
+       
           </div>
           <div class="space-y-4">
-            <div class="flex items-center gap-3">
+             <span class="inline-block bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+    Genesis 3:21
+  </span>
+            <div class="flex items-center gap-3">   
+              
               <div class="w-10 h-10 rounded-full bg-red-800 flex items-center justify-center text-white font-bold flex-shrink-0">1</div>
               <h3 class="text-2xl md:text-3xl font-bold text-red-900">The First Blood Sacrifice — Adam and Eve</h3>
             </div>
@@ -250,7 +371,9 @@ const divinityPoints = [
 
         <!-- 2. Cain and Abel -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-slate-100">
-          <div class="space-y-4 order-2 md:order-1">
+          <div class="space-y-4 order-2 md:order-1"> <span class="inline-block bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+              Genesis 4:3-5
+            </span>
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-full bg-red-800 flex items-center justify-center text-white font-bold flex-shrink-0">2</div>
               <h3 class="text-2xl md:text-3xl font-bold text-red-900">Cain and Abel — Only Blood Was Accepted</h3>
@@ -261,9 +384,7 @@ const divinityPoints = [
           </div>
           <div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-md bg-red-50 flex items-center justify-center order-1 md:order-2">
             <img src="/src/assets/images/cain-abel-sacrifice.png" alt="Cain and Abel Sacrifice" class="w-full h-full object-cover object-center rounded-2xl" />
-            <span class="absolute bottom-4 bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-              Genesis 4:3-5
-            </span>
+           
           </div>
         </div>
 
@@ -271,11 +392,11 @@ const divinityPoints = [
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-slate-100">
           <div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-md bg-red-50 flex items-center justify-center">
             <img src="/src/assets/images/abraham-isaac-sacrifice.png" alt="Abraham and Isaac Sacrifice" class="w-full h-full object-cover object-center rounded-2xl" />
-            <span class="absolute bottom-4 bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+           
+          </div>
+          <div class="space-y-4"> <span class="inline bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
               Genesis 22:13
             </span>
-          </div>
-          <div class="space-y-4">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-full bg-red-800 flex items-center justify-center text-white font-bold flex-shrink-0">3</div>
               <h3 class="text-2xl md:text-3xl font-bold text-red-900">Abraham and Isaac — A Foreshadowing of Jesus</h3>
@@ -288,8 +409,10 @@ const divinityPoints = [
 
         <!-- 4. Passover -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-slate-100">
-          <div class="space-y-4 order-2 md:order-1">
-            <div class="flex items-center gap-3">
+          <div class="space-y-4 order-2 md:order-1"><span class="inline-block bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+              Exodus 12:13
+            </span>
+            <div class="flex items-center gap-3"> 
               <div class="w-10 h-10 rounded-full bg-red-800 flex items-center justify-center text-white font-bold flex-shrink-0">4</div>
               <h3 class="text-2xl md:text-3xl font-bold text-red-900">The Passover — The Blood on the Doorpost</h3>
             </div>
@@ -299,9 +422,7 @@ const divinityPoints = [
           </div>
           <div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-md bg-red-50 flex items-center justify-center order-1 md:order-2">
             <img src="/src/assets/images/passover-sacrifice.png" alt="Passover Sacrifice" class="w-full h-full object-cover object-center rounded-2xl" />
-            <span class="absolute bottom-4 bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-              Exodus 12:13
-            </span>
+           
           </div>
         </div>
 
@@ -309,11 +430,11 @@ const divinityPoints = [
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-slate-100">
           <div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-md bg-red-50 flex items-center justify-center">
             <img src="/src/assets/images/old-testament-sacrifice.png" alt="Old Testament Sacrificial System" class="w-full h-full object-cover object-center rounded-2xl" />
-            <span class="absolute bottom-4 bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            
+          </div>
+          <div class="space-y-4"><span class="inline-block bg-red-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
               Hebrews 10:1, 10:4
             </span>
-          </div>
-          <div class="space-y-4">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-full bg-red-800 flex items-center justify-center text-white font-bold flex-shrink-0">5</div>
               <h3 class="text-2xl md:text-3xl font-bold text-red-900">The Old Testament Sacrificial System</h3>
@@ -401,173 +522,106 @@ const divinityPoints = [
         </div>
       </section>
 
-      <!-- Section 3: Image Cards -->
-      <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- ============================================= -->
+<!-- Why Do We Have to Believe in Jesus?           -->
+<!-- ============================================= -->
+<div class="max-w-3xl mx-auto space-y-8">
 
-        <!-- Card 1: Salvation of the Soul -->
-        <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
-          <img
-            src="/src/assets/images/Salvation of the Soul.png"
-            alt="The gap between humanity and God bridged by the cross"
-            class="w-full h-auto object-contain"
-          />
-          <div class="p-5">
-            <h3 class="font-bold text-red-900 mb-2">1. Salvation of the Soul</h3>
-            <p class="text-sm text-gray-700">
-              Jesus died on the cross as a sacrifice for our sins, bridging the giant gap between humanity and the Father. He resurrected in 3 days, proving His victory over death!
-            </p>
-          </div>
-        </div>
+  <!-- Section Header -->
+  <div class="text-center space-y-3">
+    <span class="inline-block bg-red-100 text-red-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+      The Reason for Our Faith
+    </span>
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+      Why Do We Have to Believe in Jesus?
+    </h2>
+    <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+      Believing in Jesus is not just a religion — it is the only way to be forgiven,
+      restored to God, and receive eternal life.
+    </p>
+  </div>
 
-        <!-- Card 2: The Gift of the Holy Spirit & Power -->
-        <div class="bg-white rounded-xl border border-red-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
-          <img
-            src="/src/assets/images/The Gift of the Holy Spirit & Power.png"
-            alt="The Holy Spirit helping, comforting, and guiding us"
-            class="w-full h-auto object-contain"
-          />
-          <div class="p-5">
-            <h3 class="font-bold text-red-900 mb-2">2. The Gift of the Holy Spirit &amp; Power</h3>
-            <p class="text-sm text-gray-700">
-              Jesus had to leave and go to heaven so that God could send the Holy Spirit in Jesus' name (Luke 3:16). He didn't leave us empty! The Holy Spirit is the Spirit of Jesus Christ helping, comforting, and guiding us.
-            </p>
-          </div>
-        </div>
+  <!-- Reason 1 -->
+  <div class="space-y-2">
+    <h3 class="text-xl font-bold text-red-900">1. Because Sin Separates Us from God</h3>
+    <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+      All of us have sinned (Romans 3:23). Sin builds a wall between us and our holy God,
+      and no matter how good we try to be, we cannot cross that wall by our own effort
+      or good works.
+    </p>
+    <p class="text-xs font-bold text-red-700">— Romans 3:23</p>
+  </div>
 
-      </div>
+  <!-- Reason 2 -->
+  <div class="space-y-2">
+    <h3 class="text-xl font-bold text-red-900">2. Because Jesus Is the Only Way Back to the Father</h3>
+    <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+      Jesus said, <em>"I am the way and the truth and the life. No one comes to the Father
+      except through me."</em> He is not one of many ways — He is the only bridge across
+      the wall of sin. That is why He died on the cross: to pay the price of our sin with
+      His own blood, so we could be reconciled to God.
+    </p>
+    <p class="text-xs font-bold text-red-700">— John 14:6</p>
+  </div>
 
-      <!-- Section 4: The Holy Spirit & Your Body's Temple -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0">
-        <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
-          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">4</span>
-          The Holy Spirit: God Inside Your Body's Temple
-        </h2>
-        <div class="space-y-4 text-slate-700 leading-relaxed">
-          <p>
-            The Holy Spirit is for <em>after</em> you become a Christian. When you accept Christ, <strong>inside your body is a temple</strong>, and this temple needs a daily relationship with the Holy Spirit to connect with the Father in Jesus' Name!
-          </p>
-          <p>
-            Our God is a loving and caring God. Not only do those who believe in Him go to heaven after death, but while we are living, His Spirit is right inside us—helping, comforting, and guiding us to the right direction.
-          </p>
-        </div>
-      </section>
+  <!-- Reason 3 -->
+  <div class="space-y-2">
+    <h3 class="text-xl font-bold text-red-900">3. Because Everyone Will Die and Face Judgment</h3>
+    <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+      <em>"Just as people are destined to die once, and after that to face judgment."</em>
+      Life on this earth is short. After death comes eternity — and our choice in this life
+      decides where we spend it. Believing in Jesus is not just for this life; it decides
+      our eternal destiny.
+    </p>
+    <p class="text-xs font-bold text-red-700">— Hebrews 9:27</p>
+  </div>
 
-      <!-- Section 5: Eternal Choice (Heaven, Hell, and Judgment) -->
-      <section class="bg-white shadow-none sm:shadow-sm sm:rounded-2xl p-6 sm:p-8 border-0 space-y-8">
-        <div class="flex items-center gap-3">
-          <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 text-white text-sm">5</span>
-          <h2 class="text-2xl font-bold text-slate-900">Your Eternal Choice: Heaven, Hell, and Judgment</h2>
-        </div>
+  <!-- Reason 4 -->
+  <div class="space-y-2">
+    <h3 class="text-xl font-bold text-red-900">4. Because God Loves You and Does Not Want You to Perish</h3>
+    <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+      <em>"For God so loved the world that he gave his one and only Son, that whoever
+      believes in him shall not perish but have eternal life."</em> Believing in Jesus is
+      not a rule to follow — it is God's invitation of love. He gave His Son so that you
+      could be saved, forgiven, and adopted as His child.
+    </p>
+    <p class="text-xs font-bold text-red-700">— John 3:16</p>
+  </div>
 
-        <div class="space-y-4 text-slate-700 leading-relaxed">
-          <p>
-            Because physical death is a doorway to eternity followed by judgment, we must be ready.
-          </p>
+  <!-- Reason 5 -->
+  <div class="space-y-2">
+    <h3 class="text-xl font-bold text-red-900">5. Because Only Jesus Conquered Death</h3>
+    <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+      Every religious teacher in history died and stayed in the grave. Only Jesus rose
+      again on the third day, proving He has power over death itself. When you believe
+      in Him, His victory becomes your victory — and eternal life becomes possible.
+    </p>
+    <p class="text-xs font-bold text-red-700">— Acts 4:12 · 1 Corinthians 15:20</p>
+  </div>
 
-          <div class="bg-slate-900 text-white rounded-xl p-6 text-center shadow-sm">
-            <p class="text-base sm:text-lg font-serif italic mb-2 text-red-200">
-              "It is appointed for men to die once, but after this the judgment."
-            </p>
-            <span class="text-xs font-bold tracking-widest text-red-400 uppercase">— Hebrews 9:27</span>
-          </div>
-        </div>
+  <!-- Summary Card -->
+  <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
+    <p class="text-slate-800 text-sm sm:text-base">
+      <strong>In short:</strong> We believe in Jesus because He is the only way to be forgiven,
+      the only bridge to the Father, and the only one who conquered death — and because the
+      Father loves us and wants us to live with Him forever.
+    </p>
+    <p class="text-red-700 font-bold text-sm">— John 14:6 · John 3:16 · Romans 3:23 · Hebrews 9:27</p>
+  </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <!-- Hell / Judgment Column -->
-          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-2 mb-3">
-                <span class="text-xl">⚠️</span>
-                <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">Without Christ (Judgment)</h3>
-              </div>
-              <p class="text-red-600 font-bold text-xs mb-4 uppercase tracking-wider">Eternal Separation</p>
+</div>
 
-              <div class="space-y-3 text-slate-700 text-sm">
-                <blockquote class="border-l-2 border-red-500 pl-3 py-1 italic">
-                  "And these will go away into everlasting punishment, but the righteous into eternal life."
-                  <span class="block not-italic font-bold text-slate-900 mt-1">— Matthew 25:46</span>
-                </blockquote>
-                <blockquote class="border-l-2 border-red-500 pl-3 py-1 italic">
-                  "And anyone not found written in the Book of Life was cast into the lake of fire."
-                  <span class="block not-italic font-bold text-slate-900 mt-1">— Revelation 20:15</span>
-                </blockquote>
-              </div>
-            </div>
-          </div>
 
-          <!-- Heaven Column -->
-          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-2 mb-3">
-                <span class="text-xl">✨</span>
-                <h3 class="font-bold text-slate-900 uppercase tracking-wide text-sm">In Jesus Christ (Heaven)</h3>
-              </div>
-              <p class="text-emerald-600 font-bold text-xs mb-4 uppercase tracking-wider">Eternal Life with God</p>
+      
 
-              <div class="space-y-3 text-slate-700 text-sm">
-                <blockquote class="border-l-2 border-emerald-500 pl-3 py-1 italic">
-                  "In My Father's house are many mansions... I go to prepare a place for you..."
-                  <span class="block not-italic font-bold text-slate-900 mt-1">— John 14:2-3</span>
-                </blockquote>
-                <blockquote class="border-l-2 border-emerald-500 pl-3 py-1 italic">
-                  "And God will wipe away every tear from their eyes; there shall be no more death..."
-                  <span class="block not-italic font-bold text-slate-900 mt-1">— Revelation 21:4</span>
-                </blockquote>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="w-full">
-            <img src="/src/assets/images/hell.png" alt="Hell" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
-          </div>
-          <div class="w-full">
-            <img src="/src/assets/images/heaven.png" alt="Heaven" class="w-full h-auto rounded-2xl shadow-sm object-cover aspect-video" />
-          </div>
-        </div>
-
-        <div class="relative space-y-6 bg-white text-center">
-          <span class="inline-block bg-red-700 text-white text-xs sm:text-sm font-black uppercase tracking-widest px-5 py-2 rounded-full shadow-lg">
-            The Only Way to Salvation
-          </span>
-
-          <h3 class="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
-            Salvation Is Found in Jesus Christ Alone
-          </h3>
-
-          <p class="text-slate-800 text-base sm:text-xl font-bold leading-relaxed max-w-2xl mx-auto">
-            Not in Mary, not in the saints,<br class="hidden sm:block" />
-            not in Islam, Hinduism, or Buddhism —
-          </p>
-          <p class="text-slate-700 text-base sm:text-xl font-extrabold leading-relaxed max-w-2xl mx-auto">
-            You can be saved only through the name of <span class="text-red-700 underline decoration-4 underline-offset-4">Jesus Christ</span>.
-          </p>
-
-          <div class="max-w-2xl mx-auto bg-red-50 rounded-2xl p-6 sm:p-8 shadow-xl">
-            <p class="text-slate-900 text-base sm:text-xl italic font-medium leading-relaxed">
-              "Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved."
-            </p>
-            <p class="text-red-600 font-black text-base sm:text-lg mt-3 tracking-wide">
-              — Acts 4:12
-            </p>
-          </div>
-
-          <p class="text-red-700 text-lg sm:text-2xl font-black pt-2 tracking-wide">
-            Trust in Jesus Christ alone — today! ✝️
-          </p>
-        </div>
-      </section>
+     
 
       <!-- Salvation Steps Component -->
       <section>
         <SalvationSteps />
       </section>
 
-      <!-- Walking With Jesus Component -->
-      <section>
-        <WalkingWithJesus />
-      </section>
+   
 
     </div>
   </div>

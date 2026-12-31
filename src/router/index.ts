@@ -5,7 +5,7 @@ import HomeView from '../views/HomeView.vue'
 import AboutView from '../views/AboutView.vue'
 import SupportView from '../views/SupportView.vue'
 import TourMissionView from '../views/TourMissionView.vue'
-import WhyJesusOnlyView from '../views/WhyJesusOnlyView.vue'
+import SalvationView from '../views/SalvationView.vue'
 import SeminaryView from '../views/SeminaryView.vue'
 import NewYorkView from '../views/NewYorkView.vue'
 import CanadaView from '../views/CanadaView.vue'
@@ -13,7 +13,7 @@ import KoreaView from '../views/KoreaView.vue'
 import HomelessView from '../views/HomelessView.vue'
 import ContactView from '../views/ContactView.vue'
 import InternationalTeamView from '../views/InternationalTeamView.vue'
-
+import HolySpiritView from '../views/HolySpritView.vue'  
 
 // NOTE: ThankYouView is intentionally NOT imported at the top.
 // It is lazy-loaded inside its route below.
@@ -32,14 +32,19 @@ const router = createRouter({
       component: HomeView,
     },
     {
-      path: '/jesus',
-      name: 'jesus',
-      component: WhyJesusOnlyView,
+      path: '/salvation',
+      name: 'salvation',
+      component: SalvationView,
+    },
+     {
+      path: '/salvation',
+      name: 'salvation',
+      component: SalvationView,
     },
     {
-      path: '/tour',
-      name: 'tour',
-      component: TourMissionView,
+      path: '/Holy-Spirit',
+      name: 'Holy-Spirit',
+      component: HolySpiritView,
     },
 
     // --- Evangelism ---
