@@ -246,6 +246,25 @@
     Praying in tongues is not only for building up your faith — it brings <strong>rest and refreshment</strong> to your weary soul. When you pray in the Spirit, the burden lifts, your heart finds peace, and your spirit is renewed.
   </p>
 
+<!-- Body Text -->
+<div class="text-slate-700 leading-relaxed space-y-4 max-w-3xl mx-auto mb-10">
+  <p>
+    Are you carrying depression that seems like you can never get out of it?
+    Did you lose a family member — or even a beloved pet?
+    Is there anything so desperate that you feel completely alone?
+  </p>
+  <p class="font-bold text-slate-900">
+    Start praying in tongues regularly, and you will feel much better, refreshed —
+    and even your immune system will become stronger than before.
+  </p>
+  <p>
+    That is why the baptism of the Holy Spirit, with speaking in tongues, is so important —
+    it is God's resting place for the weary soul: peace for your mind, renewal for your spirit,
+    and health for your body.
+  </p>
+</div>
+
+
   <!-- Isaiah 28:11-12 Scripture Card -->
   <div class="bg-red-50 p-6 rounded-2xl border border-red-100 space-y-2">
     <p class="text-slate-800 italic text-sm sm:text-base">
