@@ -484,19 +484,59 @@
     </div>
          </div>
     
+<!--the divine fire-->
+ <div class="max-w-full mx-auto px-4 py-12">
+    <div class="max-w-3xl mx-auto bg-white shadow-lg rounded-lg overflow-hidden">
+      <!-- Header -->
+      <div class="bg-orange-600 p-6">
+        <h1 class="text-3xl font-bold text-white text-center">The Divine Fire</h1>
+        <p class="text-orange-100 text-center mt-2">From God’s Presence to Earth</p>
+      </div>
 
-      <!-- 3. EVEN JESUS SECTION (FIXED: CONTROLLED SIZE) -->
-<div class="max-w-4xl mx-auto mt-24 space-y-10 px-4">
+      <div class="p-6 space-y-8">
+        <!-- Section 1 -->
+        <section>
+          <h2 class="text-xl font-semibold text-gray-800 border-b pb-2 mb-4">1. The Source: God’s Presence</h2>
+          <p class="text-gray-600 mb-4">Fire in the Bible is a theophany—a visible manifestation of God.</p>
+          <ul class="space-y-3">
+            <li class="bg-gray-50 p-3 rounded"><strong>The Burning Bush (Exodus 3:2):</strong> Moses encountered the "Angel of the Lord" in a flame of fire. The bush was not consumed, signifying the holy, uncreated presence of God.</li>
+            <li class="bg-gray-50 p-3 rounded"><strong>The Coal from the Altar (Isaiah 6:6):</strong> A seraph used a live coal from the altar to purge Isaiah’s sin, acting as an instrument of purification.</li>
+            <li class="bg-gray-50 p-3 rounded"><strong>The Nature of God (Hebrews 12:29):</strong> "For our 'God is a consuming fire.'" This anchors the concept in God's holy essence.</li>
+          </ul>
+        </section>
 
+        <!-- Section 2 -->
+        <section>
+          <h2 class="text-xl font-semibold text-gray-800 border-b pb-2 mb-4">2. Jesus as the Bearer of that Fire</h2>
+          <p class="text-gray-600 mb-4">Jesus claims to carry this divine, transformative presence into the world.</p>
+          <div class="bg-orange-50 p-4 rounded border-l-4 border-orange-500">
+            <p class="italic text-gray-700">"I have come to bring fire on the earth, and how I wish it were already kindled!" (Luke 12:49)</p>
+          </div>
+          <p class="mt-4 text-gray-600"><strong>The Baptism of Power (Matthew 3:11):</strong> John the Baptist confirms: "He will baptize you with the Holy Spirit and fire."</p>
+        </section>
 
- 
-
-
-
-
-
- 
-</div>
+        <!-- Section 3 -->
+        <section>
+          <h2 class="text-xl font-semibold text-gray-800 border-b pb-2 mb-4">3. The Purpose: Kindling the Kingdom</h2>
+          <p class="text-gray-600 mb-4">Jesus releases the power of God’s kingdom to:</p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-red-50 p-4 rounded text-center">
+              <h3 class="font-bold text-red-700">Purify</h3>
+              <p class="text-sm text-gray-600">Cleansing those who receive Him.</p>
+            </div>
+            <div class="bg-yellow-50 p-4 rounded text-center">
+              <h3 class="font-bold text-yellow-700">Judge</h3>
+              <p class="text-sm text-gray-600">Separating truth from falsehood.</p>
+            </div>
+            <div class="bg-blue-50 p-4 rounded text-center">
+              <h3 class="font-bold text-blue-700">Transform</h3>
+              <p class="text-sm text-gray-600">Igniting new life in believers.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
 
 
       <!-- 4. THE PROMISE & TONGUES (FROM IMAGES) -->
